@@ -1,0 +1,11 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm'),test=require('node:test');
+const html=fs.readFileSync('index.html','utf8');
+const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
+test('all inline scripts compile',()=>{assert.equal(scripts.length,2);for(const s of scripts)new vm.Script(s);});
+const source=scripts[0].slice(0,scripts[0].indexOf('const $=id'));
+const ctx=vm.createContext({URL,URLSearchParams});vm.runInContext(source+';globalThis.fn={parseJSON,parseText,playlistPlatform,mergeQrPayload,linksFrom,detect};',ctx);const f=ctx.fn;
+test('JSON validation rejects empty and malformed playlists',()=>{for(const x of ['null','{}','{"tracks":[]}','{"tracks":[{}]}','{bad','[]'])assert.throws(()=>f.parseJSON(x));assert.equal(f.parseJSON('\uFEFF{"tracks":[{"name":"晴天","artist":"周杰伦"}]}')[0].tracks.length,1)});
+test('valid playlist links are distinguished from unrelated pages',()=>{for(const x of ['https://news.qq.com/playlist?id=2','https://www.163.com/playlist?id=1','https://music.apple.com/cn/album/example/123','https://open.spotify.com/track/abc','https://music.163.com.evil.test/playlist?id=1','http://music.163.com/playlist?id=1','https://u:p@music.163.com/playlist?id=1'])assert.equal(f.playlistPlatform(x),null);for(const x of ['https://music.163.com/playlist?id=1','https://music.163.com/#/playlist?id=1','https://y.qq.com/n/ryqq/playlist/123','https://music.apple.com/cn/playlist/example/pl.abc','https://open.spotify.com/playlist/abc','https://music.youtube.com/playlist?list=abc'])assert.ok(f.playlistPlatform(x),x)});
+test('QR appends distinct allowed links and rejects news',()=>{const n='https://music.163.com/playlist?id=1',a='https://music.apple.com/cn/playlist/example/pl.abc';assert.equal(f.mergeQrPayload(n,n+' '+a,f.linksFrom,f.detect).text,n+'\n'+a);assert.throws(()=>f.mergeQrPayload('','https://news.qq.com/article/1',f.linksFrom,f.detect))});
+test('local import validates missing artist and preserves titles',()=>{assert.throws(()=>f.parseText('歌名','测试'));assert.equal(f.parseText('晴天 - 周杰伦','测试').tracks[0].name,'晴天')});
+test('release explicitly labels simulations and never claims live migration',()=>{assert.match(html,/V0\.4\.2/);assert.match(html,/跨平台真实迁移暂未开放/);assert.match(html,/模拟创建歌单并导入/);});
