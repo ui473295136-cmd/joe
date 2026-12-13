@@ -20,18 +20,15 @@ jobs:
         with:
           node-version: '24'
       - name: Catalog validation
-        run: node --test offbeat.test.cjs
+        run: |
+          node build-offbeat.cjs
+          node --test offbeat.test.cjs
       - name: Install browser QA
         run: |
           npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
           npx playwright install --with-deps chromium webkit
       - name: Responsive browser regression
         run: node offbeat-browser.test.cjs
-      - name: Package Planet Offbeat only
-        run: |
-          mkdir -p _site
-          cp index.html offbeat-data.js offbeat-app.js _site/
-          touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
