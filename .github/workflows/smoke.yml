@@ -30,6 +30,11 @@ jobs:
       - name: Refresh permitted public fare tables
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[sync-now]')
         run: node sync-offbeat.cjs
+      - name: Refresh permitted official media
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          python -m pip install lxml Pillow
+          python sync-offbeat-media.py
       - name: Catalog validation and static pages
         run: |
           node build-offbeat.cjs
@@ -42,10 +47,10 @@ jobs:
         run: node offbeat-browser.test.cjs
       - name: Persist validated public price snapshots
         run: |
-          if ! git diff --quiet -- offbeat-data.js; then
+          if [ -n "$(git status --porcelain -- offbeat-data.js offbeat-media.js offbeat-media)" ]; then
             git config user.name "Planet Offbeat catalog"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add offbeat-data.js
+            git add offbeat-data.js offbeat-media.js offbeat-media
             git commit -m "Refresh public fare snapshots [skip ci]"
             git fetch origin main
             if ! git merge-base --is-ancestor origin/main HEAD; then
