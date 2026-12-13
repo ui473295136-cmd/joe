@@ -389,7 +389,10 @@ def operator_page(v):
   for k,p in [('antarctica-complete','antarctica-complete'),('across-the-antarctic-circle','antarctic-circle'),('spirit-of-antarctica','spirit-of-antarctica'),('antarctic-peninsula-fly-the-drake','antarctic-peninsula-fly')]:
    if k in slug:return 'https://www.aurora-expeditions.com/expedition/'+p
  # Official destination galleries are references, never proof of a particular sailing's itinerary.
- if '/trips/a21-' in slug:return 'https://www.antarctica21.com/antarctic-air-cruises'
+ if '/trips/a21-' in slug:
+  if '穿圈' in v['title']:return 'https://www.antarctica21.com/our-expeditions/polar-circle-air-cruise'
+  if '双飞' in v['title']:return 'https://www.antarctica21.com/our-expeditions/classic-antarctica-air-cruise'
+  return 'https://www.antarctica21.com/our-expeditions/antarctica-south-georgia-air-cruise'
  if '/trips/swan-' in slug:return 'https://www.swanhellenic.com/destinations/antarctic'
  if '/trips/silversea-' in slug:return 'https://www.silversea.com/destinations/antarctica-cruise.html'
  if '/trips/seabourn-' in slug:return 'https://www.seabourn.com/en/us/cruise-destinations/antarctica'
@@ -428,19 +431,19 @@ def voyage(v):
       if ims:
        pic=asset(imgurl(ims[0],page),page)
        if pic:r['map']=pic
-      if r.get('itinerary'):r['itineraryKind']='operator'
+      if details(h,v).get('itinerary'):r['itineraryKind']='operator'
      else:
       rows=numbered_days(h,v)
       if rows:r.update(itinerary=rows,itineraryKind='operator',itinerarySource=page)
  except Exception as ex:print('OPERATOR',k,str(ex)[:90],flush=True)
  # All agent-catalog voyages have their own matching public product pages; use only verified dates and label references.
- if v['provider']=='newayer' and (len(r.get('gallery',[]))<4 or not r.get('itinerary')):
+ if v['provider']=='newayer' and (len([g for g in r.get('gallery',[]) if g.get('kind')!='destination-reference'])<4 or not r.get('itinerary') or r.get('itineraryKind')=='operator-route-reference'):
   try:
    h=dom(v['source'])
    if exact_dates(h,v):
     photos=scenery(h,v['source'],True)
     if photos:r['gallery']=merge_gallery(photos,r.get('gallery',[]))
-    if not r.get('itinerary'):
+    if not r.get('itinerary') or r.get('itineraryKind')=='operator-route-reference':
      rows=agency_days(h,v)
      if rows:r.update(itinerary=rows,itineraryKind='agency-reference',itinerarySource=v['source'])
     r['checked']=NOW
@@ -455,7 +458,7 @@ def main():
    if r:M['ships'][k]=r
  vs=[v for v in D['voyages'] if v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
  # All providers compete on missing content and oldest attempts. Uncollected voyages first.
- vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('attempted')),len(M['voyages'].get(v['id'],{}).get('gallery',[]))>=4,bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('attempted',''),v['start']))
+ vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('attempted')),len([g for g in M['voyages'].get(v['id'],{}).get('gallery',[]) if g.get('kind')!='destination-reference'])>=4,bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('attempted',''),v['start']))
  limit=int(os.environ.get('OFFBEAT_MEDIA_BATCH','56'))
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
   for k,r in ex.map(voyage,vs[:limit]):
@@ -468,7 +471,9 @@ def main():
   has=valid_days(rows,v)
   cover=bool(photos or s.get('photo'));gallery=len(photos)>=4
   audit['cover']+=cover;audit['gallery4']+=gallery;audit['itinerary']+=has
-  if has:audit['agencyItinerary' if r.get('itineraryKind')=='agency-reference' else 'officialItinerary']+=1
+  if has:
+   key='agencyItinerary' if r.get('itineraryKind')=='agency-reference' else 'referenceItinerary' if r.get('itineraryKind')=='operator-route-reference' else 'officialItinerary'
+   audit[key]=audit.get(key,0)+1
   if not all([cover,gallery,has]):audit['missing'].append({'id':v['id'],'ship':v['ship'],'provider':v['provider'],'cover':cover,'photos':len(photos),'itinerary':has})
  M['coverage']=audit
  print('COVERAGE',json.dumps({k:v for k,v in audit.items() if k!='missing'}),flush=True)
