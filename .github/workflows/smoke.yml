@@ -21,11 +21,11 @@ jobs:
           node-version: '24'
       - name: Catalog validation
         run: |
+          npm install --no-save --package-lock=false --ignore-scripts world-atlas@2.0.2 topojson-client@3.1.0 playwright@1.58.2
           node build-offbeat.cjs
           node --test offbeat.test.cjs
       - name: Install browser QA
         run: |
-          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
           npx playwright install --with-deps chromium webkit
       - name: Responsive browser regression
         run: node offbeat-browser.test.cjs
