@@ -125,6 +125,12 @@ html[lang=en] .brand strong{font-size:19px;letter-spacing:-.7px}html[lang=en] .b
 .calendar-actions button{margin:0!important;min-height:46px;padding:0 12px!important;white-space:nowrap;font-size:14px!important}
 .calendar-actions{align-items:center}
 
+</style><style>
+#shipgrid .ship{display:flex;flex-direction:column;align-items:stretch}
+#shipgrid .ship-brief,#ship .ship-intro{font-size:15px;line-height:1.7;color:var(--ink);margin:10px 0 16px}
+#shipgrid .ship button{margin-top:auto}
+@media(max-width:620px){#itinerary .day-row{grid-template-columns:86px minmax(0,1fr);gap:8px}#itinerary .day-entry>.day-row{grid-template-columns:86px minmax(0,1fr) 16px}#itinerary .day-row small{font-size:12px}}
+#itinerary .day-row small{white-space:pre-line;line-height:1.5;font-variant-numeric:tabular-nums}
 </style></head><body><div class="wrap">
 <header><a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#172e37"/><circle cx="32" cy="32" r="19" fill="none" stroke="#f5f4ee" stroke-width="2"/><ellipse cx="32" cy="32" rx="8" ry="19" fill="none" stroke="#f5f4ee" transform="rotate(23.4 32 32)"/><path d="M9 42L55 22" stroke="#d3ed66" stroke-width="3"/><circle cx="50" cy="24" r="4" fill="#d3ed66"/></svg><div><strong>地球有点偏<span style="color:#86a13a">.</span></strong><small>PLANET OFFBEAT</small></div></a><nav aria-label="网站导航"><a href="#voyages">找船票</a><a href="#ships">船只库</a><a href="#about">关于</a></nav><div class="display-options" id="displayOptions"><button id="languageToggle" type="button" aria-label="Switch to English">EN</button><button id="themeToggle" type="button" aria-label="切换夜间模式" aria-pressed="false"><span class="mode-icon" aria-hidden="true">☾</span></button></div></header><p id="languageNotice" class="language-notice" hidden>English interface. Some operator descriptions may remain in their original language.</p>
 <main id="top"><section id="voyageDetail" hidden></section><div id="homeContent"><div class="home-tools"><div class="regions" id="regions" aria-label="目的地"></div><button id="calendarToggle" class="outline" type="button">▦ 出发日历</button><button id="filterToggle" class="outline" aria-controls="homeFilters" aria-expanded="false">筛选</button></div>
