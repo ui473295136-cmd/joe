@@ -23,34 +23,18 @@ jobs:
         run: node --test yinwai-qa.test.cjs
       - name: Install browser test dependencies
         run: |
-          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2 jsqr@1.4.0 qrcode@1.5.4
+          mkdir -p vendor
+          cp node_modules/jsqr/dist/jsQR.js vendor/jsQR.js
+          cp node_modules/jsqr/LICENSE vendor/jsQR.LICENSE
           npx playwright install --with-deps chromium webkit
       - name: Responsive browser regression
         run: node yinwai-browser-qa.cjs
-      - name: Verify live import endpoint once (no accounts or user data)
-        if: contains(github.event.head_commit.message, '[live-check]')
-        continue-on-error: true
-        run: |
-          node --input-type=module <<'NODE'
-          import {readFileSync} from 'node:fs';
-          const html=readFileSync('index.html','utf8');
-          const endpoint='https://wpfqcztbxxarsrruuuce.supabase.co/functions/v1/yinwai-playlist-import';
-          const origin='https://ui473295136-cmd.github.io';
-          const key=html.match(/'apikey':"(eyJ[A-Za-z0-9_.-]+)"/)?.[1];
-          if(!key)throw Error('Missing public anon key');
-          const pre=await fetch(endpoint,{method:'OPTIONS',headers:{Origin:origin,'Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type,apikey,authorization'},signal:AbortSignal.timeout(20000)});
-          console.log('RELAY PREFLIGHT',pre.status,'allow origin',pre.headers.get('access-control-allow-origin'));
-          if(!pre.ok||pre.headers.get('access-control-allow-origin')!==origin)throw Error('CORS preflight failed');
-          const r=await fetch(endpoint,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json',apikey:key,Authorization:'Bearer '+key},body:JSON.stringify({title:'Yinwai connectivity check',destination:'applemusicapp',tracklist:[{title:'晴天',artists:['周杰伦']}]}),signal:AbortSignal.timeout(25000)});
-          const result=await r.json().catch(()=>({}));
-          let link=false;try{const u=new URL(result.shareUrl);link=u.origin==='https://soundiiz.com'&&u.pathname.startsWith('/go/import-playlist/');}catch{}
-          console.log('RELAY POST',r.status,'provider status',result.status,'accepted',result.nbTracks,'valid link',link,'allow origin',r.headers.get('access-control-allow-origin'));
-          if(!r.ok||result.status!=='success'||result.nbTracks!==1||!link||r.headers.get('access-control-allow-origin')!==origin)throw Error('Live relay transfer link failed: '+String(result.error||result.message||r.status).slice(0,200));
-          NODE
       - name: Package only Yinwai public files
         run: |
           mkdir -p _site
-          cp index.html _site/
+          cp index.html yinwai-core.js yinwai-workspace.js yinwai-youtube.js yinwai-provider-config.js _site/
+          cp -r vendor _site/vendor
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
