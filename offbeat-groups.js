@@ -18,7 +18,7 @@ function routeName(v){
   if(/格陵兰|Greenland/i.test(all)){const a=/冰岛|Iceland/i.test(all),b=/斯瓦尔巴|斯匹次|Svalbard|Spitsbergen/i.test(all);return [b?'斯瓦尔巴群岛':'','格陵兰',a?'冰岛':''].filter(Boolean).join(' · ');}
   if(/扬马延|Jan Mayen/i.test(all))return '北大西洋 · 扬马延 · 斯瓦尔巴群岛';
   if(/北极点|North Pole/i.test(all))return '北极点';
-  if(/斯瓦尔巴|斯匹次|Svalbard|Spitsbergen/i.test(all))return /环航|around Spitsbergen|circumnavigat/i.test(all)?'斯瓦尔巴环航':/north|北斯|北部/i.test(all)?'北斯瓦尔巴群岛':'斯瓦尔巴群岛';
+  if(/斯瓦尔巴|斯匹次|Svalbard|Spitsbergen/i.test(all))return /环航|around Spitsbergen|circumnavigat/i.test(all)?'斯瓦尔巴环航'+(/Nordaustlandet|东北地岛/i.test(all)?' · 东北地岛':''):/north|北斯|北部/i.test(all)?'北斯瓦尔巴群岛':'斯瓦尔巴群岛';
  }
  t=t.replace(/\s*[·•]\s*(?:经典探索|观鲸主题|季末观鲸|摄影主题|观鸟主题|极光主题|滑雪主题|Basecamp\s*活动航次|活动航次)\s*$/ig,'').replace(/^\s*经典/,'');
  return t||regions[v.region]||'探险航线';
@@ -38,7 +38,7 @@ function badges(v){const t=raw(v)+' '+(v.highlights||[]).join(' ')+' '+(v.langua
 function key(v){const r=routeName(v),t=raw(v);const p=String(v.ports||'');const ports=/待核实|待确认/.test(p)?'':p;
  // Keep geographically or operationally different trips separate; dates and duration are intentionally excluded.
  const extra=[/Elephant Island|象岛/i.test(t)?'象岛':'',/Scoresby Sund|斯科斯比/i.test(t)?'斯科斯比':'',/长城站/.test(t)?'长城站':'',/雪丘|Snow Hill/i.test(t)?'雪丘岛':''].filter(Boolean).join('|');
- return [v.ship,v.region,norm(r),norm(flight(v)),norm(ports),extra].join('|');}
+ const shipIdentity=v.ship.startsWith('ny-')?v.ship+'|'+String(v.title||'').split('·')[0].trim():v.ship;const land=/Nordaustlandet|东北地岛/i.test(t)?'东北地岛':'';return [shipIdentity,v.region,norm(r),norm(flight(v)),norm(ports),extra,land].join('|');}
 function group(vs){const m=new Map();for(const v of vs){const k=key(v);if(!m.has(k))m.set(k,{key:k,title:routeName(v),ship:v.ship,region:v.region,departures:[]});m.get(k).departures.push(v);}for(const g of m.values())g.departures.sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end)||a.id.localeCompare(b.id));return [...m.values()];}
 return {routeName,flight,badges,key,group};
 });
