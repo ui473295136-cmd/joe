@@ -15,7 +15,7 @@ concurrency:
 jobs:
   qa:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,7 +34,8 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[media-now]')
         run: |
           python -m pip install lxml Pillow
-          python sync-offbeat-media.py
+          python -m py_compile sync-offbeat-media.py
+          OFFBEAT_MEDIA_BATCH=80 python sync-offbeat-media.py
       - name: Catalog validation and static pages
         run: |
           node build-offbeat.cjs
