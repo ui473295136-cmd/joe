@@ -13,11 +13,12 @@ NOW=datetime.datetime.now(datetime.timezone.utc).isoformat()
 UA='PlanetOffbeatCatalog'
 PAGES={
  'sea-spirit':'https://poseidonexpeditions.com/ships/sea-spirit/',
+ 'seaventure':'https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4',
  'sylvia-earle':'https://www.aurora-expeditions.com/ship/sylvia-earle',
  'greg-mortimer':'https://www.aurora-expeditions.com/ship/greg-mortimer',
  'douglas-mawson':'https://www.aurora-expeditions.com/ship/douglas-mawson',
  'ultramarine':'https://www.quarkexpeditions.com/our-ships/ultramarine',
- 'world-voyager':'https://www.quarkexpeditions.com/expedition-ships/world-voyager',
+ 'world-voyager':'https://atlasoceanvoyages.com/world-voyager',
  'ocean-explorer':'https://www.quarkexpeditions.com/expedition-ships/ocean-explorer',
  'silver-wind':'https://www.silversea.com/ships/silver-wind.html',
  'silver-cloud':'https://www.silversea.com/ships/silver-cloud.html',
@@ -193,7 +194,7 @@ def ship(s):
  if not page:return k,old
  try:
   h=dom(page); title=h.xpath('string(//title)')
-  if norm(s['name']) not in norm(title) or re.search('not found|security checkpoint',title,re.I):return k,old
+  if (norm(s['name']) not in norm(title) and not (k=='seaventure' and '海神号' in h.text_content())) or re.search('not found|security checkpoint',title,re.I):return k,old
   imgs=h.xpath('//img')
   photo=None
   if 'oceanwide' in page:
@@ -202,7 +203,7 @@ def ship(s):
   else:
    for i in imgs:
     a=norm(i.get('alt',''))
-    if a==norm(s['name']) or (norm(s['name']) in a and re.search('ship|sea trials|sailing|ice',i.get('alt',''),re.I)):
+    if a==norm(s['name']) or (norm(s['name']) in a and re.search('ship|sea trials|sailing|ice',i.get('alt',''),re.I)) or (k=='seaventure' and '海神号' in i.get('alt','')):
      photo=imgurl(i,page);break
    if 'quarkexpeditions.com' in page or 'seabourn.com' in page:photo=None
    if not photo and 'quarkexpeditions.com' not in page and 'seabourn.com' not in page:
@@ -280,17 +281,49 @@ def details(h,v):
   else:activities.append({'name':cn})
  if activities:r['activities']=activities
  return r
+# Only accept photos from the exact matched operator voyage page; never use maps, cabin renders or logos as scenery.
+SCENES=[(r'penguin|企鹅','企鹅观察'),(r'whale|鲸','鲸类观察'),(r'seal|海豹','海豹观察'),(r'iceberg|glacier|冰山|冰川','冰川与冰山'),(r'zodiac|冲锋舟','冲锋舟探险'),(r'landscape|scenery|fjord|风景|峡湾','航线风光'),(r'South Georgia|南乔治亚','南乔治亚岛'),(r'Antarctic|南极','南极风光'),(r'Svalbard|Spitsbergen|北极|斯瓦尔巴','北极风光'),(r'Greenland|格陵兰','格陵兰风光'),(r'Iceland|冰岛','冰岛风光')]
+def scenery(h,page):
+ out=[]; seen=set()
+ for i in h.xpath('//img'):
+  alt=' '.join([i.get('alt',''),i.get('title',''),i.get('aria-label','')]);url=imgurl(i,page)
+  context=' '.join([alt,url,i.get('class','')]+[a.get('class','') for a in list(i.iterancestors())[:4]])
+  if re.search(r'logo|icon|avatar|cabin|stateroom|suite|deck.?plan|itinerary.?map|render|客舱|套房|甲板图|示意图|地图',context,re.I):continue
+  label=next((cn for pat,cn in SCENES if re.search(pat,alt,re.I)),None)
+  if not label:continue
+  if url in seen:continue
+  seen.add(url);pic=asset(url,page)
+  if pic and pic['file'] not in {g['photo']['file'] for g in out}:out.append({'label':label,'photo':pic})
+  if len(out)>=8:break
+ return out
+def operator_page(v):
+ if v['provider']=='oceanwide':return v['source']
+ if v['ship']=='seaventure':
+  m=re.search(r'-voyage-(\d+)(?:/|$)',v['source'])
+  if m:return 'https://www.66expeditions.com/routeDetails?cruiseId=8&lang=zh&voyageId='+m.group(1)
+ if v['provider']=='poseidon' and 'poseidonexpeditions.com/' in v['source']:return v['source']
+ return None
+def exact_dates(h,v):
+ text=' '.join(h.xpath('//body//text()'))
+ return all(any(d in text for d in [s,s.replace('-','/'),s.replace('-','.')]) for s in [v['start'],v['end']])
 def voyage(v):
- k=v['id']; page=v['source']; old=M['voyages'].get(k,{})
- if old.get('source',old.get('map',{}).get('page',page))!=page:old={}
+ k=v['id']; page=operator_page(v); old=M['voyages'].get(k,{})
+ if not page:return k,old
+ if old.get('source',v['source'])!=v['source']:old={}
  try:
   h=dom(page); title=h.xpath('string(//title)')
-  if k not in title:return k,old
+  if v['provider']=='oceanwide':
+   if k.lower() not in title.lower():return k,old
+  elif not exact_dates(h,v):return k,old
+  updated={**old,'source':v['source'],'officialPage':page,'checked':NOW}
+  photos=scenery(h,page)
+  if photos:updated['gallery']=photos
+  if v['provider']!='oceanwide':return k,updated
   ims=h.xpath('//*[@id="modal-itinerary-map"]//img')
   if ims:
    pic=asset(imgurl(ims[0],page),page)
-   if pic:return k,{**old,**details(h,v),'map':pic,'checked':NOW}
-  return k,{**old,**details(h,v),'checked':NOW}
+   if pic:return k,{**updated,**details(h,v),'map':pic}
+  return k,{**updated,**details(h,v)}
  except Exception:pass
  return k,{**old,'checked':NOW}
 def main():
@@ -298,8 +331,8 @@ def main():
   for k,r in ex.map(ship,D['ships']):
    if r:M['ships'][k]=r
  # Oldest or uncollected routes first; conservative batch each run.
- vs=[v for v in D['voyages'] if v['provider']=='oceanwide' and v.get('listed')!=False]
- vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('checked','')))
+ vs=[v for v in D['voyages'] if operator_page(v) and v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
+ vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('gallery')),M['voyages'].get(v['id'],{}).get('checked','')))
  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
   for k,r in ex.map(voyage,vs[:24]):
    if r:M['voyages'][k]=r
