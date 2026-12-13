@@ -48,19 +48,61 @@ def fetch(url):
 def dom(url):return html.fromstring(fetch(url))
 def norm(x):return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',x.lower()))
 def imgurl(i,page):
- url=urljoin(page,(i.get('data-src') or i.get('src') or '').replace('{width}','1200'))
+ candidates=[]
+ for name in ('data-srcset','srcset'):
+  for part in (i.get(name) or '').split(','):
+   bits=part.strip().split()
+   if len(bits)==2 and re.fullmatch(r'\d+w',bits[1]):candidates.append((int(bits[1][:-1]),bits[0]))
+   elif len(bits)==2 and re.fullmatch(r'[\d.]+x',bits[1]):candidates.append((int(float(bits[1][:-1])*800),bits[0]))
+ url=max(candidates)[1] if candidates else (i.get('data-original') or i.get('data-src') or i.get('src') or '')
+ url=urljoin(page,url.replace('{width}','2400'))
  if '/_next/image?' in url:
-  url=parse_qs(urlparse(url).query).get('url',[url])[0]
+  url=urljoin(page,parse_qs(urlparse(url).query).get('url',[url])[0])
  return url
+def hd_url(url):
+ # Oceanwide's published CDN has dedicated original-size variants for the same asset.
+ if urlparse(url).hostname=='cdn.oceanwide-expeditions.com':
+  return re.sub(r'/cache/(?:widen_(?:300|570|1100|1600)(?:_progressive)?|list_photo(?:_progressive)?)/','/cache/widen_1600/',url)
+ return url
+@lru_cache(maxsize=400)
+def fetch_photo(url):
+ raw=fetch(url);im=Image.open(io.BytesIO(raw));im.load()
+ if im.width<280 or im.height<180:raise ValueError('too small')
+ # No synthetic enlargement: only preserve detail actually present in source.
+ im.thumbnail((2400,2400));im=im.convert('RGB')
+ name=hashlib.sha256(raw).hexdigest()[:20]+'.jpg'
+ if not (ROOT/name).exists():im.save(ROOT/name,quality=94,optimize=True,subsampling=0)
+ return {'file':str(ROOT/name),'source':url,'width':im.width,'height':im.height}
 def asset(url,page):
  if not url or not url.startswith('https://'):return None
- try:
-  raw=fetch(url); im=Image.open(io.BytesIO(raw)); im.load()
-  if im.width<280 or im.height<180:return None
-  im.thumbnail((1400,1400)); im=im.convert('RGB'); name=hashlib.sha256(raw).hexdigest()[:20]+'.jpg'
-  if not (ROOT/name).exists():im.save(ROOT/name,quality=87,optimize=True)
-  return {'file':str(ROOT/name),'source':url,'page':page}
- except Exception:return None
+ for candidate in dict.fromkeys([hd_url(url),url]):
+  try:return {**fetch_photo(candidate),'page':page}
+  except Exception:continue
+ return None
+def upgrade_existing_images():
+ # Upgrade existing thumbnails even if their voyage is outside the current collection batch.
+ groups={}
+ def visit(x):
+  if isinstance(x,dict):
+   if all(k in x for k in ('file','source','page')):
+    if hd_url(x['source'])!=x['source']:groups.setdefault(x['source'],[]).append(x)
+   else:
+    for value in x.values():visit(value)
+  elif isinstance(x,list):
+   for value in x:visit(value)
+ visit(M.get('ships',{}));visit(M.get('voyages',{}))
+ def upgrade(item):
+  source,refs=item
+  try:
+   new=fetch_photo(hd_url(source))
+   if new['width']<900:return 0
+   for ref in refs:
+    ref.update(new)
+   return len(refs)
+  except Exception:return 0
+ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+  count=sum(ex.map(upgrade,groups.items()))
+ print('HD_UPGRADE',count,'references across',len(groups),'unique low-resolution sources',flush=True)
 def enrich_ship(h,s,page,result):
  k=s['id']; imgs=h.xpath('//img')
  if 'oceanwide-expeditions.com' in page:
@@ -488,6 +530,7 @@ def voyage(v):
  print('VOYAGE',k,'photos',len(r.get('gallery',[])),'days',len(r.get('itinerary',[])),r.get('itineraryKind',''),flush=True)
  return k,r
 def main():
+ upgrade_existing_images()
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
   for k,r in ex.map(ship_with_fallback,D['ships']):
    if r:M['ships'][k]=r
