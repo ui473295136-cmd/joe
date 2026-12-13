@@ -18,3 +18,5 @@ test('verified media is local, attributed, and associated with the right voyage 
 });
 
 test('voyage UX retains daily itinerary and single consultation controls',()=>{const src=fs.readFileSync('index.html','utf8'),app=fs.readFileSync('offbeat-app.js','utf8'),detail=fs.readFileSync('offbeat-v2.js','utf8');assert.doesNotMatch(src,/id="budget"/);assert.match(src,/price-desc/);assert.match(app,/facetDialog/);assert.match(detail,/voyageGallery/);assert.match(detail,/每日行程/);assert.doesNotMatch(detail,/咨询此舱位|微信询价 · 清风/);});
+
+test('inline display preference scripts compile',()=>{const html=fs.readFileSync('index.html','utf8');for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);assert.match(html,/id="languageToggle"/);assert.match(html,/id="themeToggle"/);});
