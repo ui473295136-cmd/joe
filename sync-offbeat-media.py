@@ -529,6 +529,39 @@ def voyage(v):
  if r.get('gallery'):r['cover']=r['gallery'][0]['photo']
  print('VOYAGE',k,'photos',len(r.get('gallery',[])),'days',len(r.get('itinerary',[])),r.get('itineraryKind',''),flush=True)
  return k,r
+def responsive_media():
+ # Store each real pixel size once, shared across all voyages. No upscaling.
+ groups={}
+ def visit(x):
+  if isinstance(x,dict):
+   if all(k in x for k in ('file','source','page')):
+    groups.setdefault(x['file'],[]).append(x)
+   else:
+    for value in x.values():visit(value)
+  elif isinstance(x,list):
+   for value in x:visit(value)
+ visit(M.get('ships',{}));visit(M.get('voyages',{}))
+ def variants(item):
+  file,refs=item
+  try:
+   p=Path(file)
+   if not p.exists():return 0
+   with Image.open(p) as img:
+    w,h=img.size;out=[]
+    if w>=480:
+     for target in (320,640,1200):
+      if w<=target*1.15:continue
+      new=p.with_name(p.stem+'-'+str(target)+'.webp')
+      if not new.exists():
+       small=img.convert('RGB');small.thumbnail((target,round(h*target/w)),Image.Resampling.LANCZOS)
+       small.save(new,format='WEBP',quality=86,method=4)
+      out.append({'file':str(new),'width':target})
+    for ref in refs:ref.update(width=w,height=h,variants=out)
+    return len(out)
+  except Exception as e:print('RESPONSIVE_RETAINED',file,str(e)[:80],flush=True);return 0
+ with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
+  n=sum(ex.map(variants,groups.items()))
+ print('RESPONSIVE',n,'optimized variants across',len(groups),'original images',flush=True)
 def main():
  upgrade_existing_images()
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
@@ -536,7 +569,7 @@ def main():
    if r:M['ships'][k]=r
  vs=[v for v in D['voyages'] if v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
  # All providers compete on missing content and oldest attempts. Uncollected voyages first.
- vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('attempted')),len([g for g in M['voyages'].get(v['id'],{}).get('gallery',[]) if g.get('kind')!='destination-reference'])>=4,bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('attempted',''),v['start']))
+ vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('itinerary') or v.get('itinerary')),len(M['voyages'].get(v['id'],{}).get('gallery',[]))>=4,bool(M['ships'].get(v['ship'],{}).get('photo')),M['voyages'].get(v['id'],{}).get('attempted',''),v['start']))
  limit=int(os.environ.get('OFFBEAT_MEDIA_BATCH','56'))
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
   for k,r in ex.map(voyage,vs[:limit]):
@@ -554,6 +587,7 @@ def main():
    audit[key]=audit.get(key,0)+1
   if not all([cover,gallery,has]):audit['missing'].append({'id':v['id'],'ship':v['ship'],'provider':v['provider'],'cover':cover,'photos':len(photos),'itinerary':has})
  M['coverage']=audit
+ responsive_media()
  print('COVERAGE',json.dumps({k:v for k,v in audit.items() if k!='missing'}),flush=True)
  FILE.write_text(json.dumps(M,ensure_ascii=False,indent=2)+'\n')
  Path('offbeat-media.js').write_text('window.OFFBEAT_MEDIA = '+json.dumps(M,ensure_ascii=False)+';\n')
