@@ -47,6 +47,12 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add offbeat-data.js
             git commit -m "Refresh public fare snapshots [skip ci]"
+            git fetch origin main
+            if ! git merge-base --is-ancestor origin/main HEAD; then
+              git rebase origin/main || { git rebase --abort; echo 'Source changed during refresh; preserve latest repository and retry on next run'; exit 1; }
+              node build-offbeat.cjs
+              node --test offbeat.test.cjs
+            fi
             git push origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v3
