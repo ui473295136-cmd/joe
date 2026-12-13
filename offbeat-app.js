@@ -51,7 +51,7 @@ if(vs.length>3)c.append(button(isExpanded?'收起出发日期':'查看全部 '+v
 function advancedMatch(v){const c=$('cabin').value,l=$('language').value,from=$('fromDate').value,to=$('toDate').value;return (!c||(v.cabins||[]).some(x=>x.name===c))&&(!l||(l==='cn'?v.language.includes('CN'):v.language.includes('英语')||v.language.includes('EN')))&&(!from||v.start>=from)&&(!to||v.start<=to);}
 for(const [id,items] of [['cabin',D.voyages.flatMap(v=>(v.cabins||[]).map(c=>c.name))]])for(const x of [...new Set(items)].sort())opt($(id),x,x);
 
-let filters={},draft={},draftQuery='',draftSort='date';
+let filters={},draft={},draftQuery='',draftSort='date',clearCalendarOnApply=false;
 const filterRoot=$('homeFilters'),filterToggle=$('filterToggle');
 const liveVoyages=D.voyages.filter(v=>v.listed!==false&&!v.duplicateOf&&v.start>=new Date().toISOString().slice(0,10));
 const unique=a=>[...new Set(a.filter(Boolean))];
@@ -98,7 +98,7 @@ const rows=new Map(liveVoyages.map(v=>[v.id,Object.fromEntries(specs.map(([k,t,f
 function facetMatch(v,state,skip){const r=rows.get(v.id);if(!r)return false;return Object.entries(state).every(([k,vals])=>k===skip||!vals.length||vals.some(x=>r[k]?.includes(x)));}
 function queryMatch(v,q){const s=S.get(v.ship),source=[v.title,v.originalTitle,v.id,s.name,s.cn,s.company,v.ports,...v.tags,...v.route].join(' '),translated=window.OffbeatI18n?.translate(source)||'';return !q||(source+' '+translated).toLowerCase().includes(q.trim().toLowerCase());}
 function compareVoyages(a,b){const order=$('sort').value,pa=converted(a),pb=converted(b);if(order==='price'||order==='price-desc'){if(Number.isFinite(pa)!==Number.isFinite(pb))return Number.isFinite(pa)?-1:1;if(Number.isFinite(pa)&&pa!==pb)return order==='price'?pa-pb:pb-pa;}if(order==='days'&&days(a)!==days(b))return days(a)-days(b);return a.start.localeCompare(b.start)||a.end.localeCompare(b.end)||a.id.localeCompare(b.id);}
-function scoped(q){return liveVoyages.filter(v=>(region==='all'||v.region===region)&&(!onlyFav||fav.has(v.id))&&(!shipFilter||shipFilter===v.ship)&&queryMatch(v,q));}
+function scoped(q){return liveVoyages.filter(v=>(clearCalendarOnApply||(!$('fromDate').value||v.start>=$('fromDate').value)&&(!$('toDate').value||v.start<=$('toDate').value))&&(region==='all'||v.region===region)&&(!onlyFav||fav.has(v.id))&&(!shipFilter||shipFilter===v.ship)&&queryMatch(v,q));}
 function updateFilterBadge(){if(!filterToggle)return;const n=Object.values(filters).reduce((a,b)=>a+b.length,0)+($('q').value.trim()?1:0);filterToggle.textContent=n?'筛选 · '+n:'筛选';}
 function setupFilters(){
  if(!filterRoot||!filterToggle)return;
@@ -107,7 +107,7 @@ function setupFilters(){
  const scroll=e('div',undefined,'facet-scroll'),search=e('input');search.type='search';search.placeholder='搜索船名、目的地或航线';search.setAttribute('aria-label','搜索航次');const content=e('div');
  const sort=e('select');sort.setAttribute('aria-label','价格排序');for(const [v,t] of [['date','出发日期'],['price','价格从低到高'],['price-desc','价格从高到低'],['days','天数从短到长']])opt(sort,v,t);
  const sr=e('div',undefined,'facet-sort');sr.append(e('strong','排序方式'),sort);scroll.append(search,sr,content);
- const foot=e('div',undefined,'facet-foot'),clear=button('全部清除','facet-clear',()=>{draft={};draftQuery='';draftSort='date';search.value='';sort.value='date';draw();}),apply=button('显示航次','facet-apply',()=>{filters=JSON.parse(JSON.stringify(draft));$('q').value=draftQuery;$('sort').value=draftSort;for(const id of ['month','company','duration','cabin','language','fromDate','toDate'])$(id).value='';page=0;expanded.clear();render();d.close();$('voyages').scrollIntoView({block:'start'});});foot.append(clear,apply);d.append(head,scroll,foot);document.body.append(d);
+ const foot=e('div',undefined,'facet-foot'),clear=button('全部清除','facet-clear',()=>{draft={};draftQuery='';draftSort='date';clearCalendarOnApply=true;search.value='';sort.value='date';draw();}),apply=button('显示航次','facet-apply',()=>{filters=JSON.parse(JSON.stringify(draft));$('q').value=draftQuery;$('sort').value=draftSort;for(const id of ['month','company','duration','cabin','language'])$(id).value='';if(clearCalendarOnApply){$('fromDate').value='';$('toDate').value='';}page=0;expanded.clear();render();d.close();$('voyages').scrollIntoView({block:'start'});});foot.append(clear,apply);d.append(head,scroll,foot);document.body.append(d);
  let expandedCompanies=new Set(),showAllCompanies=false;
  function draw(){const base=scoped(draftQuery),universe=scoped(''),counted=base.filter(v=>facetMatch(v,draft));apply.textContent='显示 '+counted.length+' 个航次';content.replaceChildren();
  for(const [key,title] of specs){let values=unique(universe.flatMap(v=>rows.get(v.id)[key]||[]));if(key==='available'&&!values.length)values=['仅看可订'];if(!values.length)continue;
@@ -119,7 +119,7 @@ function setupFilters(){
  else{if(key==='duration')values=['10天及以内','11–15天','16–20天','21天及以上'].filter(x=>values.includes(x));else if(key==='transport')values=['飞去船回','船去飞回','飞去飞回','船去船回','飞船组合','异地上下船'].filter(x=>values.includes(x));else values.sort((a,b)=>(counts.get(b)||0)-(counts.get(a)||0));block.append(chipRow(values));}
  if(key==='available')block.append(e('p','仅统计近期船司明确显示有余位的航次，未确认余位不计入。','facet-note'));if(key==='occupancy')block.append(e('p','按已知房型最大入住人数筛选，实际可住人数以船方确认为准。','facet-note'));if(key==='balcony')block.append(e('p','仅统计已有明确阳台房资料的船只。','facet-note'));content.append(block);
  }}
- filterToggle.onclick=()=>{draft=JSON.parse(JSON.stringify(filters));draftQuery=$('q').value;draftSort=$('sort').value;search.value=draftQuery;sort.value=draftSort;draw();d.showModal();scroll.scrollTop=0;};
+ filterToggle.onclick=()=>{clearCalendarOnApply=false;draft=JSON.parse(JSON.stringify(filters));draftQuery=$('q').value;draftSort=$('sort').value;search.value=draftQuery;sort.value=draftSort;draw();d.showModal();scroll.scrollTop=0;};
  search.oninput=()=>{draftQuery=search.value;draw();};sort.onchange=()=>{draftSort=sort.value;};d.addEventListener('close',()=>{document.body.classList.remove('facet-open');filterToggle.setAttribute('aria-expanded','false');});filterToggle.addEventListener('click',()=>{if(d.open){document.body.classList.add('facet-open');filterToggle.setAttribute('aria-expanded','true');}});
 }
 setupFilters();
@@ -141,7 +141,7 @@ function openCalendar(){
  const today=new Date().toISOString().slice(0,10);
  const from=e('input'),to=e('input');from.type=to.type='date';from.min=to.min=today;from.value=$('fromDate').value;to.value=$('toDate').value;
  const fields=e('div',undefined,'calendar-range');for(const [label,input] of [['最早出发',from],['最晚出发',to]]){const l=e('label',label);l.append(input);fields.append(l);}
- let view=(from.value||list[0]?.start||today).slice(0,7);
+ let view=(from.value||list.map(v=>v.start).sort()[0]||today).slice(0,7);
  const top=e('div',undefined,'calendar-top'),label=e('strong'),grid=e('div',undefined,'calendar-grid'),tip=e('p','点击日期查看当天出发的航次，也可选择日期范围。','company');
  const step=n=>{const [y,m]=view.split('-').map(Number);view=new Date(Date.UTC(y,m-1+n,1)).toISOString().slice(0,7);draw();};
  top.append(button('‹','outline',()=>step(-1)),label,button('›','outline',()=>step(1)));
