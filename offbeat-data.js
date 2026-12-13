@@ -50,7 +50,7 @@ window.OFFBEAT_DATA = {
       "name": "Hondius",
       "cn": "洪迪厄斯号",
       "company": "Oceanwide Expeditions",
-      "capacity": null,
+      "capacity": 170,
       "source": "https://oceanwide-expeditions.com/our-fleet/m-v-hondius"
     },
     {
@@ -66,7 +66,7 @@ window.OFFBEAT_DATA = {
       "name": "Ortelius",
       "cn": "奥特里斯号",
       "company": "Oceanwide Expeditions",
-      "capacity": null,
+      "capacity": 108,
       "source": "https://oceanwide-expeditions.com/our-fleet/m-v-ortelius"
     },
     {
@@ -166,7 +166,8 @@ window.OFFBEAT_DATA = {
           "price": 9650,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c1",
@@ -176,7 +177,8 @@ window.OFFBEAT_DATA = {
           "price": 10800,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c2",
@@ -186,7 +188,8 @@ window.OFFBEAT_DATA = {
           "price": 11900,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c3",
@@ -196,7 +199,8 @@ window.OFFBEAT_DATA = {
           "price": 12350,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "12–14㎡"
         },
         {
           "id": "c4",
@@ -206,7 +210,8 @@ window.OFFBEAT_DATA = {
           "price": 13600,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "19–21㎡"
         },
         {
           "id": "c5",
@@ -216,7 +221,8 @@ window.OFFBEAT_DATA = {
           "price": 14350,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "20–21㎡"
         },
         {
           "id": "c6",
@@ -226,7 +232,8 @@ window.OFFBEAT_DATA = {
           "price": 15250,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "19–20㎡"
         },
         {
           "id": "c7",
@@ -236,7 +243,8 @@ window.OFFBEAT_DATA = {
           "price": 17500,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "27㎡"
         }
       ]
     },
@@ -328,7 +336,8 @@ window.OFFBEAT_DATA = {
           "price": 17400,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c1",
@@ -338,7 +347,8 @@ window.OFFBEAT_DATA = {
           "price": 19500,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c2",
@@ -348,7 +358,8 @@ window.OFFBEAT_DATA = {
           "price": 21450,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c3",
@@ -358,7 +369,8 @@ window.OFFBEAT_DATA = {
           "price": 22300,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "12–14㎡"
         },
         {
           "id": "c4",
@@ -368,7 +380,8 @@ window.OFFBEAT_DATA = {
           "price": 24500,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "19–21㎡"
         },
         {
           "id": "c5",
@@ -378,7 +391,8 @@ window.OFFBEAT_DATA = {
           "price": 25900,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "20–21㎡"
         },
         {
           "id": "c6",
@@ -388,7 +402,8 @@ window.OFFBEAT_DATA = {
           "price": 27500,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "19–20㎡"
         },
         {
           "id": "c7",
@@ -398,7 +413,8 @@ window.OFFBEAT_DATA = {
           "price": 31500,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "27㎡"
         }
       ]
     },
@@ -482,7 +498,8 @@ window.OFFBEAT_DATA = {
           "price": 11600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "约12.5㎡"
         },
         {
           "id": "c1",
@@ -502,7 +519,8 @@ window.OFFBEAT_DATA = {
           "price": 14250,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "约12.5㎡"
         },
         {
           "id": "c3",
@@ -512,7 +530,8 @@ window.OFFBEAT_DATA = {
           "price": 14900,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "约12.5㎡"
         },
         {
           "id": "c4",
@@ -522,7 +541,8 @@ window.OFFBEAT_DATA = {
           "price": 16400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "约12.5㎡"
         },
         {
           "id": "c5",
@@ -532,7 +552,8 @@ window.OFFBEAT_DATA = {
           "price": 17250,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "约21㎡"
         }
       ]
     },
@@ -723,7 +744,8 @@ window.OFFBEAT_DATA = {
           "price": 7800,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c1",
@@ -733,7 +755,8 @@ window.OFFBEAT_DATA = {
           "price": 8850,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c2",
@@ -743,7 +766,8 @@ window.OFFBEAT_DATA = {
           "price": 9650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "13–16㎡"
         },
         {
           "id": "c3",
@@ -753,7 +777,8 @@ window.OFFBEAT_DATA = {
           "price": 10100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "12–14㎡"
         },
         {
           "id": "c4",
@@ -763,7 +788,8 @@ window.OFFBEAT_DATA = {
           "price": 11150,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "19–21㎡"
         },
         {
           "id": "c5",
@@ -773,7 +799,8 @@ window.OFFBEAT_DATA = {
           "price": 11700,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "20–21㎡"
         },
         {
           "id": "c6",
@@ -783,7 +810,8 @@ window.OFFBEAT_DATA = {
           "price": 12200,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "19–20㎡"
         },
         {
           "id": "c7",
@@ -793,7 +821,8 @@ window.OFFBEAT_DATA = {
           "price": 14150,
           "status": "1间舱",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "area": "27㎡"
         }
       ]
     },
@@ -844,7 +873,8 @@ window.OFFBEAT_DATA = {
           "price": 3300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "13–16㎡"
         },
         {
           "id": "c1",
@@ -854,7 +884,8 @@ window.OFFBEAT_DATA = {
           "price": 3900,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "13–16㎡"
         },
         {
           "id": "c2",
@@ -864,7 +895,8 @@ window.OFFBEAT_DATA = {
           "price": 4700,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "13–16㎡"
         },
         {
           "id": "c3",
@@ -874,7 +906,8 @@ window.OFFBEAT_DATA = {
           "price": 4950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "12–14㎡"
         },
         {
           "id": "c4",
@@ -884,7 +917,8 @@ window.OFFBEAT_DATA = {
           "price": 5350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "19–21㎡"
         },
         {
           "id": "c5",
@@ -894,7 +928,8 @@ window.OFFBEAT_DATA = {
           "price": 5950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "20–21㎡"
         },
         {
           "id": "c6",
@@ -904,7 +939,8 @@ window.OFFBEAT_DATA = {
           "price": 7700,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "19–20㎡"
         },
         {
           "id": "c7",
@@ -914,7 +950,8 @@ window.OFFBEAT_DATA = {
           "price": 8700,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "27㎡"
         }
       ]
     },
@@ -1066,7 +1103,8 @@ window.OFFBEAT_DATA = {
           "price": 6250,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "13–16㎡"
         },
         {
           "id": "c1",
@@ -1076,7 +1114,8 @@ window.OFFBEAT_DATA = {
           "price": 7800,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "13–16㎡"
         },
         {
           "id": "c2",
@@ -1086,7 +1125,8 @@ window.OFFBEAT_DATA = {
           "price": 9150,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "13–16㎡"
         },
         {
           "id": "c3",
@@ -1096,7 +1136,8 @@ window.OFFBEAT_DATA = {
           "price": 9900,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "12–14㎡"
         },
         {
           "id": "c4",
@@ -1106,7 +1147,8 @@ window.OFFBEAT_DATA = {
           "price": 10750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "19–21㎡"
         },
         {
           "id": "c5",
@@ -1116,7 +1158,8 @@ window.OFFBEAT_DATA = {
           "price": 11950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "20–21㎡"
         },
         {
           "id": "c6",
@@ -1126,7 +1169,8 @@ window.OFFBEAT_DATA = {
           "price": 13600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "19–20㎡"
         },
         {
           "id": "c7",
@@ -1136,7 +1180,8 @@ window.OFFBEAT_DATA = {
           "price": 14685,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": null,
+          "area": "27㎡"
         }
       ]
     },
@@ -1159,7 +1204,7 @@ window.OFFBEAT_DATA = {
         "法罗群岛",
         "冰岛"
       ],
-      "source": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/",
+      "source": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/353/",
       "note": "公开页面报价存在更新差异，暂不展示价格。",
       "highlights": [
         "不列颠群岛、法罗与冰岛海岛探索",
