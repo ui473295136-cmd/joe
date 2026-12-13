@@ -1,4 +1,4 @@
-name: Yinwai QA and Pages
+name: Planet Offbeat QA and Pages
 on:
   push:
     branches: [main]
@@ -8,7 +8,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: yinwai-pages
+  group: offbeat-pages
   cancel-in-progress: true
 jobs:
   qa:
@@ -19,22 +19,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Music toolkit unit tests
-        run: node --test yinwai-qa.test.cjs
-      - name: Install browser test dependencies
+      - name: Catalog validation
+        run: node --test offbeat.test.cjs
+      - name: Install browser QA
         run: |
-          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2 jsqr@1.4.0 qrcode@1.5.4
-          mkdir -p vendor
-          cp node_modules/jsqr/dist/jsQR.js vendor/jsQR.js
-          cp node_modules/jsqr/LICENSE vendor/jsQR.LICENSE
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
           npx playwright install --with-deps chromium webkit
       - name: Responsive browser regression
-        run: node yinwai-browser-qa.cjs
-      - name: Package only Yinwai public files
+        run: node offbeat-browser.test.cjs
+      - name: Package Planet Offbeat only
         run: |
           mkdir -p _site
-          cp index.html yinwai-core.js yinwai-workspace.js yinwai-youtube.js yinwai-provider-config.js _site/
-          cp -r vendor _site/vendor
+          cp index.html offbeat-data.js offbeat-app.js _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
