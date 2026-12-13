@@ -27,6 +27,22 @@ jobs:
           npx playwright install --with-deps chromium webkit
       - name: Responsive browser regression
         run: node yinwai-browser-qa.cjs
+      - name: Verify live import endpoint once (no accounts or user data)
+        if: contains(github.event.head_commit.message, '[live-check]')
+        continue-on-error: true
+        run: |
+          node --input-type=module <<'NODE'
+          const endpoint='https://soundiiz.com/go/import-playlist';
+          const origin='https://ui473295136-cmd.github.io';
+          const pre=await fetch(endpoint,{method:'OPTIONS',headers:{Origin:origin,'Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type'},signal:AbortSignal.timeout(20000)});
+          const allow=pre.headers.get('access-control-allow-origin');
+          console.log('LIVE PREFLIGHT',pre.status,'allow origin',allow,'methods',pre.headers.get('access-control-allow-methods'),'headers',pre.headers.get('access-control-allow-headers'));
+          const r=await fetch(endpoint,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({title:'Yinwai connectivity check',sourceName:'音外',destination:'applemusicapp',tracklist:[{title:'晴天',artists:['周杰伦']}]}),signal:AbortSignal.timeout(20000)});
+          const result=await r.json().catch(()=>({}));
+          let link=false;try{const u=new URL(result.shareUrl);link=u.origin==='https://soundiiz.com'&&u.pathname.startsWith('/go/import-playlist/');}catch{}
+          console.log('LIVE POST',r.status,'provider status',result.status,'accepted',result.nbTracks,'valid link',link,'allow origin',r.headers.get('access-control-allow-origin'));
+          if(!r.ok||result.status!=='success'||result.nbTracks!==1||!link)process.exitCode=1;
+          NODE
       - name: Package only Yinwai public files
         run: |
           mkdir -p _site
