@@ -85,7 +85,7 @@ const specs=[
 ];
 const rows=new Map(liveVoyages.map(v=>[v.id,Object.fromEntries(specs.map(([k,t,f])=>[k,unique(f(v))]))]));
 function facetMatch(v,state,skip){const r=rows.get(v.id);if(!r)return false;return Object.entries(state).every(([k,vals])=>k===skip||!vals.length||vals.some(x=>r[k]?.includes(x)));}
-function queryMatch(v,q){const s=S.get(v.ship);return !q||[v.title,v.originalTitle,v.id,s.name,s.cn,s.company,v.ports,...v.tags,...v.route].join(' ').toLowerCase().includes(q.trim().toLowerCase());}
+function queryMatch(v,q){const s=S.get(v.ship),source=[v.title,v.originalTitle,v.id,s.name,s.cn,s.company,v.ports,...v.tags,...v.route].join(' '),translated=window.OffbeatI18n?.translate(source)||'';return !q||(source+' '+translated).toLowerCase().includes(q.trim().toLowerCase());}
 function compareVoyages(a,b){const order=$('sort').value,pa=converted(a),pb=converted(b);if(order==='price'||order==='price-desc'){if(Number.isFinite(pa)!==Number.isFinite(pb))return Number.isFinite(pa)?-1:1;if(Number.isFinite(pa)&&pa!==pb)return order==='price'?pa-pb:pb-pa;}if(order==='days'&&days(a)!==days(b))return days(a)-days(b);return a.start.localeCompare(b.start)||a.end.localeCompare(b.end)||a.id.localeCompare(b.id);}
 function scoped(q){return liveVoyages.filter(v=>(region==='all'||v.region===region)&&(!onlyFav||fav.has(v.id))&&(!shipFilter||shipFilter===v.ship)&&queryMatch(v,q));}
 function updateFilterBadge(){if(!filterToggle)return;const n=Object.values(filters).reduce((a,b)=>a+b.length,0)+($('q').value.trim()?1:0);filterToggle.textContent=n?'筛选 · '+n:'筛选';}
