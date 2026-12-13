@@ -1433,17 +1433,17 @@
       "activities": [
         {
           "name": "入门皮划艇",
-          "amount": 275.0,
+          "amount": 275,
           "currency": "EUR"
         },
         {
           "name": "露营",
-          "amount": 250.0,
+          "amount": 250,
           "currency": "EUR"
         },
         {
           "name": "潜水",
-          "amount": 700.0,
+          "amount": 700,
           "currency": "EUR"
         }
       ],
@@ -1514,7 +1514,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 700.0,
+          "amount": 700,
           "currency": "EUR"
         }
       ],
@@ -1719,7 +1719,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 1600.0,
+          "amount": 1600,
           "currency": "EUR"
         }
       ],
@@ -1785,12 +1785,12 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         },
         {
           "name": "浮潜",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -1856,12 +1856,12 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         },
         {
           "name": "浮潜",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -1902,7 +1902,7 @@
         },
         {
           "name": "皮划艇",
-          "amount": 500.0,
+          "amount": 500,
           "currency": "EUR"
         }
       ],
@@ -2029,7 +2029,7 @@
       "activities": [
         {
           "name": "皮划艇",
-          "amount": 500.0,
+          "amount": 500,
           "currency": "EUR"
         }
       ],
@@ -2083,7 +2083,7 @@
       "activities": [
         {
           "name": "皮划艇",
-          "amount": 500.0,
+          "amount": 500,
           "currency": "EUR"
         }
       ],
@@ -2137,7 +2137,7 @@
       "activities": [
         {
           "name": "皮划艇",
-          "amount": 500.0,
+          "amount": 500,
           "currency": "EUR"
         }
       ],
@@ -4136,7 +4136,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 1450.0,
+          "amount": 1450,
           "currency": "EUR"
         },
         {
@@ -4295,12 +4295,12 @@
       "activities": [
         {
           "name": "皮划艇",
-          "amount": 550.0,
+          "amount": 550,
           "currency": "EUR"
         },
         {
           "name": "露营",
-          "amount": 250.0,
+          "amount": 250,
           "currency": "EUR"
         }
       ],
@@ -4452,7 +4452,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -4518,7 +4518,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 950.0,
+          "amount": 950,
           "currency": "EUR"
         }
       ],
@@ -4619,7 +4619,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 1100.0,
+          "amount": 1100,
           "currency": "EUR"
         }
       ],
@@ -4685,7 +4685,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -4723,7 +4723,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -4761,7 +4761,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -4827,7 +4827,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 800.0,
+          "amount": 800,
           "currency": "EUR"
         }
       ],
@@ -6031,7 +6031,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 650.0,
+          "amount": 650,
           "currency": "EUR"
         }
       ],
@@ -7369,7 +7369,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 900.0,
+          "amount": 900,
           "currency": "EUR"
         }
       ],
@@ -7534,7 +7534,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 1600.0,
+          "amount": 1600,
           "currency": "EUR"
         }
       ],
@@ -7605,7 +7605,7 @@
       "activities": [
         {
           "name": "入门皮划艇",
-          "amount": 275.0,
+          "amount": 275,
           "currency": "EUR"
         }
       ],
@@ -8013,12 +8013,12 @@
       "activities": [
         {
           "name": "皮划艇",
-          "amount": 600.0,
+          "amount": 600,
           "currency": "EUR"
         },
         {
           "name": "露营",
-          "amount": 275.0,
+          "amount": 275,
           "currency": "EUR"
         }
       ],
@@ -8153,7 +8153,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 950.0,
+          "amount": 950,
           "currency": "EUR"
         }
       ],
@@ -8335,7 +8335,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 1250.0,
+          "amount": 1250,
           "currency": "EUR"
         }
       ],
@@ -8401,7 +8401,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 1050.0,
+          "amount": 1050,
           "currency": "EUR"
         }
       ],
@@ -8501,12 +8501,12 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 900.0,
+          "amount": 900,
           "currency": "EUR"
         },
         {
           "name": "浮潜",
-          "amount": 900.0,
+          "amount": 900,
           "currency": "EUR"
         }
       ],
@@ -8572,12 +8572,12 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 900.0,
+          "amount": 900,
           "currency": "EUR"
         },
         {
           "name": "浮潜",
-          "amount": 900.0,
+          "amount": 900,
           "currency": "EUR"
         }
       ],
@@ -9801,7 +9801,7 @@
       "activities": [
         {
           "name": "潜水",
-          "amount": 720.0,
+          "amount": 720,
           "currency": "EUR"
         }
       ],
@@ -10713,6 +10713,74 @@
       },
       "checked": "2026-12-13T08:39:56.962259+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-28-east-greenland-scoresby-sund-northern-lights-fly-sail"
+    },
+    "NY-66exp-2027-02-10-seaventure-voyage-215": {
+      "source": "https://www.newayer.com/trips/66exp-2027-02-10-seaventure-voyage-215/",
+      "officialPage": "https://www.66expeditions.com/routeDetails?cruiseId=8&lang=zh&voyageId=215",
+      "checked": "2026-12-13",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 集合入住酒店"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "乌斯怀亚 · 前往码头登船 · 安全说明"
+        },
+        {
+          "startDay": 3,
+          "endDay": 4,
+          "summary": "德雷克海峡 · 海上航行 · 极地讲座"
+        },
+        {
+          "startDay": 5,
+          "endDay": 11,
+          "summary": "南设得兰群岛与南极半岛 · 冲锋舟巡游、登陆与野生动物观察 · 视海冰及天气尝试穿越南极圈及访问长城站所在区域"
+        },
+        {
+          "startDay": 12,
+          "endDay": 13,
+          "summary": "德雷克海峡 · 返回南美洲 · 航程回顾"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "乌斯怀亚 · 早餐后离船"
+        }
+      ],
+      "highlights": [
+        "7天南极区域探险",
+        "视条件尝试穿越南极圈",
+        "冰山峡湾冲锋舟巡游",
+        "企鹅、海豹及鲸类观察机会",
+        "有机会访问长城站所在区域"
+      ],
+      "activities": [
+        {
+          "name": "南极皮划艇单次体验",
+          "amount": 255,
+          "currency": "USD"
+        },
+        {
+          "name": "火地岛国家公园岸上观光",
+          "amount": 335,
+          "currency": "USD"
+        }
+      ],
+      "includes": [
+        "首日乌斯怀亚酒店1晚（含早餐）及登船日指定团队接送",
+        "船上住宿、餐食、探险讲座及常规登陆和冲锋舟巡游",
+        "防水极地外套、登陆防水靴借用及每人10GB网络",
+        "港口、许可及登陆费用"
+      ],
+      "excludes": [
+        "邮轮服务费每人每晚15美元",
+        "未注明的机票、酒店和接送",
+        "签证、保险、防水裤及个人消费",
+        "另付费活动及附加套餐"
+      ]
     }
   }
 }
