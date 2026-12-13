@@ -1,5 +1,5 @@
 const {test}=require('node:test'),assert=require('node:assert/strict');
-const {dates,fare,parseOceanwide,parsePoseidon,parseDays,merge,feeds}=require('./sync-offbeat.cjs');
+const {dates,fare,parseOceanwide,parsePoseidon,parseNewayer,parseDays,merge,feeds}=require('./sync-offbeat.cjs');
 const now='2026-12-13T07:00:00.000Z';
 test('cross-year dates and valid calendar dates',()=>{assert.deepEqual(dates('28 Dec - 8 Jan, 2027'),{start:'2026-12-28',end:'2027-01-08'});assert.equal(dates('30 Feb 8 Mar 2027'),null);});
 test('price currency, discounted price, and explicit stock only',()=>{assert.deepEqual(fare('% 12,000 USD 9,000 USD 2 Female'),{price:9000,originalPrice:12000,status:'2个女性拼房床位'});assert.equal(fare('9650 USD Waitlist').status,'候补');assert.equal(fare('9650 USD').status,'待确认');assert.throws(()=>fare('9650 USD 8500 USD'));});
@@ -8,3 +8,5 @@ test('Poseidon uses departure-specific price, not generic itinerary card price',
 test('partial or empty responses never overwrite existing catalog',()=>{const d={voyages:[{id:'HDS26-27',start:'2027-01-06'}],ships:[],regions:[],points:{}};const original=JSON.stringify(d);assert.throws(()=>merge(d,feeds[0],{rows:[],errors:0,candidates:0},now));assert.equal(JSON.stringify(d),original);});
 
 test('daily itinerary extracts factual locations and rejects missing days',()=>{const v={start:'2027-01-06',end:'2027-01-08'};const h='<h2>Day 1: Embarkation</h2><p>Embark in Ushuaia</p><h2>Day 2 - 3: At Sea</h2><p>Drake Passage</p>';const r=parseDays(h,v);assert.equal(r.length,2);assert.ok(r[0].places.includes('乌斯怀亚'));assert.ok(r[1].places.includes('德雷克海峡'));assert.deepEqual(parseDays('<h2>Day 1: Ushuaia</h2>',v),[]);});
+
+test('Newayer index keeps exact date and original currency, ignores non-ticket links',()=>{const h='<article><h3><a href="/trips/ponant-test/">北冕号 · 12天南极半岛</a></h3><p>2027年1月1日 – 1月12日 · 12天</p><p>庞洛邮轮 PONANT · 北冕号 Le Boréal</p><p>€15,113.50 起</p></article><h3><a href="/about/">关于</a></h3>';const r=parseNewayer(h,'https://www.newayer.com/tickets/',now);assert.equal(r.errors,0);assert.equal(r.rows.length,1);assert.equal(r.rows[0].currency,'EUR');assert.equal(r.rows[0].price,15113.5);assert.equal(r.rows[0].start,'2027-01-01');assert.equal(r.ships[0].name,'Le Boréal');});
