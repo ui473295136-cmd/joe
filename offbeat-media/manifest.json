@@ -1266,7 +1266,27 @@
         }
       ]
     },
-    "magellan-discoverer": {}
+    "magellan-discoverer": {
+      "photo": {
+        "file": "offbeat-media/a519808b81cf8bb79d5e.jpg",
+        "source": "https://www.antarctica21.com/_a/cdn.prod.website-files.com/66f12032b3f2015fa639ef3e/6af314f28c66ae0655c59660_Magellan%20Discoverer%27s%20Arrival%20in%20Punta%20Arenas_Francisco%20Andreas%20Gomez.jpg",
+        "page": "https://www.antarctica21.com/ship/magellan-discoverer"
+      },
+      "catalog": [
+        {
+          "en": "Grand Veranda Suite",
+          "area": "",
+          "deck": "",
+          "capacity": "",
+          "features": [],
+          "photo": {
+            "file": "offbeat-media/5752f6e3ebc6d138540c.jpg",
+            "source": "https://www.antarctica21.com/_a/cdn.prod.website-files.com/66f12032b3f2015fa639ef3e/6af3137b5dfa668f364171dd_A21%20_%202026%20_%20Magellan%20Discoverer%20_%20Tom%20Arban%20_%20grand%20veranda%20suite%20(080).jpg",
+            "page": "https://www.antarctica21.com/ship/magellan-discoverer"
+          }
+        }
+      ]
+    }
   },
   "voyages": {
     "HDS25-27": {
@@ -1275,7 +1295,79 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac823600ee4948433861.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 7,
+          "summary": "南极半岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 欺骗岛 · 半月岛 · 海上航行 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "入门皮划艇",
+          "amount": 275.0,
+          "currency": "EUR"
+        },
+        {
+          "name": "露营",
+          "amount": 250.0,
+          "currency": "EUR"
+        },
+        {
+          "name": "潜水",
+          "amount": 700.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS26-27": {
       "map": {
@@ -1283,7 +1375,69 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac83e6c32b8927794635.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 7,
+          "summary": "南极半岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 欺骗岛 · 半月岛 · 海上航行 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "潜水",
+          "amount": 700.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS27-27": {
       "map": {
@@ -1291,7 +1445,92 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a9580b35320b028895980.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 3,
+          "summary": "福克兰群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 4,
+          "endDay": 4,
+          "summary": "福克兰群岛"
+        },
+        {
+          "startDay": 5,
+          "endDay": 6,
+          "summary": "南乔治亚岛"
+        },
+        {
+          "startDay": 7,
+          "endDay": 10,
+          "summary": "南乔治亚岛 · 奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 13,
+          "endDay": 14,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 15,
+          "endDay": 16,
+          "summary": "德雷克海峡 · 南极半岛 · 南设得兰群岛 · 象岛 · 海上航行 · 企鹅观察机会"
+        },
+        {
+          "startDay": 17,
+          "endDay": 18,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 19,
+          "endDay": 19,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS29-27": {
       "map": {
@@ -1299,7 +1538,109 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a95847c3035f025618787.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 3,
+          "summary": "福克兰群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 4,
+          "endDay": 4,
+          "summary": "福克兰群岛"
+        },
+        {
+          "startDay": 5,
+          "endDay": 6,
+          "summary": "南乔治亚岛"
+        },
+        {
+          "startDay": 7,
+          "endDay": 10,
+          "summary": "南乔治亚岛 · 奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "奥克尼群岛"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "象岛 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "南极半岛"
+        },
+        {
+          "startDay": 15,
+          "endDay": 15,
+          "summary": "南设得兰群岛 · 欺骗岛 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 16,
+          "endDay": 20,
+          "summary": "德雷克海峡 · 南极圈 · 尼科港 · 天堂湾 · 海上航行 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 21,
+          "endDay": 22,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 23,
+          "endDay": 23,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "潜水",
+          "amount": 1600.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS30-27": {
       "map": {
@@ -1307,7 +1648,69 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac87c1988b2209703585.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 登船 · 海上航行 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "潜水",
+          "amount": 800.0,
+          "currency": "EUR"
+        },
+        {
+          "name": "浮潜",
+          "amount": 800.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS31-27": {
       "map": {
@@ -1315,7 +1718,69 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac8825533c0405330917.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 登船 · 海上航行 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "潜水",
+          "amount": 800.0,
+          "currency": "EUR"
+        },
+        {
+          "name": "浮潜",
+          "amount": 800.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS02C27": {
       "map": {
@@ -1323,7 +1788,39 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media693808ff9f801601522100.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "航次费用包含"
+        },
+        {
+          "name": "皮划艇",
+          "amount": 500.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS02-27": {
       "map": {
@@ -1331,7 +1828,71 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media692858d2af646037750989.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "阿伯丁"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 4,
+          "summary": "冰岛 · 扬马延岛 · 海上航行"
+        },
+        {
+          "startDay": 5,
+          "endDay": 5,
+          "summary": "扬马延岛"
+        },
+        {
+          "startDay": 6,
+          "endDay": 8,
+          "summary": "斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 9,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "航次费用包含"
+        }
+      ]
     },
     "HDS03-27": {
       "map": {
@@ -1339,7 +1900,52 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926c9f775b43549878603.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 格陵兰 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "amount": 500.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS04-27": {
       "map": {
@@ -1347,7 +1953,52 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926cace248f0071750599.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 格陵兰 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "amount": 500.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS05-27": {
       "map": {
@@ -1355,7 +2006,52 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926cb877453d104587878.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 格陵兰 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "amount": 500.0,
+          "currency": "EUR"
+        }
+      ]
     },
     "HDS07-27": {
       "map": {
@@ -1363,7 +2059,45 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926d3a9f3167514861196.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS08-27": {
       "map": {
@@ -1371,7 +2105,45 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926d4ba6059a967208300.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS11-27": {
       "map": {
@@ -1379,7 +2151,95 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a17ec9bc9a79239415998.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 3,
+          "endDay": 5,
+          "summary": "格陵兰"
+        },
+        {
+          "startDay": 6,
+          "endDay": 6,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 7,
+          "endDay": 7,
+          "summary": "斯科斯比峡湾 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "计划冲锋舟活动"
+        },
+        {
+          "startDay": 9,
+          "endDay": 9,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "斯科斯比峡湾"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "格陵兰"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "冰岛 · 海上航行"
+        },
+        {
+          "startDay": 15,
+          "endDay": 15,
+          "summary": "雷克雅未克 · 阿克雷里 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS21-27": {
       "map": {
@@ -1387,7 +2247,91 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a958b777a6c0861561579.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "福克兰群岛 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 4,
+          "summary": "福克兰群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 5,
+          "endDay": 5,
+          "summary": "福克兰群岛"
+        },
+        {
+          "startDay": 6,
+          "endDay": 7,
+          "summary": "南乔治亚岛"
+        },
+        {
+          "startDay": 8,
+          "endDay": 11,
+          "summary": "南乔治亚岛 · 奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "奥克尼群岛"
+        },
+        {
+          "startDay": 14,
+          "endDay": 15,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 16,
+          "endDay": 18,
+          "summary": "德雷克海峡 · 南极半岛 · 南设得兰群岛 · 象岛 · 欺骗岛 · 半月岛 · 海上航行 · 企鹅观察机会"
+        },
+        {
+          "startDay": 19,
+          "endDay": 20,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 21,
+          "endDay": 21,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS22-27": {
       "map": {
@@ -1395,7 +2339,57 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media69493efb5a2be737528444.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds22-27-basecamp"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 10,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 半月岛 · 海上航行 · 计划冲锋舟活动 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 12,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS23-27": {
       "map": {
@@ -1403,7 +2397,57 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media69493f485a65d638609316.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds23-27-basecamp"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 10,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 半月岛 · 海上航行 · 计划冲锋舟活动 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 12,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS24-27": {
       "map": {
@@ -1411,7 +2455,62 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6949403ea4517512705898.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds24-27-antarctica-discovery-and-learning"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 7,
+          "summary": "南极半岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 欺骗岛 · 半月岛 · 海上航行 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS27-28": {
       "map": {
@@ -1419,7 +2518,92 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a958faf04a7c895797768.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 3,
+          "summary": "福克兰群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 4,
+          "endDay": 4,
+          "summary": "福克兰群岛"
+        },
+        {
+          "startDay": 5,
+          "endDay": 6,
+          "summary": "南乔治亚岛"
+        },
+        {
+          "startDay": 7,
+          "endDay": 10,
+          "summary": "南乔治亚岛 · 奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 13,
+          "endDay": 14,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 15,
+          "endDay": 16,
+          "summary": "德雷克海峡 · 南极半岛 · 南设得兰群岛 · 象岛 · 海上航行 · 企鹅观察机会"
+        },
+        {
+          "startDay": 17,
+          "endDay": 18,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 19,
+          "endDay": 19,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS28-28": {
       "map": {
@@ -1427,7 +2611,62 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media694944580e54c382218742.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds28-28-antarctica-discovery-and-learning"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 7,
+          "summary": "南极半岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 欺骗岛 · 半月岛 · 海上航行 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS29-28": {
       "map": {
@@ -1435,7 +2674,102 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a95912838766126538397.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-28-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 3,
+          "summary": "福克兰群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 4,
+          "endDay": 4,
+          "summary": "福克兰群岛"
+        },
+        {
+          "startDay": 5,
+          "endDay": 6,
+          "summary": "南乔治亚岛"
+        },
+        {
+          "startDay": 7,
+          "endDay": 10,
+          "summary": "南乔治亚岛 · 奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "象岛 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "南极半岛"
+        },
+        {
+          "startDay": 15,
+          "endDay": 15,
+          "summary": "南设得兰群岛 · 欺骗岛 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 16,
+          "endDay": 20,
+          "summary": "德雷克海峡 · 南极圈 · 尼科港 · 天堂湾 · 海上航行 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 21,
+          "endDay": 22,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 23,
+          "endDay": 23,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS30-28": {
       "map": {
@@ -1443,7 +2777,57 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media694948d3431a2757203014.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-28-antarctica-whale-watching"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 登船 · 海上航行 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS31-28": {
       "map": {
@@ -1451,7 +2835,57 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6949495e79949076147774.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-28-antarctica-whale-watching"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 8,
+          "summary": "德雷克海峡 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 登船 · 海上航行 · 计划冲锋舟活动 · 企鹅观察机会"
+        },
+        {
+          "startDay": 9,
+          "endDay": 10,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
     },
     "HDS01-28": {
       "map": {
@@ -1459,7 +2893,905 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af187612295b133379485.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds01-28-north-spitsbergen-explorer-polar-bears-pack-ice"
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 海上航行 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ]
+    },
+    "HDS02-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 海上航行 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/a2d6c2f023a680fefb87.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af18c27907ff034818796.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-28-north-spitsbergen-explorer-polar-bears-pack-ice"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS03-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/73c128b1fa167e22c489.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af18ee169955264752165.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-28-north-spitsbergen-explorer-the-best-of-the-high-arctic"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS04-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/73c128b1fa167e22c489.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af190d1ca683920582904.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-28-north-spitsbergen-explorer-the-best-of-the-high-arctic-summer-solstice"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS05-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/73c128b1fa167e22c489.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af1930b4da02913445406.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-28-north-spitsbergen-explorer-the-best-of-the-high-arctic-summer-solstice"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS06-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 7,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 8,
+          "endDay": 8,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/73c128b1fa167e22c489.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af19444088ad555425787.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds06-28-north-spitsbergen-explorer-the-best-of-the-high-arctic"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS07-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/9d94d2de8e0c075fd304.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af1962ed124c920253596.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS08-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/9d94d2de8e0c075fd304.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af48010bf3c5982727623.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS09-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/9d94d2de8e0c075fd304.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af4832239df2733075825.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS10-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/9d94d2de8e0c075fd304.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6af483a5e8001374544772.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds10-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS11-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "斯瓦尔巴群岛 · 格陵兰 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 4,
+          "summary": "格陵兰 · 海上航行"
+        },
+        {
+          "startDay": 5,
+          "endDay": 12,
+          "summary": "格陵兰 · 斯科斯比峡湾 · 登船 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "冰岛 · 雷克雅未克 · 阿克雷里 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/6201f07343c9681fae94.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6afdb83d4656d340490241.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-28-spitsbergen-northeast-greenland-with-scoresby-sund"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS12-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "冰岛 · 阿克雷里"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "格陵兰 · 斯科斯比峡湾 · 海上航行"
+        },
+        {
+          "startDay": 3,
+          "endDay": 10,
+          "summary": "格陵兰 · 斯科斯比峡湾 · 登船 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 11,
+          "endDay": 12,
+          "summary": "斯瓦尔巴群岛 · 格陵兰 · 海上航行"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/df25198ab190e89aa1df.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6afec4379ea2d758873982.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds12-28-iceland-northeast-greenland-with-scoresby-sund"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS13-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "斯瓦尔巴群岛 · 格陵兰 · 计划冲锋舟活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 4,
+          "summary": "格陵兰 · 海上航行"
+        },
+        {
+          "startDay": 5,
+          "endDay": 12,
+          "summary": "格陵兰 · 斯科斯比峡湾 · 登船 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "海上航行"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "冰岛 · 雷克雅未克 · 阿克雷里 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/6201f07343c9681fae94.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6afdb8920e5bd549540777.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds13-28-spitsbergen-northeast-greenland-with-scoresby-sund"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS14-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "冰岛 · 阿克雷里"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "格陵兰 · 斯科斯比峡湾 · 海上航行"
+        },
+        {
+          "startDay": 3,
+          "endDay": 3,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 4,
+          "endDay": 10,
+          "summary": "格陵兰 · 斯科斯比峡湾 · 登船 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 11,
+          "endDay": 12,
+          "summary": "斯瓦尔巴群岛 · 海上航行"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "计划冲锋舟活动"
+        },
+        {
+          "startDay": 14,
+          "endDay": 14,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/f41c70b48e2c907297f6.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6afd78a058985393699161.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds14-28-northeast-greenland-extreme-iceland-to-svalbard"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "HDS15-28": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "朗伊尔城 · 斯瓦尔巴群岛"
+        },
+        {
+          "startDay": 2,
+          "endDay": 9,
+          "summary": "斯瓦尔巴群岛 · 计划冲锋舟活动 · 计划徒步"
+        },
+        {
+          "startDay": 10,
+          "endDay": 10,
+          "summary": "朗伊尔城"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/44717ee35d0182d7d1ea.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6afec8a51fc97717784247.jpg",
+        "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds15-28-north-svalbard-extreme-quest-for-the-farthest-north"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "OTL25-27": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 3,
+          "summary": "德雷克海峡 · 海上航行"
+        },
+        {
+          "startDay": 4,
+          "endDay": 10,
+          "summary": "德雷克海峡 · 南设得兰群岛 · 丹科岛 · 尼科港 · 天堂湾 · 洛克罗伊港 · 半月岛 · 海上航行 · 计划冲锋舟活动 · 计划徒步 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 12,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 13,
+          "endDay": 13,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/d76b4e55cbfa53997ca2.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac5b656b9cc969404669.jpg",
+        "page": "https://oceanwide-expeditions.com/antarctica/cruises/otl25-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
+    },
+    "OTL26-27": {
+      "itinerary": [
+        {
+          "startDay": 1,
+          "endDay": 1,
+          "summary": "乌斯怀亚 · 登船"
+        },
+        {
+          "startDay": 2,
+          "endDay": 2,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 3,
+          "endDay": 3,
+          "summary": "福克兰群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 4,
+          "endDay": 4,
+          "summary": "福克兰群岛"
+        },
+        {
+          "startDay": 5,
+          "endDay": 6,
+          "summary": "南乔治亚岛"
+        },
+        {
+          "startDay": 7,
+          "endDay": 10,
+          "summary": "南乔治亚岛 · 奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 11,
+          "endDay": 11,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 12,
+          "endDay": 12,
+          "summary": "奥克尼群岛 · 企鹅观察机会"
+        },
+        {
+          "startDay": 13,
+          "endDay": 14,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 15,
+          "endDay": 16,
+          "summary": "德雷克海峡 · 南极半岛 · 南设得兰群岛 · 象岛 · 海上航行 · 企鹅观察机会"
+        },
+        {
+          "startDay": 17,
+          "endDay": 18,
+          "summary": "船司安排探险活动"
+        },
+        {
+          "startDay": 19,
+          "endDay": 19,
+          "summary": "乌斯怀亚 · 下船或航程结束"
+        }
+      ],
+      "includes": [
+        "航程期间船上住宿及航行服务",
+        "船上全餐、点心及茶咖啡",
+        "冲锋舟巡游及船司安排的登陆活动",
+        "自然教育讲座及专业探险队服务",
+        "免费借用防水探险靴及雪鞋",
+        "乌斯怀亚登船日指定集合点至邮轮的行李运送",
+        "乌斯怀亚下船后指定团体机场接送",
+        "航程服务税及港口费用",
+        "出发前旅行资料",
+        "船上免费 Wi-Fi，每人每日 1.5 GB",
+        "赠送可重复使用水瓶"
+      ],
+      "excludes": [
+        "定期或包机机票",
+        "航程前后的陆上安排",
+        "护照及签证费用",
+        "政府出入境税费",
+        "岸上餐食",
+        "行李、取消及个人旅行保险",
+        "超额行李及洗衣、酒水、通讯等个人消费",
+        "船上服务人员小费"
+      ],
+      "map": {
+        "file": "offbeat-media/a2edd7bc4db777a0c2bc.jpg",
+        "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a957fe88c40e660125880.jpg",
+        "page": "https://oceanwide-expeditions.com/antarctica/cruises/otl26-27-falkland-islands-south-georgia-antarctica"
+      },
+      "checked": "2026-12-13T08:36:56.659579+00:00"
     }
   }
 }

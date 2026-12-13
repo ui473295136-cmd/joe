@@ -109,6 +109,17 @@ def enrich_ship(h,s,page,result):
    for i in exact:
     pic=asset(imgurl(i,page),page)
     if pic:result['photo']=pic;break
+ elif 'atlasoceanvoyages.com' in page:
+  prefix='WNA' if k=='world-navigator' else 'WTR'
+  valid_names={'Adventure Ocean Suite','Veranda Suite','Horizon Suite','Deluxe Horizon Suite','Deluxe Veranda Suite','Journey Suite','Discovery Suite','Navigator Suite'}
+  for i in imgs:
+   name=i.get('alt','');u=imgurl(i,page)
+   if name in valid_names and 'DECK_PLAN' not in u and not (prefix=='WTR' and 'WNA' in u):
+    room(name,i)
+  og=h.xpath('//meta[@property="og:image"]/@content')
+  if og and prefix.lower() in og[0].lower():
+   pic=asset(og[0],page)
+   if pic:result['photo']=pic
  elif 'quarkexpeditions.com' in page:
   for i in imgs:
    a=i.get('alt','')
@@ -138,6 +149,16 @@ def enrich_ship(h,s,page,result):
      pic=asset(imgurl(i,page),page)
      if pic:gallery.append({'label':label,'photo':pic});break
   if gallery:result['gallery']=gallery
+ if 'antarctica21.com' in page and k=='magellan-discoverer':
+  for i in imgs:
+   u=unquote(imgurl(i,page))
+   if 'Magellan Discoverer' in u and 'Arrival in Punta Arenas' in u:
+    pic=asset(imgurl(i,page),page)
+    if pic:result['photo']=pic;break
+  for i in imgs:
+   u=unquote(imgurl(i,page))
+   if '2026' in u and 'Tom Arban' in u and 'grand veranda suite' in u.lower():
+    room('Grand Veranda Suite',i);break
  if catalog:result['catalog']=list(catalog.values())
  return result
 def ship(s):
@@ -182,6 +203,56 @@ def ship(s):
   print('SHIP',k,bool(result.get('photo')),len(result['cabins']),flush=True)
   return k,result
  except Exception as e:print(k,str(e)[:70],flush=True);return k,old
+# Only summarize explicit itinerary facts and operator-specific inclusions.
+PLACES=[(r'Ushuaia','乌斯怀亚'),(r'Drake Passage','德雷克海峡'),(r'Antarctic Peninsula|Enter the Antarctic','南极半岛'),(r'South Shetland','南设得兰群岛'),(r'Falkland','福克兰群岛'),(r'South Georgia','南乔治亚岛'),(r'Elephant Island','象岛'),(r'Antarctic Circle|Polar Circle','南极圈'),(r'Danco Island','丹科岛'),(r'Neko Harbour','尼科港'),(r'Paradise Bay','天堂湾'),(r'Port Lockroy','洛克罗伊港'),(r'Deception Island','欺骗岛'),(r'Half Moon Island','半月岛'),(r'Longyearbyen','朗伊尔城'),(r'Spitsbergen|Svalbard','斯瓦尔巴群岛'),(r'Greenland','格陵兰'),(r'Iceland','冰岛'),(r'Reykjav[ií]k','雷克雅未克'),(r'Jan Mayen','扬马延岛'),(r'Faroes|Faroe','法罗群岛'),(r'Orkney','奥克尼群岛'),(r'Aberdeen','阿伯丁'),(r'Akureyri','阿克雷里'),(r'Scoresby Sund','斯科斯比峡湾'),(r'Cape Verde','佛得角'),(r'St Helena|Saint Helena','圣赫勒拿岛')]
+FEES_IN=[(r'Voyage aboard the indicated vessel','航程期间船上住宿及航行服务'),(r'All meals throughout the voyage','船上全餐、点心及茶咖啡'),(r'All shore excursions and activities.*Zodiac','冲锋舟巡游及船司安排的登陆活动'),(r'Program of lectures.*naturalists','自然教育讲座及专业探险队服务'),(r'waterproof neoprene expedition muck boots and snowshoes','免费借用防水探险靴及雪鞋'),(r'Luggage transfer.*Ushuaia','乌斯怀亚登船日指定集合点至邮轮的行李运送'),(r'group transfer.*airport in Ushuaia','乌斯怀亚下船后指定团体机场接送'),(r'miscellaneous service taxes and port charges','航程服务税及港口费用'),(r'pre-departure material','出发前旅行资料'),(r'Wi-Fi.*1.5 GB','船上免费 Wi-Fi，每人每日 1.5 GB'),(r'Complimentary Dopper water bottle','赠送可重复使用水瓶')]
+FEES_OUT=[(r'Any airfare','定期或包机机票'),(r'Pre- and post- land arrangements','航程前后的陆上安排'),(r'Passport and visa expenses','护照及签证费用'),(r'Government arrival and departure taxes','政府出入境税费'),(r'Meals ashore','岸上餐食'),(r'Baggage, cancellation and personal insurance','行李、取消及个人旅行保险'),(r'Excess baggage charges.*laundry','超额行李及洗衣、酒水、通讯等个人消费'),(r'customary gratuity','船上服务人员小费')]
+def details(h,v):
+ days=[]
+ total=(datetime.date.fromisoformat(v['end'])-datetime.date.fromisoformat(v['start'])).days+1
+ for node in h.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," itinerary-item ")]'):
+  spans=node.xpath('./div[1]//span'); heading=' '.join(spans[0].text_content().split()) if spans else ''
+  day=next((re.fullmatch(r'Day\s+(\d+)(?:\s*[-–—]\s*(?:Day\s+)?(\d+))?',i.text_content().strip(),re.I) for i in spans if re.fullmatch(r'Day\s+(\d+)(?:\s*[-–—]\s*(?:Day\s+)?(\d+))?',i.text_content().strip(),re.I)),None)
+  if not day:continue
+  a=int(day.group(1));b=int(day.group(2) or a)
+  t=heading+' '+' '.join(node.xpath('.//*[contains(@class,"itinerary-text")]//text()'))
+  names=[cn for pat,cn in PLACES if re.search(pat,t,re.I)]
+  facts=[]
+  if re.search(r'disembark|journey ends',t,re.I):facts.append('下船或航程结束')
+  elif re.search(r'embark|welcome aboard',t,re.I):facts.append('登船')
+  if re.search(r'Drake Passage|at sea|sea day|return voyage|ocean crossing|at the sea',t,re.I):facts.append('海上航行')
+  if re.search(r'Zodiac',t,re.I):facts.append('计划冲锋舟活动')
+  if re.search(r'hiking|hike',t,re.I):facts.append('计划徒步')
+  if re.search(r'penguin',t,re.I):facts.append('企鹅观察机会')
+  if not names and not facts:facts=['船司安排探险活动']
+  days.append({'startDay':a,'endDay':b,'summary':' · '.join(dict.fromkeys(names+facts))})
+ valid=bool(days) and days[0]['startDay']==1 and days[-1]['endDay']==total and all(x['endDay']>=x['startDay'] and (idx==0 or days[idx-1]['endDay']+1==x['startDay']) for idx,x in enumerate(days))
+ def fees(selector,rules):
+  items=h.xpath('//*[@id="'+selector+'"]//li'); out=[]
+  for it in items:
+   t=' '.join(it.text_content().split())
+   for pat,cn in rules:
+    if re.search(pat,t,re.I):out.append(cn);break
+  return list(dict.fromkeys(out))
+ r={}
+ if valid:r['itinerary']=days
+ for name,rules in [('includes',FEES_IN),('excludes',FEES_OUT)]:
+  result=fees('voyage-'+name,rules)
+  if result:r[name]=result
+ activities=[]
+ for el in h.xpath('//*[contains(@class,"activity-item__header")]'):
+  spans=el.xpath('.//span[contains(@class,"font-weight-semibold")]')
+  if not spans:continue
+  original=' '.join(spans[0].text_content().split()); fee=' '.join(spans[1].text_content().split()) if len(spans)>1 else ''
+  labels=[('Kayaking Try-out','入门皮划艇'),('Kayaking','皮划艇'),('Camping','露营'),('Snowshoe','雪鞋徒步'),('Mountaineering','登山'),('Photography','摄影'),('Diving','潜水'),('Snorkel','浮潜'),('Hiking','徒步'),('Bird','观鸟')]
+  cn=next((cn for en,cn in labels if en.lower() in original.lower()),None)
+  if not cn:continue
+  money=re.fullmatch(r'(€|US\$|\$)\s*([\d,]+(?:\.\d+)?)',fee)
+  if money:activities.append({'name':cn,'amount':float(money.group(2).replace(',','')),'currency':'EUR' if money.group(1)=='€' else 'USD'})
+  elif re.search('included|free',fee,re.I):activities.append({'name':cn,'fee':'航次费用包含'})
+  else:activities.append({'name':cn})
+ if activities:r['activities']=activities
+ return r
 def voyage(v):
  k=v['id']; page=v['source']; old=M['voyages'].get(k,{})
  try:
@@ -190,7 +261,8 @@ def voyage(v):
   ims=h.xpath('//*[@id="modal-itinerary-map"]//img')
   if ims:
    pic=asset(imgurl(ims[0],page),page)
-   if pic:return k,{'map':pic,'checked':NOW}
+   if pic:return k,{**old,**details(h,v),'map':pic,'checked':NOW}
+  return k,{**old,**details(h,v),'checked':NOW}
  except Exception:pass
  return k,{**old,'checked':NOW}
 def main():
@@ -199,7 +271,7 @@ def main():
    if r:M['ships'][k]=r
  # Oldest or uncollected routes first; conservative batch each run.
  vs=[v for v in D['voyages'] if v['provider']=='oceanwide' and v.get('listed')!=False]
- vs.sort(key=lambda v:M['voyages'].get(v['id'],{}).get('checked',''))
+ vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('checked','')))
  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
   for k,r in ex.map(voyage,vs[:24]):
    if r:M['voyages'][k]=r
