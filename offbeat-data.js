@@ -2,7 +2,8 @@ window.OFFBEAT_DATA = {
   "updated": "2026-12-13",
   "contact": {
     "wechat": "",
-    "qr": "",
+    "name": "清风",
+    "qr": "./wechat-qr.svg",
     "operator": ""
   },
   "regions": [
