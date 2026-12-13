@@ -282,155 +282,189 @@ def details(h,v):
  if activities:r['activities']=activities
  return r
 # Only accept photos from the exact matched operator voyage page; never use maps, cabin renders or logos as scenery.
-SCENES=[(r'penguin|企鹅','企鹅观察'),(r'whale|鲸','鲸类观察'),(r'seal|海豹','海豹观察'),(r'iceberg|glacier|冰山|冰川','冰川与冰山'),(r'zodiac|冲锋舟','冲锋舟探险'),(r'landscape|scenery|fjord|风景|峡湾','航线风光'),(r'South Georgia|南乔治亚','南乔治亚岛'),(r'Antarctic|南极','南极风光'),(r'Svalbard|Spitsbergen|北极|斯瓦尔巴','北极风光'),(r'Greenland|格陵兰','格陵兰风光'),(r'Iceland|冰岛','冰岛风光')]
-def scenery(h,page):
- out=[]; seen=set()
+SCENES=[(r'penguin|企鹅','企鹅观察'),(r'whale|鲸','鲸类观察'),(r'seal|海豹','海豹观察'),(r'iceberg|glacier|冰山|冰川','冰川与冰山'),(r'zodiac|冲锋舟|冲锋艇','冲锋舟探险'),(r'landscape|scenery|fjord|风景|峡湾','航线风光'),(r'South Georgia|南乔治亚','南乔治亚岛'),(r'Antarctic|南极','南极风光'),(r'Svalbard|Spitsbergen|北极|斯瓦尔巴','北极风光'),(r'Greenland|格陵兰','格陵兰风光'),(r'Iceland|冰岛','冰岛风光'),(r'Hebrides|Orkney|Shetland|British Isles|Faroe|Scilly|puffin|coast|castle|海岸|海鸟','海岛风光')]
+BAD=r'logo|icon|avatar|cabin|stateroom|suite|deck.?plan|itinerary.?map|route.?map|render|placeholder|qrcode|客舱|套房|甲板图|示意图|地图|航线图'
+def clean(s):return ' '.join(s.split())
+def valid_days(rows,v):
+ total=(datetime.date.fromisoformat(v['end'])-datetime.date.fromisoformat(v['start'])).days+1
+ rows=sorted(rows,key=lambda x:x['startDay'])
+ return bool(rows) and rows[0]['startDay']==1 and rows[-1]['endDay']==total and all(x['startDay']<=x['endDay'] and (i==0 or rows[i-1]['endDay']+1==x['startDay']) and x['summary'] for i,x in enumerate(rows))
+def date_forms(s):
+ d=datetime.date.fromisoformat(s)
+ return [s,s.replace('-','/'),s.replace('-','.'),f'{d.year}.{d.month}.{d.day}',f'{d.year}/{d.month}/{d.day}',f'{d.year}年{d.month}月{d.day}日',f'{d.year}年{d.month:02d}月{d.day:02d}日',f'{d.day} {d.strftime("%B")}',f'{d.day} {d.strftime("%b")}',f'{d.strftime("%B")} {d.day}',f'{d.strftime("%b")} {d.day}']
+def exact_dates(h,v):
+ text=clean(h.text_content()).lower()
+ return all(any(x.lower() in text for x in date_forms(s)) for s in [v['start'],v['end']])
+def photo_candidates(h,page,agency=False):
+ slug=urlparse(page).path.rstrip('/').split('/')[-1]
+ out=[];seen=set()
  for i in h.xpath('//img'):
-  alt=' '.join([i.get('alt',''),i.get('title',''),i.get('aria-label','')]);url=imgurl(i,page)
-  # Generic alt attributes are common on operator sites. Use the closest caption or heading only.
-  for parent in list(i.iterancestors())[:3]:
-   labels=parent.xpath('./figcaption//text()|./h2//text()|./h3//text()|./h4//text()')
-   if labels:alt+=' '+' '.join(labels);break
-  context=' '.join([alt,url,i.get('class','')]+[a.get('class','') for a in list(i.iterancestors())[:4]])
-  if re.search(r'logo|icon|avatar|cabin|stateroom|suite|deck.?plan|itinerary.?map|render|客舱|套房|甲板图|示意图|地图',context,re.I):continue
-  label=next((cn for pat,cn in SCENES if re.search(pat,alt,re.I)),None)
-  if not label:continue
+  alt=clean(' '.join([i.get('alt',''),i.get('title',''),i.get('aria-label','')]))
+  url=imgurl(i,page)
+  if not url or url==page:continue
+  context=' '.join([alt,url,i.get('class','')]+[a.get('class','') for a in list(i.iterancestors())[:3]])
+  if re.search(BAD,context,re.I):continue
+  if agency:
+   # The company publishes trip-specific photographic references, not necessarily operator-owned.
+   if '/optimized/trips/'+slug+'/' not in url:continue
+   if not re.search(r'/gallery-\d+|/hero-detail|/highlight-',url,re.I):continue
+   label='船客官网 · 航线参考'
+   rank=0 if '/hero-detail' in url else 1 if '/gallery-' in url else 2
+  else:
+   for parent in list(i.iterancestors())[:3]:
+    labels=parent.xpath('./figcaption//text()|./h2//text()|./h3//text()|./h4//text()')
+    if labels:alt+=' '+' '.join(labels);break
+   label=next((cn for pat,cn in SCENES if re.search(pat,alt,re.I)),None)
+   # Images in the actual numbered itinerary sections, never the ship cabin catalogue.
+   if not label:
+    for parent in list(i.iterancestors())[:4]:
+     heading=clean(' '.join(parent.xpath('./h2//text()|./h3//text()|./h4//text()')))
+     if re.match(r'^(?:Days?\s+\d+|第\s*\d+)',heading,re.I):
+      label='航线风光';break
+   if not label:continue
+   rank=0
   if url in seen:continue
-  seen.add(url);pic=asset(url,page)
-  if pic and pic['file'] not in {g['photo']['file'] for g in out}:out.append({'label':label,'photo':pic})
+  seen.add(url);out.append((rank,url,label))
+ return sorted(out,key=lambda x:x[0])
+def scenery(h,page,agency=False):
+ out=[];seen=set()
+ for _,url,label in photo_candidates(h,page,agency)[:16]:
+  pic=asset(url,page)
+  if not pic or pic['file'] in seen:continue
+  seen.add(pic['file']);out.append({'label':label,'photo':pic,'kind':'agency-reference' if agency else 'operator'})
   if len(out)>=8:break
  return out
+def agency_days(h,v):
+ # Newayer's own published route rhythm, labelled as a reference, not an official daily guarantee.
+ total=(datetime.date.fromisoformat(v['end'])-datetime.date.fromisoformat(v['start'])).days+1
+ result={}
+ for node in h.xpath('//h4'):
+  title=clean(node.text_content())
+  if not title or len(title)>110:continue
+  for parent in [node.getparent(),node.getparent().getparent()]:
+   if parent is None:continue
+   t=clean(parent.text_content())
+   m=re.search(r'\bDAY\s*(\d+)\s*(\d{1,2})月(\d{1,2})日',t,re.I)
+   if not m or len(re.findall(r'\bDAY\s*\d+',t,re.I))!=1:continue
+   a=int(m.group(1))
+   if not 1<=a<=total:continue
+   d=datetime.date.fromisoformat(v['start'])+datetime.timedelta(days=a-1)
+   if (d.month,d.day)!=(int(m.group(2)),int(m.group(3))):continue
+   result[a]={'startDay':a,'endDay':a,'summary':title};break
+ rows=list(result.values())
+ return sorted(rows,key=lambda x:x['startDay']) if valid_days(rows,v) else []
+def numbered_days(h,v):
+ # Headings with complete consecutive day coverage, including ranges. Do not fabricate missing days.
+ total=(datetime.date.fromisoformat(v['end'])-datetime.date.fromisoformat(v['start'])).days+1
+ rx=re.compile(r'^(?:Days?\s*|第\s*)(\d+)\s*(?:天|日)?\s*(?:[-–—至~～]\s*(?:Day\s*|第\s*)?(\d+)\s*(?:天|日)?)?\s*(?:天|日)?\s*(.*)',re.I)
+ rows={}
+ for node in h.xpath('//h1|//h2|//h3|//h4|//h5|//strong|//span|//div'):
+  if len(node)>3:continue
+  heading=clean(node.text_content())
+  if len(heading)>150:continue
+  m=rx.match(heading)
+  if not m:continue
+  a=int(m.group(1));b=int(m.group(2) or a)
+  if not 1<=a<=b<=total:continue
+  title=re.sub(r'^\([^)]*\)\s*','',m.group(3)).strip(' :：|·-')
+  if not title:
+   sibling=node.getnext()
+   if sibling is not None:
+    title=clean(sibling.text_content()).strip(' :：|·-')
+  if not title or len(title)>120 or rx.match(title):continue
+  rows.setdefault(a,{'startDay':a,'endDay':b,'summary':title})
+ result=list(rows.values())
+ return sorted(result,key=lambda x:x['startDay']) if valid_days(result,v) else []
 def operator_page(v):
- if v['provider']=='oceanwide':return v['source']
+ if v['provider']=='oceanwide' or (v['provider'].startswith('poseidon') and 'poseidonexpeditions.com/' in v['source']):return v['source']
  if v['ship']=='seaventure':
   m=re.search(r'-voyage-(\d+)(?:/|$)',v['source'])
   if m:return 'https://www.66expeditions.com/routeDetails?cruiseId=8&lang=zh&voyageId='+m.group(1)
- if v['provider']=='poseidon' and 'poseidonexpeditions.com/' in v['source']:return v['source']
+ # Explicit official route families, not date-specific claims. Dates and ship must be verified.
+ slug=v['source']
+ if '/trips/quark-' in slug:
+  for k in ['antarctic-explorer-discovering-the-7th-continent','antarctic-express-cruise-south-fly-north','antarctic-express-fly-south-cruise-north','antarctic-express-fly-the-drake']:
+   if k in slug:return 'https://www.quarkexpeditions.com/expeditions/'+k
+ if '/trips/aurora-' in slug:
+  for k,p in [('antarctica-complete','antarctica-complete'),('across-the-antarctic-circle','antarctic-circle'),('spirit-of-antarctica','spirit-of-antarctica'),('antarctic-peninsula-fly-the-drake','antarctic-peninsula-fly')]:
+   if k in slug:return 'https://www.aurora-expeditions.com/expedition/'+p
  return None
-def exact_dates(h,v):
- text=' '.join(h.xpath('//body//text()'))
- def forms(s):
-  y,m,d=map(int,s.split('-'))
-  return [s,s.replace('-','/'),s.replace('-','.'),f'{y}/{m}/{d}',f'{y}年{m}月{d}日',f'{y}年{m:02d}月{d:02d}日']
- return all(any(d in text for d in forms(s)) for s in [v['start'],v['end']])
-def chinese_itinerary(h,v):
- # Accept only explicit numbered headings with complete day coverage.
- total=(datetime.date.fromisoformat(v['end'])-datetime.date.fromisoformat(v['start'])).days+1
- pattern=re.compile(r'^(?:第\s*)?(?:Day\s*)?(\d+)\s*(?:天|日)?\s*(?:[-–—至~～]\s*(?:第\s*)?(\d+)\s*(?:天|日)?)?\s*(?:天|日)?\s*[:：|·]?\s*(.*)$',re.I)
- rows={}
- for node in h.xpath('//h2|//h3|//h4|//h5|//strong|//b|//span|//div'):
-  if len(node)>3:continue
-  heading=' '.join(node.text_content().split())
-  if not heading or len(heading)>150 or not re.match(r'^(?:第\s*\d+|Day\s*\d+|\d+\s*(?:[-–—至~～]\s*\d+\s*)?天)',heading,re.I):continue
-  match=pattern.match(heading)
-  if not match:continue
-  a=int(match.group(1));b=int(match.group(2) or a);title=match.group(3).strip(' ：:·|-')
-  if not 1<=a<=b<=total:continue
-  if not title:
-   sibling=node.getnext()
-   if sibling is not None:
-    title=' '.join(sibling.text_content().split())
-    if len(title)>85 or re.match(r'^(第\s*\d+|Day\s*\d+)',title,re.I):title=''
-  if not title or len(title)>120:continue
-  rows.setdefault(a,{'startDay':a,'endDay':b,'summary':title})
- result=sorted(rows.values(),key=lambda x:x['startDay'])
- if not result or result[0]['startDay']!=1 or result[-1]['endDay']!=total:return []
- if any(x['startDay']!=result[i-1]['endDay']+1 for i,x in enumerate(result) if i):return []
- return result
+def merge_gallery(old,new):
+ result=[];seen=set()
+ for x in new+old:
+  f=x.get('photo',{}).get('file')
+  if f and f not in seen:seen.add(f);result.append(x)
+ return result[:8]
 def voyage(v):
- k=v['id']; page=operator_page(v); old=M['voyages'].get(k,{})
- if not page:return k,old
+ k=v['id']; old=M['voyages'].get(k,{})
  if old.get('source',v['source'])!=v['source']:old={}
+ r={**old,'source':v['source'],'attempted':NOW}
+ page=operator_page(v)
  try:
-  h=dom(page); title=h.xpath('string(//title)')
-  if v['provider']=='oceanwide':
-   if k.lower() not in title.lower():return k,old
-  elif not exact_dates(h,v):return k,old
-  updated={**old,'source':v['source'],'officialPage':page,'checked':NOW}
-  photos=scenery(h,page)
-  if photos:updated['gallery']=photos
-  if v['provider']!='oceanwide':
-   if v['ship']=='seaventure':
-    itinerary=chinese_itinerary(h,v)
-    if itinerary:updated['itinerary']=itinerary
-   return k,updated
-  ims=h.xpath('//*[@id="modal-itinerary-map"]//img')
-  if ims:
-   pic=asset(imgurl(ims[0],page),page)
-   if pic:return k,{**updated,**details(h,v),'map':pic}
-  return k,{**updated,**details(h,v)}
- except Exception:pass
- return k,{**old,'checked':NOW}
+  if page:
+   h=dom(page);title=h.xpath('string(//title)')
+   exact=(k.lower() in title.lower()) if v['provider']=='oceanwide' else exact_dates(h,v)
+   ship=next(s for s in D['ships'] if s['id']==v['ship'])
+   if not v['provider']=='oceanwide' and not v['provider'].startswith('poseidon'):
+    exact=exact and (norm(ship['name']) in norm(h.text_content()) or ship.get('cn','?') in h.text_content())
+   # Shared operator route images are usable as labelled references, never as an exact departure.
+   generic=('/expeditions/' in page or '/expedition/' in page) and not exact
+   if exact or generic:
+    photos=scenery(h,page)
+    if generic:
+     photos=[{**x,'kind':'operator-route-reference','label':x['label']+' · 船司航线参考'} for x in photos]
+    if photos:r['gallery']=merge_gallery(r.get('gallery',[]),photos)
+    if exact:
+     r['officialPage']=page;r['checked']=NOW
+     if v['provider']=='oceanwide':
+      r.update(details(h,v));ims=h.xpath('//*[@id="modal-itinerary-map"]//img')
+      if ims:
+       pic=asset(imgurl(ims[0],page),page)
+       if pic:r['map']=pic
+      if r.get('itinerary'):r['itineraryKind']='operator'
+     else:
+      rows=numbered_days(h,v)
+      if rows:r.update(itinerary=rows,itineraryKind='operator',itinerarySource=page)
+ except Exception as ex:print('OPERATOR',k,str(ex)[:90],flush=True)
+ # All agent-catalog voyages have their own matching public product pages; use only verified dates and label references.
+ if v['provider']=='newayer' and (len(r.get('gallery',[]))<4 or not r.get('itinerary')):
+  try:
+   h=dom(v['source'])
+   if exact_dates(h,v):
+    photos=scenery(h,v['source'],True)
+    if photos:r['gallery']=merge_gallery(photos,r.get('gallery',[]))
+    if not r.get('itinerary'):
+     rows=agency_days(h,v)
+     if rows:r.update(itinerary=rows,itineraryKind='agency-reference',itinerarySource=v['source'])
+    r['checked']=NOW
+  except Exception as ex:print('AGENCY',k,str(ex)[:90],flush=True)
+ # Do not erase known assets on temporary source failures.
+ if r.get('gallery'):r['cover']=r['gallery'][0]['photo']
+ print('VOYAGE',k,'photos',len(r.get('gallery',[])),'days',len(r.get('itinerary',[])),r.get('itineraryKind',''),flush=True)
+ return k,r
 def main():
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
   for k,r in ex.map(ship,D['ships']):
    if r:M['ships'][k]=r
- # Oldest or uncollected routes first; conservative batch each run.
- vs=[v for v in D['voyages'] if operator_page(v) and v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
- vs.sort(key=lambda v:(v['ship']!='seaventure',bool(M['voyages'].get(v['id'],{}).get('gallery')),bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('checked','')))
- # Prioritize the requested vessel without starving the other operators.
- priority=[v for v in vs if v['ship']=='seaventure'][:6]
- vs=priority+[v for v in vs if v not in priority and v['ship']!='seaventure'][:18]
- with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
-  for k,r in ex.map(voyage,vs[:24]):
-   if r:M['voyages'][k]=r
- FILE.write_text(json.dumps(M,ensure_ascii=False,indent=2)+'\n')
- Path('offbeat-media.js').write_text('window.OFFBEAT_MEDIA = '+json.dumps(M,ensure_ascii=False)+';\n')
-
-if __name__=='__main__':main()
-,re.I)
- rows={}
- for node in h.xpath('//h2|//h3|//h4|//h5|//strong|//b|//span|//div'):
-  if len(node)>3:continue
-  heading=' '.join(node.text_content().split())
-  if not heading or len(heading)>150 or not re.match(r'^(?:第\s*\d+|Day\s*\d+|\d+\s*(?:[-–—至~～]\s*\d+\s*)?天)',heading,re.I):continue
-  match=pattern.match(heading)
-  if not match:continue
-  a=int(match.group(1));b=int(match.group(2) or a);title=match.group(3).strip(' ：:·|-')
-  if not 1<=a<=b<=total:continue
-  if not title:
-   sibling=node.getnext()
-   if sibling is not None:
-    title=' '.join(sibling.text_content().split())
-    if len(title)>85 or re.match(r'^(第\s*\d+|Day\s*\d+)',title,re.I):title=''
-  if not title or len(title)>120:continue
-  # Avoid duplicating a heading found at multiple DOM levels.
-  rows.setdefault(a,{'startDay':a,'endDay':b,'summary':title})
- result=sorted(rows.values(),key=lambda x:x['startDay'])
- if not result or result[0]['startDay']!=1 or result[-1]['endDay']!=total:return []
- if any(x['startDay']!=result[i-1]['endDay']+1 for i,x in enumerate(result) if i):return []
- return result
-def voyage(v):
- k=v['id']; page=operator_page(v); old=M['voyages'].get(k,{})
- if not page:return k,old
- if old.get('source',v['source'])!=v['source']:old={}
- try:
-  h=dom(page); title=h.xpath('string(//title)')
-  if v['provider']=='oceanwide':
-   if k.lower() not in title.lower():return k,old
-  elif not exact_dates(h,v):return k,old
-  updated={**old,'source':v['source'],'officialPage':page,'checked':NOW}
-  photos=scenery(h,page)
-  if photos:updated['gallery']=photos
-  if v['provider']!='oceanwide':return k,updated
-  ims=h.xpath('//*[@id="modal-itinerary-map"]//img')
-  if ims:
-   pic=asset(imgurl(ims[0],page),page)
-   if pic:return k,{**updated,**details(h,v),'map':pic}
-  return k,{**updated,**details(h,v)}
- except Exception:pass
- return k,{**old,'checked':NOW}
-def main():
+ vs=[v for v in D['voyages'] if v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
+ # All providers compete on missing content and oldest attempts. Uncollected voyages first.
+ vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('attempted')),len(M['voyages'].get(v['id'],{}).get('gallery',[]))>=4,bool(M['voyages'].get(v['id'],{}).get('itinerary')),M['voyages'].get(v['id'],{}).get('attempted',''),v['start']))
+ limit=int(os.environ.get('OFFBEAT_MEDIA_BATCH','56'))
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
-  for k,r in ex.map(ship,D['ships']):
-   if r:M['ships'][k]=r
- # Oldest or uncollected routes first; conservative batch each run.
- vs=[v for v in D['voyages'] if operator_page(v) and v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
- vs.sort(key=lambda v:(bool(M['voyages'].get(v['id'],{}).get('gallery')),M['voyages'].get(v['id'],{}).get('checked','')))
- with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
-  for k,r in ex.map(voyage,vs[:24]):
+  for k,r in ex.map(voyage,vs[:limit]):
    if r:M['voyages'][k]=r
+ # Coverage audit records actual exact and reference material separately.
+ audit={'active':len(vs),'cover':0,'gallery4':0,'itinerary':0,'officialItinerary':0,'agencyItinerary':0,'missing':[]}
+ for v in vs:
+  r=M['voyages'].get(v['id'],{});s=M['ships'].get(v['ship'],{})
+  photos=r.get('gallery',[]);rows=r.get('itinerary',[]) or v.get('itinerary',[])
+  has=valid_days(rows,v)
+  cover=bool(photos or s.get('photo'));gallery=len(photos)>=4
+  audit['cover']+=cover;audit['gallery4']+=gallery;audit['itinerary']+=has
+  if has:audit['agencyItinerary' if r.get('itineraryKind')=='agency-reference' else 'officialItinerary']+=1
+  if not all([cover,gallery,has]):audit['missing'].append({'id':v['id'],'ship':v['ship'],'provider':v['provider'],'cover':cover,'photos':len(photos),'itinerary':has})
+ M['coverage']=audit
+ print('COVERAGE',json.dumps({k:v for k,v in audit.items() if k!='missing'}),flush=True)
  FILE.write_text(json.dumps(M,ensure_ascii=False,indent=2)+'\n')
  Path('offbeat-media.js').write_text('window.OFFBEAT_MEDIA = '+json.dumps(M,ensure_ascii=False)+';\n')
-
 if __name__=='__main__':main()
