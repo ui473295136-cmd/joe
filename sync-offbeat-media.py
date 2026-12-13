@@ -61,7 +61,23 @@ def asset(url,page):
   return {'file':str(ROOT/name),'source':url,'page':page}
  except Exception:return None
 def enrich_ship(h,s,page,result):
- k=s['id']; imgs=h.xpath('//img'); catalog={x['en']:x for x in result.get('catalog',[])}
+ k=s['id']; imgs=h.xpath('//img')
+ if 'oceanwide-expeditions.com' in page:
+  facts=[]
+  for tr in h.xpath('//table//tr'):
+   cells=tr.xpath('./td|./th')
+   if len(cells)!=2:continue
+   label=' '.join(cells[0].text_content().split()).rstrip(':').lower();value=' '.join(cells[1].text_content().split())
+   if label=='length' and re.fullmatch(r'[\d.]+ meters?',value):facts.append(['船长',value.replace(' meters','m').replace(' meter','m')])
+   if label=='ice class' and len(value)<80 and re.search(r'PC|Polar Class|\b1A|UL1',value,re.I):facts.append(['抗冰等级',value.replace('Polar Class','PC').replace('equivalent','相当于')])
+   if label=='passengers' and re.search(r'\d+ in \d+ cabins',value):
+    number=re.search(r'in (\d+) cabins',value);facts.append(['客舱',number.group(1)+'间'])
+   if label=='staff & crew':
+    for pat,cn in [(r'Crew (\d+)','船员'),(r'Guides (\d+)','探险向导')]:
+     m=re.search(pat,value)
+     if m:facts.append([cn,m.group(1)+'人'])
+  if facts:result['specs']=facts
+ catalog={x['en']:x for x in result.get('catalog',[])}
  def room(name,i,area='',deck='',capacity='',features=[]):
   name=name.strip()
   if not name or i is None:return
@@ -128,6 +144,17 @@ def enrich_ship(h,s,page,result):
   for i in imgs:
    u=imgurl(i,page)
    if k=='ultramarine' and 'Ultramarine_Above_' in u and 'w_1200' in u:
+    pic=asset(u,page)
+    if pic:result['photo']=pic;break
+ if 'silversea.com' in page:
+  og=h.xpath('//meta[@property="og:image"]/@content')
+  if og:
+   pic=asset(og[0],page)
+   if pic:result['photo']=pic
+ if 'seabourn.com' in page and k=='seabourn-pursuit':
+  for i in imgs:
+   u=imgurl(i,page)
+   if 'video-pursuit-740x555' in u:
     pic=asset(u,page)
     if pic:result['photo']=pic;break
  if 'antarctica21.com' in page and k=='magellan-explorer':
@@ -234,7 +261,7 @@ def details(h,v):
    for pat,cn in rules:
     if re.search(pat,t,re.I):out.append(cn);break
   return list(dict.fromkeys(out))
- r={}
+ r={'source':v['source']}
  if valid:r['itinerary']=days
  for name,rules in [('includes',FEES_IN),('excludes',FEES_OUT)]:
   result=fees('voyage-'+name,rules)
@@ -255,6 +282,7 @@ def details(h,v):
  return r
 def voyage(v):
  k=v['id']; page=v['source']; old=M['voyages'].get(k,{})
+ if old.get('source',old.get('map',{}).get('page',page))!=page:old={}
  try:
   h=dom(page); title=h.xpath('string(//title)')
   if k not in title:return k,old
