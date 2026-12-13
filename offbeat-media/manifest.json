@@ -48,7 +48,7 @@
           "page": "https://oceanwide-expeditions.com/our-fleet/m-v-hondius/cabin"
         }
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "specs": [
         [
           "客舱",
@@ -105,7 +105,7 @@
           "page": "https://oceanwide-expeditions.com/our-fleet/m-v-plancius/cabin"
         }
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "specs": [
         [
           "船员",
@@ -150,7 +150,7 @@
           "page": "https://oceanwide-expeditions.com/our-fleet/m-v-ortelius/cabin"
         }
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "specs": [
         [
           "船员",
@@ -197,7 +197,7 @@
           "page": "https://oceanwide-expeditions.com/our-fleet/s-v-rembrandt-van-rijn/cabin"
         }
       },
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "specs": [
         [
           "客舱",
@@ -216,17 +216,17 @@
     "le-commandant-charcot": {
       "photo": {
         "file": "offbeat-media/239c57215d93551e61cb.jpg",
-        "source": "https://en.ponant.com/_next/image?url=https%3A%2F%2Fmycreativehub.ponant.com%2Ftransform%2F3cc7966c-67a8-4248-8fc4-272dd2d63b20%2F22-RM_00020_CC150523_Le_Commandant_Charcot_Ice_-PONANT-Photo-Ambassador-Ian-Dawson-copy%3Fio%3Dtransform%253Afill%252Cwidth%253A768%252Cheight%253A432%26focuspoint%3D1%252C0.5%26format%3Dwebp&w=3840&q=75",
+        "source": "https://mycreativehub.ponant.com/transform/3cc7966c-67a8-4248-8fc4-272dd2d63b20/22-RM_00020_CC150523_Le_Commandant_Charcot_Ice_-PONANT-Photo-Ambassador-Ian-Dawson-copy?io=transform%3Afill%2Cwidth%3A768%2Cheight%3A432&focuspoint=1%2C0.5&format=webp",
         "page": "https://en.ponant.com/le-commandant-charcot"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "catalog": [
         {
           "en": "Lower deck balcony stateroom",
-          "area": "",
+          "area": "20㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/6fe0087a891a27196b28.jpg",
@@ -236,9 +236,9 @@
         },
         {
           "en": "Upper decks balcony stateroom",
-          "area": "",
+          "area": "20㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/7183f221aba780b59368.jpg",
@@ -248,9 +248,9 @@
         },
         {
           "en": "Deluxe Suite",
-          "area": "",
+          "area": "28㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/eb6a0ddef261db7009a4.jpg",
@@ -260,9 +260,9 @@
         },
         {
           "en": "Prestige Suite",
-          "area": "",
+          "area": "40㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "4",
           "features": [],
           "photo": {
             "file": "offbeat-media/33811deceda76c6f7f3a.jpg",
@@ -272,9 +272,9 @@
         },
         {
           "en": "Grand Suite",
-          "area": "",
+          "area": "42㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "3",
           "features": [],
           "photo": {
             "file": "offbeat-media/8c0db026f89a9e73864a.jpg",
@@ -284,9 +284,9 @@
         },
         {
           "en": "Privilege Suite",
-          "area": "",
+          "area": "48㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "4",
           "features": [],
           "photo": {
             "file": "offbeat-media/1b8a94491b66b68403d4.jpg",
@@ -296,9 +296,9 @@
         },
         {
           "en": "Duplex Suite",
-          "area": "",
+          "area": "94㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "4",
           "features": [],
           "photo": {
             "file": "offbeat-media/16dfffa3c9035b9f82d8.jpg",
@@ -308,9 +308,9 @@
         },
         {
           "en": "Owner's Suite",
-          "area": "",
+          "area": "115㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "6",
           "features": [],
           "photo": {
             "file": "offbeat-media/ec7749dc573aa71fe511.jpg",
@@ -327,7 +327,7 @@
         "page": "https://www.aurora-expeditions.com/ship/sylvia-earle"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "deckPlan": {
         "file": "offbeat-media/62df3959562fa2cbcf36.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/0668ac23-3e43-49d3-9878-4a040cdecd1e/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/0809_SE_DeckPlan_website.png?language=en",
@@ -483,7 +483,7 @@
     },
     "ultramarine": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "photo": {
         "file": "offbeat-media/c468a327d5fb598fd6e8.jpg",
         "source": "https://res.cloudinary.com/enchanting/q_70,f_auto,c_fit,w_1200,h_600/quark-web/2025/12/Ultramarine_Above_4M9A3915_michellesole.jpg",
@@ -590,11 +590,11 @@
     },
     "world-voyager": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "silver-wind": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "photo": {
         "file": "offbeat-media/3ee4a16b73b0578cd61c.jpg",
         "source": "https://cdn.sanity.io/images/rd0y3pad/production/46a858fc104bf38ac03e9b5936bab87c09430a1c-4524x2735.jpg?rect=0,181,4524,2375&w=1200&h=630&q=75&auto=format&v=2",
@@ -608,7 +608,7 @@
         "page": "https://www.aurora-expeditions.com/ship/douglas-mawson"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "deckPlan": {
         "file": "offbeat-media/a1dd1cfd4d4873918121.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/417db41f-45ee-413e-b46d-b4b0a56b46d5/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/2026_DM_DeckPlan_website.png?language=en",
@@ -767,7 +767,7 @@
     },
     "silver-cloud": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "photo": {
         "file": "offbeat-media/9d073dfc492f6b773c2e.jpg",
         "source": "https://cdn.sanity.io/images/rd0y3pad/production/b587766190d5df7c8acdb45f0efb134b09b8db7e-5464x3640.jpg?rect=0,386,5464,2869&w=1200&h=630&q=75&auto=format&v=2",
@@ -776,26 +776,26 @@
     },
     "world-traveller": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "ocean-explorer": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "le-lyrial": {
       "photo": {
         "file": "offbeat-media/cb2e9bb6d45d82ef0f7f.jpg",
-        "source": "https://en.ponant.com/_next/image?url=https%3A%2F%2Fmycreativehub.ponant.com%2Ftransform%2F2b2030b2-c455-46ad-ab9d-49c5aeb488c6%2FLE-LYRIAL-CORSE-StudioPonant-LAURA-GELFGED%3Fio%3Dtransform%253Afill%252Cwidth%253A768%252Cheight%253A432%26focuspoint%3D0.5%252C0.5%26format%3Dwebp&w=3840&q=75",
+        "source": "https://mycreativehub.ponant.com/transform/2b2030b2-c455-46ad-ab9d-49c5aeb488c6/LE-LYRIAL-CORSE-StudioPonant-LAURA-GELFGED?io=transform%3Afill%2Cwidth%3A768%2Cheight%3A432&focuspoint=0.5%2C0.5&format=webp",
         "page": "https://en.ponant.com/le-lyrial"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "catalog": [
         {
           "en": "Window or Porthole Stateroom",
-          "area": "",
+          "area": "21㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "3",
           "features": [],
           "photo": {
             "file": "offbeat-media/78878a5fec27e8386f21.jpg",
@@ -805,9 +805,9 @@
         },
         {
           "en": "Lower deck balcony stateroom",
-          "area": "",
+          "area": "18㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/6de3588e2ac9b7dec558.jpg",
@@ -817,9 +817,9 @@
         },
         {
           "en": "Upper decks balcony stateroom",
-          "area": "",
+          "area": "18㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/a3053f95d7db92d2bd34.jpg",
@@ -829,9 +829,9 @@
         },
         {
           "en": "Deluxe Suite",
-          "area": "",
+          "area": "27㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/4a223d686f2f76d97cfa.jpg",
@@ -841,9 +841,9 @@
         },
         {
           "en": "Prestige Suite",
-          "area": "",
+          "area": "37㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "4",
           "features": [],
           "photo": {
             "file": "offbeat-media/9c800a9c83afde3b5cf9.jpg",
@@ -853,9 +853,9 @@
         },
         {
           "en": "Privilege Suite",
-          "area": "",
+          "area": "37㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/449ab0d29c13c5657a83.jpg",
@@ -865,9 +865,9 @@
         },
         {
           "en": "Grand Suite",
-          "area": "",
+          "area": "45㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/f754b15bd689a827ea04.jpg",
@@ -877,9 +877,9 @@
         },
         {
           "en": "Grand Privilege Suite",
-          "area": "",
+          "area": "55㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "4",
           "features": [],
           "photo": {
             "file": "offbeat-media/5858038bc1051a426dc8.jpg",
@@ -889,9 +889,9 @@
         },
         {
           "en": "Owner Suite",
-          "area": "",
+          "area": "55㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/11c426af032b6efa2498.jpg",
@@ -904,17 +904,17 @@
     "l-austral": {
       "photo": {
         "file": "offbeat-media/66966cbb358b0ab5fff3.jpg",
-        "source": "https://en.ponant.com/_next/image?url=https%3A%2F%2Fmycreativehub.ponant.com%2Ftransform%2F691e6bf8-88cd-4332-81b8-a1e19461acd5%2FN-200718_A301119-Ushuaia-Ushuaia-StudioPONANT-Clement-Louineau%3Fio%3Dtransform%253Afill%252Cwidth%253A640%252Cheight%253A1138%26focuspoint%3D0.5%252C0.6%26format%3Dwebp&w=3840&q=75",
+        "source": "https://mycreativehub.ponant.com/transform/691e6bf8-88cd-4332-81b8-a1e19461acd5/N-200718_A301119-Ushuaia-Ushuaia-StudioPONANT-Clement-Louineau?io=transform%3Afill%2Cwidth%3A640%2Cheight%3A1138&focuspoint=0.5%2C0.6&format=webp",
         "page": "https://en.ponant.com/l-austral"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "catalog": [
         {
           "en": "Window or Porthole Stateroom",
-          "area": "",
+          "area": "21㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "3",
           "features": [],
           "photo": {
             "file": "offbeat-media/7aab19c8084423dcd876.jpg",
@@ -924,9 +924,9 @@
         },
         {
           "en": "Lower deck balcony stateroom",
-          "area": "",
+          "area": "18㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/c8ba63593689d8e5a5f7.jpg",
@@ -936,9 +936,9 @@
         },
         {
           "en": "Upper decks balcony stateroom",
-          "area": "",
+          "area": "18㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/9e74c6cb00aba3f47bde.jpg",
@@ -948,9 +948,9 @@
         },
         {
           "en": "Deluxe Suite",
-          "area": "",
+          "area": "27㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/fd3cdd99376c94b02bdb.jpg",
@@ -960,9 +960,9 @@
         },
         {
           "en": "Prestige Suite",
-          "area": "",
+          "area": "37㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "4",
           "features": [],
           "photo": {
             "file": "offbeat-media/1fbe141c388093ce2dd8.jpg",
@@ -972,9 +972,9 @@
         },
         {
           "en": "Owner Suite",
-          "area": "",
+          "area": "45㎡",
           "deck": "",
-          "capacity": "",
+          "capacity": "2",
           "features": [],
           "photo": {
             "file": "offbeat-media/63d31f3b051c26c33609.jpg",
@@ -991,14 +991,14 @@
         "page": "https://www.seabourn.com/en/us/cruise-ships/seabourn-venture/1"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "seabourn-pursuit": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "photo": {
         "file": "offbeat-media/b35469a238eff6f194fd.jpg",
-        "source": "https://www.seabourn.com/content/sbn/global/en/cruise-ships/seabourn-pursuit/1/_jcr_content/root/container/container_1985849092/container_copy/teaser_1203218169/image.coreimg.jpeg/1694207085164/video-pursuit-740x555.jpeg",
+        "source": "https://www.seabourn.com/content/sbn/us/en/cruise-ships/seabourn-pursuit/1/_jcr_content/root/container/container_1985849092/container_copy/teaser_1203218169/image.coreimg.jpeg/1694207085164/video-pursuit-740x555.jpeg",
         "page": "https://www.seabourn.com/en/us/cruise-ships/seabourn-pursuit/1"
       }
     },
@@ -1009,7 +1009,7 @@
         "page": "https://www.aurora-expeditions.com/ship/greg-mortimer"
       },
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "deckPlan": {
         "file": "offbeat-media/3ef593dfb5f40135a580.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/6dddecc6-685f-4e51-a80d-ebd04f5784b2/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/2026_GM_DeckPlan_website.jpg?language=en",
@@ -1110,7 +1110,7 @@
     },
     "world-navigator": {
       "cabins": {},
-      "checked": "2026-12-13T08:23:27.012859+00:00"
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "le-boreal": {
       "photo": {
@@ -1191,7 +1191,9 @@
             "page": "https://en.ponant.com/le-boreal"
           }
         }
-      ]
+      ],
+      "cabins": {},
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "le-soleal": {
       "photo": {
@@ -1272,7 +1274,9 @@
             "page": "https://en.ponant.com/le-soleal"
           }
         }
-      ]
+      ],
+      "cabins": {},
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "magellan-explorer": {
       "photo": {
@@ -1342,8 +1346,22 @@
             "source": "https://www.antarctica21.com/_a/cdn.prod.website-files.com/66f12032b3f2015fa639ef3e/676daa58ed2ae13fa13697dd_A21_MAG01_BB_%20MAG_2019_TomArbanPhotography%20Cabins%20(08).webp",
             "page": "https://www.antarctica21.com/ship/magellan-explorer"
           }
+        },
+        {
+          "en": "Penthouse Suite",
+          "area": "33㎡",
+          "deck": "",
+          "capacity": "2",
+          "features": [],
+          "photo": {
+            "file": "offbeat-media/04b44adbb939a641700c.jpg",
+            "source": "https://www.antarctica21.com/_a/cdn.prod.website-files.com/66f12032b3f2015fa639ef3e/676daa57bad016f7825c270c_75c4cb484f44d69490a512ca2265c66a_A21_MAG01_BB_%20MAG_2019_TomArbanPhotography%20Cabins%20%2816%29.webp",
+            "page": "https://www.antarctica21.com/ship/magellan-explorer"
+          }
         }
-      ]
+      ],
+      "cabins": {},
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     },
     "magellan-discoverer": {
       "photo": {
@@ -1364,7 +1382,9 @@
             "page": "https://www.antarctica21.com/ship/magellan-discoverer"
           }
         }
-      ]
+      ],
+      "cabins": {},
+      "checked": "2026-12-13T09:04:55.669649+00:00"
     }
   },
   "voyages": {
@@ -1374,7 +1394,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac823600ee4948433861.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1432,22 +1452,51 @@
       ],
       "activities": [
         {
-          "name": "入门皮划艇",
-          "amount": 275,
-          "currency": "EUR"
+          "name": "入门皮划艇"
         },
         {
-          "name": "露营",
-          "amount": 250,
-          "currency": "EUR"
+          "name": "露营"
         },
         {
-          "name": "潜水",
-          "amount": 700,
-          "currency": "EUR"
+          "name": "潜水"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage",
+      "gallery": [
+        {
+          "label": "南极风光",
+          "photo": {
+            "file": "offbeat-media/2066ecc1be78db652820.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/v2-gallery_media/media69031da6e5b40771609507.jpg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
+          }
+        },
+        {
+          "label": "海豹观察",
+          "photo": {
+            "file": "offbeat-media/f4dcad469d1a6dd3d229.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/11/f292865f864c0d727fbc4189140f78de907efb68.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/6cdc282f64eda51f6c99.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/20/b29cae0fb8299bf2d802b24ec70107440e103d38.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/b0cd9807fbee02d61eb6.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/1eaae0b88afdaf661ffecc07b9948dfcae1d1dee.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage"
+          }
+        }
+      ]
     },
     "HDS26-27": {
       "map": {
@@ -1455,7 +1504,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac83e6c32b8927794635.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1513,12 +1562,37 @@
       ],
       "activities": [
         {
-          "name": "潜水",
-          "amount": 700,
-          "currency": "EUR"
+          "name": "潜水"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage",
+      "gallery": [
+        {
+          "label": "海豹观察",
+          "photo": {
+            "file": "offbeat-media/f4dcad469d1a6dd3d229.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/11/f292865f864c0d727fbc4189140f78de907efb68.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/6cdc282f64eda51f6c99.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/20/b29cae0fb8299bf2d802b24ec70107440e103d38.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/b0cd9807fbee02d61eb6.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/1eaae0b88afdaf661ffecc07b9948dfcae1d1dee.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage"
+          }
+        }
+      ]
     },
     "HDS27-27": {
       "map": {
@@ -1526,7 +1600,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a9580b35320b028895980.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1612,7 +1686,50 @@
         "超额行李及洗衣、酒水、通讯等个人消费",
         "船上服务人员小费"
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica",
+      "gallery": [
+        {
+          "label": "海豹观察",
+          "photo": {
+            "file": "offbeat-media/675a4f8d6d7050dff6be.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/26/1ad6ee67415657a4bf4651d3ac806a6a8f4553b4.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/ffa6c59a0c32a742263d.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/268210378517001b087715ca1f4c64a9dd4f640e.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/198eb5d70e7bc6f34bfb.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/30627f237982b80399f5d2db0c8daeeea38a5950.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
+          }
+        },
+        {
+          "label": "海豹观察",
+          "photo": {
+            "file": "offbeat-media/f4dcad469d1a6dd3d229.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/11/f292865f864c0d727fbc4189140f78de907efb68.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/b4af509d347a3ae265e4.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/bf694f45cf20dc18248c89478905b7f437b47aea.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica"
+          }
+        }
+      ]
     },
     "HDS29-27": {
       "map": {
@@ -1620,7 +1737,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a95847c3035f025618787.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1718,12 +1835,21 @@
       ],
       "activities": [
         {
-          "name": "潜水",
-          "amount": 1600,
-          "currency": "EUR"
+          "name": "潜水"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle",
+      "gallery": [
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/ac4fd6e1c99133ead62a.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/9eb2fb74dcf9dd4e20af036f805ead7707f969c6.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle"
+          }
+        }
+      ]
     },
     "HDS30-27": {
       "map": {
@@ -1731,7 +1857,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac87c1988b2209703585.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1784,17 +1910,24 @@
       ],
       "activities": [
         {
-          "name": "潜水",
-          "amount": 800,
-          "currency": "EUR"
+          "name": "潜水"
         },
         {
-          "name": "浮潜",
-          "amount": 800,
-          "currency": "EUR"
+          "name": "浮潜"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+      "gallery": [
+        {
+          "label": "鲸类观察",
+          "photo": {
+            "file": "offbeat-media/20c3c34e8a98620f6e13.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/02/e40e11ace87af08eae27e5520a2b7c6f026da4dd.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+          }
+        }
+      ]
     },
     "HDS31-27": {
       "map": {
@@ -1802,7 +1935,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media67ac8825533c0405330917.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1855,17 +1988,24 @@
       ],
       "activities": [
         {
-          "name": "潜水",
-          "amount": 800,
-          "currency": "EUR"
+          "name": "潜水"
         },
         {
-          "name": "浮潜",
-          "amount": 800,
-          "currency": "EUR"
+          "name": "浮潜"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+      "gallery": [
+        {
+          "label": "鲸类观察",
+          "photo": {
+            "file": "offbeat-media/20c3c34e8a98620f6e13.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/02/e40e11ace87af08eae27e5520a2b7c6f026da4dd.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+          }
+        }
+      ]
     },
     "HDS02C27": {
       "map": {
@@ -1873,7 +2013,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media693808ff9f801601522100.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "includes": [
         "航程期间船上住宿及航行服务",
         "船上全餐、点心及茶咖啡",
@@ -1901,12 +2041,45 @@
           "fee": "航次费用包含"
         },
         {
-          "name": "皮划艇",
-          "amount": 500,
-          "currency": "EUR"
+          "name": "皮划艇"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "gallery": [
+        {
+          "label": "北极风光",
+          "photo": {
+            "file": "offbeat-media/19b2a6e6ef5ff11cac9c.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo_progressive/media/default/0001/16/a4b7fc9c4d18acd59b4cbb2d73c7e747b1971037.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
+          }
+        },
+        {
+          "label": "北极风光",
+          "photo": {
+            "file": "offbeat-media/128283817b4c09512af9.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo_progressive/media/default/0001/16/917c2f6a386ef268ff9b70e88360be43d8171dbc.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
+          }
+        },
+        {
+          "label": "北极风光",
+          "photo": {
+            "file": "offbeat-media/bcf89e426c433cb37ea8.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo_progressive/media/default/0001/32/01e69e313c8a43860c744b64ec11b4128a5c0cf5.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
+          }
+        },
+        {
+          "label": "北极风光",
+          "photo": {
+            "file": "offbeat-media/9bd2eae299c0a9281563.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo_progressive/media/default/0001/16/6051a5deb5452c9516903f022622774ceb2c5487.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer"
+          }
+        }
+      ]
     },
     "HDS02-27": {
       "map": {
@@ -1914,7 +2087,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media692858d2af646037750989.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -1979,7 +2152,26 @@
           "fee": "航次费用包含"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
+      "gallery": [
+        {
+          "label": "北极风光",
+          "photo": {
+            "file": "offbeat-media/d5db3933c91063dd002a.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo/v2-gallery_media/media692858932b35b308400112.jpg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding"
+          }
+        },
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/6d51a8c7e4886cfedd1a.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo/v2-gallery_media/media6926c9775be76257133967.jpg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding"
+          }
+        }
+      ]
     },
     "HDS03-27": {
       "map": {
@@ -1987,7 +2179,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926c9f775b43549878603.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2028,12 +2220,37 @@
       ],
       "activities": [
         {
-          "name": "皮划艇",
-          "amount": 500,
-          "currency": "EUR"
+          "name": "皮划艇"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "gallery": [
+        {
+          "label": "北极风光",
+          "photo": {
+            "file": "offbeat-media/d5db3933c91063dd002a.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo/v2-gallery_media/media692858932b35b308400112.jpg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+          }
+        },
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/6d51a8c7e4886cfedd1a.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/list_photo/v2-gallery_media/media6926c9775be76257133967.jpg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+          }
+        },
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/fc56443edaf8dc821280.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/18/1b6e7a6b6ba52945c0a0e0bd9b32966926cacfcd.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+          }
+        }
+      ]
     },
     "HDS04-27": {
       "map": {
@@ -2041,7 +2258,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926cace248f0071750599.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2082,12 +2299,21 @@
       ],
       "activities": [
         {
-          "name": "皮划艇",
-          "amount": 500,
-          "currency": "EUR"
+          "name": "皮划艇"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "gallery": [
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/fc56443edaf8dc821280.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/18/1b6e7a6b6ba52945c0a0e0bd9b32966926cacfcd.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+          }
+        }
+      ]
     },
     "HDS05-27": {
       "map": {
@@ -2095,7 +2321,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926cb877453d104587878.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2136,12 +2362,21 @@
       ],
       "activities": [
         {
-          "name": "皮划艇",
-          "amount": 500,
-          "currency": "EUR"
+          "name": "皮划艇"
         }
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "gallery": [
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/fc56443edaf8dc821280.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/18/1b6e7a6b6ba52945c0a0e0bd9b32966926cacfcd.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife"
+          }
+        }
+      ]
     },
     "HDS07-27": {
       "map": {
@@ -2149,7 +2384,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926d3a9f3167514861196.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2188,7 +2423,18 @@
         "超额行李及洗衣、酒水、通讯等个人消费",
         "船上服务人员小费"
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "gallery": [
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/fc56443edaf8dc821280.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/18/1b6e7a6b6ba52945c0a0e0bd9b32966926cacfcd.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
+          }
+        }
+      ]
     },
     "HDS08-27": {
       "map": {
@@ -2196,7 +2442,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6926d4ba6059a967208300.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2235,7 +2481,18 @@
         "超额行李及洗衣、酒水、通讯等个人消费",
         "船上服务人员小费"
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "gallery": [
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/fc56443edaf8dc821280.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/18/1b6e7a6b6ba52945c0a0e0bd9b32966926cacfcd.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
+          }
+        }
+      ]
     },
     "HDS11-27": {
       "map": {
@@ -2243,7 +2500,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a17ec9bc9a79239415998.jpg",
         "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2332,7 +2589,18 @@
         "超额行李及洗衣、酒水、通讯等个人消费",
         "船上服务人员小费"
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "gallery": [
+        {
+          "label": "航线风光",
+          "photo": {
+            "file": "offbeat-media/fc56443edaf8dc821280.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/18/1b6e7a6b6ba52945c0a0e0bd9b32966926cacfcd.jpeg",
+            "page": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice"
+          }
+        }
+      ]
     },
     "HDS21-27": {
       "map": {
@@ -2340,7 +2608,7 @@
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_1100_progressive/v2-trip/media6a958b777a6c0861561579.jpg",
         "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
       },
-      "checked": "2026-12-13T08:36:56.659579+00:00",
+      "checked": "2026-12-13T09:04:55.669649+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -2395,7 +2663,7 @@
         {
           "startDay": 19,
           "endDay": 20,
-          "summary": "船司安排探险活动"
+          "summary": "海上航行"
         },
         {
           "startDay": 21,
@@ -2425,7 +2693,58 @@
         "超额行李及洗衣、酒水、通讯等个人消费",
         "船上服务人员小费"
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula",
+      "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula",
+      "gallery": [
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/6cdc282f64eda51f6c99.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/20/b29cae0fb8299bf2d802b24ec70107440e103d38.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/198eb5d70e7bc6f34bfb.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/30627f237982b80399f5d2db0c8daeeea38a5950.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/b4af509d347a3ae265e4.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/bf694f45cf20dc18248c89478905b7f437b47aea.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
+          }
+        },
+        {
+          "label": "企鹅观察",
+          "photo": {
+            "file": "offbeat-media/ac4fd6e1c99133ead62a.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/9eb2fb74dcf9dd4e20af036f805ead7707f969c6.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
+          }
+        },
+        {
+          "label": "海豹观察",
+          "photo": {
+            "file": "offbeat-media/fab58df2b955b16fe2ec.jpg",
+            "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_300_progressive/media/default/0001/05/233fb77f529cf3c5ecf69e3e7c5083d276fb29cd.jpeg",
+            "page": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "name": "潜水"
+        },
+        {
+          "name": "浮潜"
+        }
+      ]
     },
     "HDS22-27": {
       "map": {
