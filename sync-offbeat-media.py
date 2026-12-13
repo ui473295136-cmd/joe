@@ -18,7 +18,7 @@ PAGES={
  'greg-mortimer':'https://www.aurora-expeditions.com/ship/greg-mortimer',
  'douglas-mawson':'https://www.aurora-expeditions.com/ship/douglas-mawson',
  'ultramarine':'https://www.quarkexpeditions.com/our-ships/ultramarine',
- 'world-voyager':'https://atlasoceanvoyages.com/world-voyager',
+ 'world-voyager':'https://www.quarkexpeditions.com/expedition-ships/world-voyager',
  'ocean-explorer':'https://www.quarkexpeditions.com/expedition-ships/ocean-explorer',
  'silver-wind':'https://www.silversea.com/ships/silver-wind.html',
  'silver-cloud':'https://www.silversea.com/ships/silver-cloud.html',
@@ -189,6 +189,30 @@ def enrich_ship(h,s,page,result):
     room('Grand Veranda Suite',i);break
  if catalog:result['catalog']=list(catalog.values())
  return result
+SHIP_FALLBACK={
+ 'sea-spirit':['https://poseidonexpeditions.com/uk/ships/','https://poseidonexpeditions.com/ships/sea-spirit/'],
+ 'seaventure':['https://www.66expeditions.com/','https://66expeditions.com/'],
+ 'ocean-explorer':['https://www.quarkexpeditions.com/expedition-ships','https://www.quarkexpeditions.com/expeditions/antarctic-explorer-discovering-the-7th-continent'],
+ 'world-voyager':['https://www.quarkexpeditions.com/expedition-ships','https://www.quarkexpeditions.com/expeditions/antarctic-explorer-discovering-the-7th-continent'],
+ **{k:['https://www.swanhellenic.com/ship','https://www.swanhellenic.com/travel-partners'] for k in ['sh-diana','sh-minerva','sh-vega']},
+ **{k:['https://atlasoceanvoyages.com/yachts'] for k in ['world-navigator','world-traveller']}
+}
+def vessel_photo(h,page,s):
+ # Require the actual vessel name, not another ship, a cabin, deck plan, rendering or a logo.
+ names=[norm(s['name']),norm(s.get('cn',''))]
+ candidates=[]
+ for i in h.xpath('//img'):
+  url=imgurl(i,page)
+  alt=i.get('alt','')+' '+i.get('title','')
+  context=alt+' '+url
+  if not any(n and n in norm(alt) for n in names):continue
+  if re.search(r'cabin|suite|stateroom|restaurant|lounge|interior|deck.?plan|render|logo|icon|map|客舱|套房|餐厅|酒吧|示意图|甲板图',context,re.I):continue
+  rank=0 if re.search(r'aerial|exterior|sailing|ship|vessel|sea trials|航行|外观|邮轮',alt,re.I) else 1
+  candidates.append((rank,url))
+ for _,url in sorted(candidates)[:8]:
+  pic=asset(url,page)
+  if pic:return pic
+ return None
 def ship(s):
  k=s['id']; page=PAGES.get(k); old=M['ships'].get(k,{})
  if not page:return k,old
@@ -209,7 +233,7 @@ def ship(s):
    if not photo and 'quarkexpeditions.com' not in page and 'seabourn.com' not in page:
     og=h.xpath('//meta[@property="og:image"]/@content')
     if og:photo=urljoin(page,og[0])
-  result=dict(old); pic=asset(photo,page)
+  result=dict(old); pic=vessel_photo(h,page,s) or asset(photo,page)
   if pic:result['photo']=pic
   cs={}
   if 'oceanwide' in page:
@@ -231,6 +255,17 @@ def ship(s):
   print('SHIP',k,bool(result.get('photo')),len(result['cabins']),flush=True)
   return k,result
  except Exception as e:print(k,str(e)[:70],flush=True);return k,old
+
+def ship_with_fallback(s):
+ k,result=ship(s)
+ if result.get('photo'):return k,result
+ for page in SHIP_FALLBACK.get(k,[]):
+  try:
+   pic=vessel_photo(dom(page),page,s)
+   if pic:
+    result['photo']=pic;result['checked']=NOW;print('SHIP COVER',k,page,flush=True);break
+  except Exception as e:print('SHIP COVER RETAINED',k,str(e)[:80],flush=True)
+ return k,result
 # Only summarize explicit itinerary facts and operator-specific inclusions.
 PLACES=[(r'Ushuaia','乌斯怀亚'),(r'Drake Passage','德雷克海峡'),(r'Antarctic Peninsula|Enter the Antarctic','南极半岛'),(r'South Shetland','南设得兰群岛'),(r'Falkland','福克兰群岛'),(r'South Georgia','南乔治亚岛'),(r'Elephant Island','象岛'),(r'Antarctic Circle|Polar Circle','南极圈'),(r'Danco Island','丹科岛'),(r'Neko Harbour','尼科港'),(r'Paradise Bay','天堂湾'),(r'Port Lockroy','洛克罗伊港'),(r'Deception Island','欺骗岛'),(r'Half Moon Island','半月岛'),(r'Longyearbyen','朗伊尔城'),(r'Spitsbergen|Svalbard','斯瓦尔巴群岛'),(r'Greenland','格陵兰'),(r'Iceland','冰岛'),(r'Reykjav[ií]k','雷克雅未克'),(r'Jan Mayen','扬马延岛'),(r'Faroes|Faroe','法罗群岛'),(r'Orkney','奥克尼群岛'),(r'Aberdeen','阿伯丁'),(r'Akureyri','阿克雷里'),(r'Scoresby Sund','斯科斯比峡湾'),(r'Cape Verde','佛得角'),(r'St Helena|Saint Helena','圣赫勒拿岛')]
 FEES_IN=[(r'Voyage aboard the indicated vessel','航程期间船上住宿及航行服务'),(r'All meals throughout the voyage','船上全餐、点心及茶咖啡'),(r'All shore excursions and activities.*Zodiac','冲锋舟巡游及船司安排的登陆活动'),(r'Program of lectures.*naturalists','自然教育讲座及专业探险队服务'),(r'waterproof neoprene expedition muck boots and snowshoes','免费借用防水探险靴及雪鞋'),(r'Luggage transfer.*Ushuaia','乌斯怀亚登船日指定集合点至邮轮的行李运送'),(r'group transfer.*airport in Ushuaia','乌斯怀亚下船后指定团体机场接送'),(r'miscellaneous service taxes and port charges','航程服务税及港口费用'),(r'pre-departure material','出发前旅行资料'),(r'Wi-Fi.*1.5 GB','船上免费 Wi-Fi，每人每日 1.5 GB'),(r'Complimentary Dopper water bottle','赠送可重复使用水瓶')]
@@ -454,7 +489,7 @@ def voyage(v):
  return k,r
 def main():
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
-  for k,r in ex.map(ship,D['ships']):
+  for k,r in ex.map(ship_with_fallback,D['ships']):
    if r:M['ships'][k]=r
  vs=[v for v in D['voyages'] if v.get('listed')!=False and not v.get('duplicateOf') and v['start']>=datetime.date.today().isoformat()]
  # All providers compete on missing content and oldest attempts. Uncollected voyages first.
