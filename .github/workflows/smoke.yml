@@ -32,16 +32,20 @@ jobs:
         continue-on-error: true
         run: |
           node --input-type=module <<'NODE'
-          const endpoint='https://soundiiz.com/go/import-playlist';
+          import {readFileSync} from 'node:fs';
+          const html=readFileSync('index.html','utf8');
+          const endpoint='https://wpfqcztbxxarsrruuuce.supabase.co/functions/v1/yinwai-playlist-import';
           const origin='https://ui473295136-cmd.github.io';
-          const pre=await fetch(endpoint,{method:'OPTIONS',headers:{Origin:origin,'Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type'},signal:AbortSignal.timeout(20000)});
-          const allow=pre.headers.get('access-control-allow-origin');
-          console.log('LIVE PREFLIGHT',pre.status,'allow origin',allow,'methods',pre.headers.get('access-control-allow-methods'),'headers',pre.headers.get('access-control-allow-headers'));
-          const r=await fetch(endpoint,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({title:'Yinwai connectivity check',sourceName:'音外',destination:'applemusicapp',tracklist:[{title:'晴天',artists:['周杰伦']}]}),signal:AbortSignal.timeout(20000)});
+          const key=html.match(/'apikey':"(eyJ[A-Za-z0-9_.-]+)"/)?.[1];
+          if(!key)throw Error('Missing public anon key');
+          const pre=await fetch(endpoint,{method:'OPTIONS',headers:{Origin:origin,'Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type,apikey,authorization'},signal:AbortSignal.timeout(20000)});
+          console.log('RELAY PREFLIGHT',pre.status,'allow origin',pre.headers.get('access-control-allow-origin'));
+          if(!pre.ok||pre.headers.get('access-control-allow-origin')!==origin)throw Error('CORS preflight failed');
+          const r=await fetch(endpoint,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json',apikey:key,Authorization:'Bearer '+key},body:JSON.stringify({title:'Yinwai connectivity check',destination:'applemusicapp',tracklist:[{title:'晴天',artists:['周杰伦']}]}),signal:AbortSignal.timeout(25000)});
           const result=await r.json().catch(()=>({}));
           let link=false;try{const u=new URL(result.shareUrl);link=u.origin==='https://soundiiz.com'&&u.pathname.startsWith('/go/import-playlist/');}catch{}
-          console.log('LIVE POST',r.status,'provider status',result.status,'accepted',result.nbTracks,'valid link',link,'allow origin',r.headers.get('access-control-allow-origin'));
-          if(!r.ok||result.status!=='success'||result.nbTracks!==1||!link)process.exitCode=1;
+          console.log('RELAY POST',r.status,'provider status',result.status,'accepted',result.nbTracks,'valid link',link,'allow origin',r.headers.get('access-control-allow-origin'));
+          if(!r.ok||result.status!=='success'||result.nbTracks!==1||!link||r.headers.get('access-control-allow-origin')!==origin)throw Error('Live relay transfer link failed: '+String(result.error||result.message||r.status).slice(0,200));
           NODE
       - name: Package only Yinwai public files
         run: |
