@@ -42,6 +42,10 @@ window.OFFBEAT_DATA = {
     [
       "kimberley",
       "澳洲金伯利"
+    ],
+    [
+      "other",
+      "其他小众目的地"
     ]
   ],
   "ships": [
@@ -76,47 +80,149 @@ window.OFFBEAT_DATA = {
       "company": "Poseidon Expeditions",
       "capacity": 114,
       "source": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/"
+    },
+    {
+      "id": "rembrandt",
+      "name": "Rembrandt van Rijn",
+      "cn": "伦勃朗号",
+      "company": "Oceanwide Expeditions",
+      "capacity": null,
+      "source": "https://oceanwide-expeditions.com/our-fleet/s-v-rembrandt-van-rijn"
     }
   ],
   "voyages": [
     {
-      "id": "HDS26-27",
+      "id": "HDS25-27",
       "region": "antarctica",
-      "title": "南极半岛 · 经典探索",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and learning voyage",
       "ship": "hondius",
-      "start": "2027-01-06",
-      "end": "2027-01-16",
+      "start": "2026-12-27",
+      "end": "2027-01-06",
       "price": 9650,
       "ports": "乌斯怀亚 → 乌斯怀亚",
-      "tags": [
-        "南极半岛",
-        "南设得兰群岛",
-        "船去船回"
-      ],
       "route": [
         "乌斯怀亚",
-        "德雷克海峡",
-        "南设得兰群岛",
-        "南极半岛",
         "乌斯怀亚"
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage",
-      "note": "公开价含可能需候补的舱型，实际余舱须询价。",
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
       "highlights": [
-        "经典南极半岛与南设得兰群岛",
-        "探险登陆与冰山巡游",
-        "发现与学习主题"
+        "计划探索：南极半岛"
       ],
-      "wildlife": [
-        "企鹅",
-        "鲸类"
-      ],
-      "language": "船司价表标注 EN / CN / BI，中文服务具体范围需确认",
-      "currency": "USD",
       "activities": [],
-      "transport": "船去船回",
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 15250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 17500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
       "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
       "priceHistory": [
         {
           "date": "2026-12-13",
@@ -156,7 +262,42 @@ window.OFFBEAT_DATA = {
           ]
         }
       ],
-      "priceNote": "船司公开价表日期 2026-12-13，余舱随时变化。",
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "HDS26-27",
+      "region": "antarctica",
+      "title": "南极半岛 · 经典探索",
+      "originalTitle": "Antarctica - Discovery and learning voyage",
+      "ship": "hondius",
+      "start": "2027-01-06",
+      "end": "2027-01-16",
+      "price": 9650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "德雷克海峡",
+        "南设得兰群岛",
+        "南极半岛",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "经典南极半岛与南设得兰群岛",
+        "探险登陆与冰山巡游",
+        "发现与学习主题"
+      ],
+      "activities": [],
+      "wildlife": [
+        "企鹅",
+        "鲸类"
+      ],
+      "language": "船司标注 CN；具体中文服务待核实",
+      "transport": "海上航行",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
@@ -164,9 +305,11 @@ window.OFFBEAT_DATA = {
           "en": "Quadruple Porthole",
           "occupancy": 4,
           "price": 9650,
+          "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -175,9 +318,11 @@ window.OFFBEAT_DATA = {
           "en": "Triple Porthole",
           "occupancy": 3,
           "price": 10800,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -186,9 +331,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Porthole",
           "occupancy": 2,
           "price": 11900,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -197,9 +344,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Window",
           "occupancy": 2,
           "price": 12350,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "12–14㎡"
         },
         {
@@ -208,9 +357,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Deluxe",
           "occupancy": 2,
           "price": 13600,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "19–21㎡"
         },
         {
@@ -219,9 +370,11 @@ window.OFFBEAT_DATA = {
           "en": "Superior",
           "occupancy": 2,
           "price": 14350,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "20–21㎡"
         },
         {
@@ -230,9 +383,11 @@ window.OFFBEAT_DATA = {
           "en": "Junior Suite",
           "occupancy": 2,
           "price": 15250,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "19–20㎡"
         },
         {
@@ -241,27 +396,73 @@ window.OFFBEAT_DATA = {
           "en": "Grand Suite with private balcony",
           "occupancy": 2,
           "price": 17500,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "27㎡"
         }
-      ]
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            },
+            {
+              "id": "c6",
+              "price": 15250
+            },
+            {
+              "id": "c7",
+              "price": 17500
+            }
+          ]
+        }
+      ],
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
     },
     {
       "id": "HDS27-27",
       "region": "antarctica",
       "title": "福克兰群岛 · 南乔治亚 · 南极",
+      "originalTitle": "Falkland Islands - South Georgia - Antarctica",
       "ship": "hondius",
       "start": "2027-01-16",
       "end": "2027-02-03",
       "price": 17400,
       "ports": "乌斯怀亚 → 乌斯怀亚",
-      "tags": [
-        "南乔治亚岛",
-        "王企鹅",
-        "船去船回"
-      ],
       "route": [
         "乌斯怀亚",
         "福克兰群岛",
@@ -269,24 +470,140 @@ window.OFFBEAT_DATA = {
         "南极半岛",
         "乌斯怀亚"
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica",
-      "note": "公开原价参考；折扣及拼房条件需核实。",
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
       "highlights": [
         "福克兰群岛与南乔治亚岛",
         "王企鹅栖息地与南极探险史",
         "19天长线，海上航行时间较长"
       ],
+      "activities": [],
       "wildlife": [
         "王企鹅",
         "海鸟",
         "企鹅"
       ],
       "language": "英语",
+      "transport": "海上航行",
       "currency": "USD",
-      "activities": [],
-      "transport": "船去船回",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 17400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "13–16㎡"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 19500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "13–16㎡"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 21450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "13–16㎡"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 22300,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "12–14㎡"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 24500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "19–21㎡"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 25900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "20–21㎡"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 27500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "19–20㎡"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 31500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "27㎡"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
       "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
       "priceHistory": [
         {
           "date": "2026-12-13",
@@ -326,40 +643,76 @@ window.OFFBEAT_DATA = {
           ]
         }
       ],
-      "priceNote": "船司公开价表日期 2026-12-13，余舱随时变化。",
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "HDS29-27",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛 · 南极圈",
+      "originalTitle": "Falkland Islands - South Georgia - Elephant Island - Antarctica - Polar Circle",
+      "ship": "hondius",
+      "start": "2027-02-13",
+      "end": "2027-03-07",
+      "price": 17050,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛",
+        "南极圈"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：南极圈"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
           "name": "四人舷窗舱",
           "en": "Quadruple Porthole",
           "occupancy": 4,
-          "price": 17400,
-          "status": "候补",
+          "price": 17050,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "13–16㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c1",
           "name": "三人舷窗舱",
           "en": "Triple Porthole",
           "occupancy": 3,
-          "price": 19500,
-          "status": "需询价确认",
+          "price": 19450,
+          "originalPrice": null,
+          "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "13–16㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c2",
           "name": "双人舷窗舱",
           "en": "Twin Porthole",
           "occupancy": 2,
-          "price": 21450,
+          "price": 21250,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "13–16㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c3",
@@ -367,295 +720,280 @@ window.OFFBEAT_DATA = {
           "en": "Twin Window",
           "occupancy": 2,
           "price": 22300,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "12–14㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c4",
           "name": "豪华双人舱",
           "en": "Twin Deluxe",
           "occupancy": 2,
-          "price": 24500,
-          "status": "候补",
+          "price": 24450,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "19–21㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c5",
           "name": "高级舱",
           "en": "Superior",
           "occupancy": 2,
-          "price": 25900,
+          "price": 25600,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "20–21㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c6",
           "name": "初级套房",
           "en": "Junior Suite",
           "occupancy": 2,
-          "price": 27500,
-          "status": "候补",
+          "price": 26900,
+          "originalPrice": null,
+          "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "19–20㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c7",
           "name": "私人阳台大套房",
           "en": "Grand Suite with private balcony",
           "occupancy": 2,
-          "price": 31500,
+          "price": 31050,
+          "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "27㎡"
-        }
-      ]
-    },
-    {
-      "id": "PLA29-27",
-      "region": "antarctica",
-      "title": "南极半岛 · Basecamp 活动航次",
-      "ship": "plancius",
-      "start": "2027-02-18",
-      "end": "2027-03-02",
-      "price": 11600,
-      "ports": "乌斯怀亚 → 乌斯怀亚",
-      "tags": [
-        "徒步",
-        "皮划艇",
-        "摄影",
-        "船去船回"
-      ],
-      "route": [
-        "乌斯怀亚",
-        "德雷克海峡",
-        "南极半岛",
-        "乌斯怀亚"
-      ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla29-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop",
-      "note": "活动受天气、条件和船方安排限制。",
-      "highlights": [
-        "Basecamp 多活动主题",
-        "皮划艇、露营、登山、雪鞋徒步与摄影工作坊",
-        "以南极半岛为主要探索区域"
-      ],
-      "wildlife": [
-        "企鹅",
-        "鲸类"
-      ],
-      "language": "英语",
-      "activities": [
-        {
-          "name": "皮划艇",
-          "fee": "船司航次名称标注免费",
-          "note": "按船司条件报名；受天气、体能及名额限制，不保证参加。"
-        },
-        {
-          "name": "露营",
-          "fee": "船司航次名称标注免费",
-          "note": "按船司条件报名；受天气、体能及名额限制，不保证参加。"
-        },
-        {
-          "name": "徒步",
-          "fee": "船司航次名称标注免费",
-          "note": "按船司条件报名；受天气、体能及名额限制，不保证参加。"
-        },
-        {
-          "name": "雪鞋",
-          "fee": "船司航次名称标注免费",
-          "note": "按船司条件报名；受天气、体能及名额限制，不保证参加。"
-        },
-        {
-          "name": "登山",
-          "fee": "船司航次名称标注免费",
-          "note": "按船司条件报名；受天气、体能及名额限制，不保证参加。"
-        },
-        {
-          "name": "摄影",
-          "fee": "船司航次名称标注免费",
-          "note": "按船司条件报名；受天气、体能及名额限制，不保证参加。"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         }
       ],
-      "currency": "USD",
-      "transport": "船去船回",
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": null,
-      "priceHistory": [],
-      "priceNote": "船司公开价表缓存参考，原始报价日期未确认；余舱待核实。",
-      "cabins": [
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
         {
-          "id": "c0",
-          "name": "四人舷窗舱",
-          "en": "Quadruple Porthole",
-          "occupancy": 4,
-          "price": 11600,
-          "status": "待确认",
-          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
-          "area": "约12.5㎡"
-        },
-        {
-          "id": "c1",
-          "name": "三人舷窗舱",
-          "en": "Triple Porthole",
-          "occupancy": 3,
-          "price": 14250,
-          "status": "待确认",
-          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
-        },
-        {
-          "id": "c2",
-          "name": "双人舷窗舱",
-          "en": "Twin Porthole",
-          "occupancy": 2,
-          "price": 14250,
-          "status": "待确认",
-          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
-          "area": "约12.5㎡"
-        },
-        {
-          "id": "c3",
-          "name": "双人观景窗舱",
-          "en": "Twin Window",
-          "occupancy": 2,
-          "price": 14900,
-          "status": "待确认",
-          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
-          "area": "约12.5㎡"
-        },
-        {
-          "id": "c4",
-          "name": "豪华双人舱",
-          "en": "Twin Deluxe",
-          "occupancy": 2,
-          "price": 16400,
-          "status": "待确认",
-          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
-          "area": "约12.5㎡"
-        },
-        {
-          "id": "c5",
-          "name": "高级舱",
-          "en": "Superior",
-          "occupancy": 2,
-          "price": 17250,
-          "status": "待确认",
-          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
-          "area": "约21㎡"
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17050
+            },
+            {
+              "id": "c1",
+              "price": 19450
+            },
+            {
+              "id": "c2",
+              "price": 21250
+            },
+            {
+              "id": "c3",
+              "price": 22300
+            },
+            {
+              "id": "c4",
+              "price": 24450
+            },
+            {
+              "id": "c5",
+              "price": 25600
+            },
+            {
+              "id": "c6",
+              "price": 26900
+            },
+            {
+              "id": "c7",
+              "price": 31050
+            }
+          ]
         }
       ]
     },
     {
-      "id": "OTL29-27",
+      "id": "HDS30-27",
       "region": "antarctica",
-      "title": "深入南极圈 · 南极半岛",
-      "ship": "ortelius",
-      "start": "2027-03-06",
-      "end": "2027-03-18",
-      "price": 11000,
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale watching discovery and learning voyage",
+      "ship": "hondius",
+      "start": "2027-03-07",
+      "end": "2027-03-17",
+      "price": 9200,
       "ports": "乌斯怀亚 → 乌斯怀亚",
-      "tags": [
-        "南极圈",
-        "船去船回"
-      ],
       "route": [
         "乌斯怀亚",
-        "德雷克海峡",
-        "南极半岛",
-        "南极圈",
         "乌斯怀亚"
       ],
-      "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "note": "是否抵达南极圈视海况及冰况而定。",
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
       "highlights": [
-        "计划深入南极圈",
-        "季末深南极探索",
-        "有机会观察南极光，不保证出现"
+        "计划探索：南极半岛"
       ],
-      "wildlife": [
-        "企鹅",
-        "鲸类"
-      ],
-      "language": "英语",
-      "currency": "USD",
       "activities": [],
-      "transport": "船去船回",
-      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": null,
-      "priceHistory": [],
-      "priceNote": "船司公开价表缓存参考，原始报价日期未确认；余舱待核实。",
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
           "name": "四人舷窗舱",
           "en": "Quadruple Porthole",
           "occupancy": 4,
-          "price": 11000,
-          "status": "待确认",
+          "price": 9200,
+          "originalPrice": null,
+          "status": "1个女性拼房床位 / 2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c1",
           "name": "三人舷窗舱",
           "en": "Triple Porthole",
           "occupancy": 3,
-          "price": 13550,
+          "price": 10300,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c2",
           "name": "双人舷窗舱",
           "en": "Twin Porthole",
           "occupancy": 2,
-          "price": 13550,
+          "price": 11300,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c3",
           "name": "双人观景窗舱",
           "en": "Twin Window",
           "occupancy": 2,
-          "price": 14100,
-          "status": "待确认",
+          "price": 11750,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c4",
           "name": "豪华双人舱",
           "en": "Twin Deluxe",
           "occupancy": 2,
-          "price": 15550,
+          "price": 12950,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c5",
           "name": "高级舱",
           "en": "Superior",
           "occupancy": 2,
-          "price": 16400,
+          "price": 13650,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 16650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9200
+            },
+            {
+              "id": "c1",
+              "price": 10300
+            },
+            {
+              "id": "c2",
+              "price": 11300
+            },
+            {
+              "id": "c3",
+              "price": 11750
+            },
+            {
+              "id": "c4",
+              "price": 12950
+            },
+            {
+              "id": "c5",
+              "price": 13650
+            },
+            {
+              "id": "c6",
+              "price": 14450
+            },
+            {
+              "id": "c7",
+              "price": 16650
+            }
+          ]
         }
       ]
     },
@@ -663,38 +1001,149 @@ window.OFFBEAT_DATA = {
       "id": "HDS31-27",
       "region": "antarctica",
       "title": "南极半岛 · 季末观鲸",
+      "originalTitle": "Antarctica - Whale watching discovery and learning voyage",
       "ship": "hondius",
       "start": "2027-03-17",
       "end": "2027-03-27",
       "price": 7800,
       "ports": "乌斯怀亚 → 乌斯怀亚",
-      "tags": [
-        "鲸类",
-        "船去船回"
-      ],
       "route": [
         "乌斯怀亚",
         "德雷克海峡",
         "南极半岛",
         "乌斯怀亚"
       ],
-      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
-      "note": "野生动物观测不保证。",
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
       "highlights": [
         "季末观鲸主题",
         "南极半岛与海洋生态",
         "11天经典往返"
       ],
+      "activities": [],
       "wildlife": [
         "鲸类",
         "企鹅"
       ],
       "language": "英语",
+      "transport": "海上航行",
       "currency": "USD",
-      "activities": [],
-      "transport": "船去船回",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "13–16㎡"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8850,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "13–16㎡"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "13–16㎡"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "12–14㎡"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "19–21㎡"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "20–21㎡"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 12200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "19–20㎡"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 14150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "27㎡"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
       "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
       "priceHistory": [
         {
           "date": "2026-12-13",
@@ -733,96 +1182,179 @@ window.OFFBEAT_DATA = {
             }
           ]
         }
+      ]
+    },
+    {
+      "id": "HDS02C27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "17 Days Extensive Arctic Ocean - North Spitsbergen Explorer",
+      "ship": "hondius",
+      "start": "2027-05-23",
+      "end": "2027-06-08",
+      "price": 8100,
+      "ports": "阿伯丁 → 朗伊尔城",
+      "route": [
+        "阿伯丁",
+        "朗伊尔城"
       ],
-      "priceNote": "船司公开价表日期 2026-12-13，余舱随时变化。",
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
           "name": "四人舷窗舱",
           "en": "Quadruple Porthole",
           "occupancy": 4,
-          "price": 7800,
-          "status": "1个男性拼房床位",
+          "price": 8100,
+          "originalPrice": null,
+          "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "13–16㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c1",
           "name": "三人舷窗舱",
           "en": "Triple Porthole",
           "occupancy": 3,
-          "price": 8850,
-          "status": "候补",
+          "price": 9850,
+          "originalPrice": null,
+          "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "13–16㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c2",
           "name": "双人舷窗舱",
           "en": "Twin Porthole",
           "occupancy": 2,
-          "price": 9650,
-          "status": "待确认",
+          "price": 11350,
+          "originalPrice": null,
+          "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "13–16㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c3",
           "name": "双人观景窗舱",
           "en": "Twin Window",
           "occupancy": 2,
-          "price": 10100,
-          "status": "待确认",
+          "price": 12150,
+          "originalPrice": null,
+          "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "12–14㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c4",
           "name": "豪华双人舱",
           "en": "Twin Deluxe",
           "occupancy": 2,
-          "price": 11150,
-          "status": "待确认",
+          "price": 13050,
+          "originalPrice": null,
+          "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "19–21㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c5",
           "name": "高级舱",
           "en": "Superior",
           "occupancy": 2,
-          "price": 11700,
-          "status": "待确认",
+          "price": 14650,
+          "originalPrice": null,
+          "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "20–21㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c6",
           "name": "初级套房",
           "en": "Junior Suite",
           "occupancy": 2,
-          "price": 12200,
-          "status": "待确认",
+          "price": 17600,
+          "originalPrice": null,
+          "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "19–20㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c7",
           "name": "私人阳台大套房",
           "en": "Grand Suite with private balcony",
           "occupancy": 2,
-          "price": 14150,
-          "status": "1间舱",
+          "price": 19450,
+          "originalPrice": null,
+          "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
           "checked": "2026-12-13",
-          "area": "27㎡"
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8100
+            },
+            {
+              "id": "c1",
+              "price": 9850
+            },
+            {
+              "id": "c2",
+              "price": 11350
+            },
+            {
+              "id": "c3",
+              "price": 12150
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 14650
+            },
+            {
+              "id": "c6",
+              "price": 17600
+            },
+            {
+              "id": "c7",
+              "price": 19450
+            }
+          ]
         }
       ]
     },
@@ -830,40 +1362,41 @@ window.OFFBEAT_DATA = {
       "id": "HDS02-27",
       "region": "arctic",
       "title": "北大西洋 · 扬马延 · 斯瓦尔巴",
+      "originalTitle": "Arctic Ocean - Fair Isle, Jan Mayen, Ice Edge, Spitsbergen, Birding Special",
       "ship": "hondius",
       "start": "2027-05-23",
       "end": "2027-06-01",
       "price": 3300,
       "ports": "阿伯丁 → 朗伊尔城",
-      "tags": [
-        "扬马延",
-        "海鸟",
-        "斯瓦尔巴"
-      ],
       "route": [
         "阿伯丁",
         "费尔岛",
         "扬马延",
         "朗伊尔城"
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
-      "note": "异地上下船，需自行安排衔接交通。",
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
       "highlights": [
         "费尔岛、扬马延与斯瓦尔巴",
         "观鸟主题及海冰探索",
         "阿伯丁上船、朗伊尔城下船"
       ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
       "wildlife": [
         "海鸟"
       ],
       "language": "英语",
-      "currency": "USD",
-      "activities": [],
       "transport": "海上航行",
-      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": null,
-      "priceHistory": [],
-      "priceNote": "船司公开价表缓存参考，原始报价日期未确认；余舱待核实。",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
@@ -871,9 +1404,11 @@ window.OFFBEAT_DATA = {
           "en": "Quadruple Porthole",
           "occupancy": 4,
           "price": 3300,
-          "status": "待确认",
+          "originalPrice": null,
+          "status": "2个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -882,9 +1417,11 @@ window.OFFBEAT_DATA = {
           "en": "Triple Porthole",
           "occupancy": 3,
           "price": 3900,
-          "status": "待确认",
+          "originalPrice": null,
+          "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -893,9 +1430,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Porthole",
           "occupancy": 2,
           "price": 4700,
-          "status": "待确认",
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -904,9 +1443,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Window",
           "occupancy": 2,
           "price": 4950,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "12–14㎡"
         },
         {
@@ -915,9 +1456,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Deluxe",
           "occupancy": 2,
           "price": 5350,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "19–21㎡"
         },
         {
@@ -926,9 +1469,11 @@ window.OFFBEAT_DATA = {
           "en": "Superior",
           "occupancy": 2,
           "price": 5950,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "20–21㎡"
         },
         {
@@ -937,9 +1482,11 @@ window.OFFBEAT_DATA = {
           "en": "Junior Suite",
           "occupancy": 2,
           "price": 7700,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "19–20㎡"
         },
         {
@@ -948,152 +1495,606 @@ window.OFFBEAT_DATA = {
           "en": "Grand Suite with private balcony",
           "occupancy": 2,
           "price": 8700,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "27㎡"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3300
+            },
+            {
+              "id": "c1",
+              "price": 3900
+            },
+            {
+              "id": "c2",
+              "price": 4700
+            },
+            {
+              "id": "c3",
+              "price": 4950
+            },
+            {
+              "id": "c4",
+              "price": 5350
+            },
+            {
+              "id": "c5",
+              "price": 5950
+            },
+            {
+              "id": "c6",
+              "price": 7700
+            },
+            {
+              "id": "c7",
+              "price": 8700
+            }
+          ]
         }
       ]
     },
     {
-      "id": "OTL06-27",
+      "id": "HDS03-27",
       "region": "arctic",
-      "title": "北斯匹次卑尔根 · 短线探险",
-      "ship": "ortelius",
-      "start": "2027-06-30",
-      "end": "2027-07-05",
-      "price": 3250,
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen Explorer - Versatile Landscapes, Sea Ice & Wildlife",
+      "ship": "hondius",
+      "start": "2027-06-01",
+      "end": "2027-06-08",
+      "price": 4800,
       "ports": "朗伊尔城 → 朗伊尔城",
-      "tags": [
-        "斯瓦尔巴",
-        "海冰",
-        "北极熊"
-      ],
       "route": [
         "朗伊尔城",
-        "北斯匹次卑尔根",
         "朗伊尔城"
       ],
-      "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "note": "实际航线及动物观测视情况调整。",
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
       "highlights": [
-        "6天紧凑北极短线",
-        "北斯匹次卑尔根海冰与野生动物",
-        "朗伊尔城往返"
+        "计划探索：斯瓦尔巴群岛"
       ],
-      "wildlife": [
-        "北极熊",
-        "海象"
-      ],
-      "language": "英语",
-      "currency": "USD",
       "activities": [],
+      "wildlife": [],
+      "language": "英语",
       "transport": "海上航行",
-      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": null,
-      "priceHistory": [],
-      "priceNote": "船司公开价表缓存参考，原始报价日期未确认；余舱待核实。",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
           "name": "四人舷窗舱",
           "en": "Quadruple Porthole",
           "occupancy": 4,
-          "price": 3250,
-          "status": "待确认",
+          "price": 4800,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c1",
           "name": "三人舷窗舱",
           "en": "Triple Porthole",
           "occupancy": 3,
-          "price": 3850,
-          "status": "待确认",
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c2",
           "name": "双人舷窗舱",
           "en": "Twin Porthole",
           "occupancy": 2,
-          "price": 4500,
-          "status": "待确认",
+          "price": 6650,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c3",
           "name": "双人观景窗舱",
           "en": "Twin Window",
           "occupancy": 2,
-          "price": 4900,
-          "status": "待确认",
+          "price": 7200,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c4",
           "name": "豪华双人舱",
           "en": "Twin Deluxe",
           "occupancy": 2,
-          "price": 5250,
-          "status": "待确认",
+          "price": 7700,
+          "originalPrice": null,
+          "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
         },
         {
           "id": "c5",
           "name": "高级舱",
           "en": "Superior",
           "occupancy": 2,
-          "price": 5800,
-          "status": "待确认",
+          "price": 8700,
+          "originalPrice": null,
+          "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            },
+            {
+              "id": "c6",
+              "price": 9900
+            },
+            {
+              "id": "c7",
+              "price": 10750
+            }
+          ]
         }
       ]
     },
     {
-      "id": "HDS08-27",
+      "id": "HDS04-27",
       "region": "arctic",
-      "title": "斯瓦尔巴环航 · 北极熊的世界",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen Explorer - Versatile Landscapes, Sea Ice & Wildlife",
       "ship": "hondius",
-      "start": "2027-07-08",
-      "end": "2027-07-17",
-      "price": 6250,
+      "start": "2027-06-08",
+      "end": "2027-06-15",
+      "price": 4800,
       "ports": "朗伊尔城 → 朗伊尔城",
-      "tags": [
-        "斯瓦尔巴",
-        "北极熊",
-        "环航"
-      ],
       "route": [
         "朗伊尔城",
-        "斯瓦尔巴群岛",
         "朗伊尔城"
       ],
-      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
-      "note": "环航受海冰及天气影响，不保证完成。",
-      "highlights": [
-        "计划斯瓦尔巴环航",
-        "极地海冰与北极熊栖息地",
-        "环航能否实现取决于冰况"
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
       ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            },
+            {
+              "id": "c6",
+              "price": 9900
+            },
+            {
+              "id": "c7",
+              "price": 10750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS05-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen Explorer - Versatile Landscapes, Sea Ice & Wildlife - Summer Solstice",
+      "ship": "hondius",
+      "start": "2027-06-15",
+      "end": "2027-06-22",
+      "price": 4800,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            },
+            {
+              "id": "c6",
+              "price": 9900
+            },
+            {
+              "id": "c7",
+              "price": 10750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS07-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "hondius",
+      "start": "2027-06-29",
+      "end": "2027-07-08",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
       "wildlife": [
-        "北极熊",
-        "海象"
+        "北极熊"
       ],
       "language": "英语",
-      "currency": "USD",
-      "activities": [],
       "transport": "海上航行",
-      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": null,
-      "priceHistory": [],
-      "priceNote": "船司公开价表缓存参考，原始报价日期未确认；余舱待核实。",
+      "currency": "USD",
       "cabins": [
         {
           "id": "c0",
@@ -1101,9 +2102,189 @@ window.OFFBEAT_DATA = {
           "en": "Quadruple Porthole",
           "occupancy": 4,
           "price": 6250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 14685,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            },
+            {
+              "id": "c6",
+              "price": 13600
+            },
+            {
+              "id": "c7",
+              "price": 14685
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS08-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴环航 · 北极熊的世界",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "hondius",
+      "start": "2027-07-08",
+      "end": "2027-07-17",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "斯瓦尔巴群岛",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划斯瓦尔巴环航",
+        "极地海冰与北极熊栖息地",
+        "环航能否实现取决于冰况"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊",
+        "海象"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -1112,9 +2293,11 @@ window.OFFBEAT_DATA = {
           "en": "Triple Porthole",
           "occupancy": 3,
           "price": 7800,
-          "status": "待确认",
+          "originalPrice": null,
+          "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -1123,9 +2306,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Porthole",
           "occupancy": 2,
           "price": 9150,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "13–16㎡"
         },
         {
@@ -1134,9 +2319,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Window",
           "occupancy": 2,
           "price": 9900,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "12–14㎡"
         },
         {
@@ -1145,9 +2332,11 @@ window.OFFBEAT_DATA = {
           "en": "Twin Deluxe",
           "occupancy": 2,
           "price": 10750,
-          "status": "待确认",
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "19–21㎡"
         },
         {
@@ -1156,9 +2345,11 @@ window.OFFBEAT_DATA = {
           "en": "Superior",
           "occupancy": 2,
           "price": 11950,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "20–21㎡"
         },
         {
@@ -1167,9 +2358,11 @@ window.OFFBEAT_DATA = {
           "en": "Junior Suite",
           "occupancy": 2,
           "price": 13600,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "19–20㎡"
         },
         {
@@ -1178,50 +2371,22322 @@ window.OFFBEAT_DATA = {
           "en": "Grand Suite with private balcony",
           "occupancy": 2,
           "price": 14685,
+          "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": null,
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
           "area": "27㎡"
         }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            },
+            {
+              "id": "c6",
+              "price": 13600
+            },
+            {
+              "id": "c7",
+              "price": 14685
+            }
+          ]
+        }
       ]
+    },
+    {
+      "id": "HDS11-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Spitsbergen - Northeast Greenland – Iceland",
+      "ship": "hondius",
+      "start": "2027-07-26",
+      "end": "2027-08-09",
+      "price": 8950,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10800,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 18600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 20050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8950
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 12550
+            },
+            {
+              "id": "c3",
+              "price": 13800
+            },
+            {
+              "id": "c4",
+              "price": 14700
+            },
+            {
+              "id": "c5",
+              "price": 16250
+            },
+            {
+              "id": "c6",
+              "price": 18600
+            },
+            {
+              "id": "c7",
+              "price": 20050
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS21-27",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛",
+      "originalTitle": "Falkland Islands, South Georgia & Antarctic Peninsula",
+      "ship": "hondius",
+      "start": "2027-11-05",
+      "end": "2027-11-25",
+      "price": 16150,
+      "ports": "马德林港 → 乌斯怀亚",
+      "route": [
+        "马德林港",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 16150,
+          "originalPrice": null,
+          "status": "2个女性拼房床位 / 4个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 18200,
+          "originalPrice": null,
+          "status": "2个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 19850,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 20750,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 22950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 23950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 25350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 28900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 16150
+            },
+            {
+              "id": "c1",
+              "price": 18200
+            },
+            {
+              "id": "c2",
+              "price": 19850
+            },
+            {
+              "id": "c3",
+              "price": 20750
+            },
+            {
+              "id": "c4",
+              "price": 22950
+            },
+            {
+              "id": "c5",
+              "price": 23950
+            },
+            {
+              "id": "c6",
+              "price": 25350
+            },
+            {
+              "id": "c7",
+              "price": 28900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS22-27",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica Basecamp: Ultimate Activity-Focused Adventure",
+      "ship": "hondius",
+      "start": "2027-11-25",
+      "end": "2027-12-07",
+      "price": 11100,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14300,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 15800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 17450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds22-27-basecamp",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11100
+            },
+            {
+              "id": "c1",
+              "price": 12500
+            },
+            {
+              "id": "c2",
+              "price": 13650
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15800
+            },
+            {
+              "id": "c5",
+              "price": 16400
+            },
+            {
+              "id": "c6",
+              "price": 17450
+            },
+            {
+              "id": "c7",
+              "price": 19600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS23-27",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica Basecamp: Ultimate Activity-Focused Adventure",
+      "ship": "hondius",
+      "start": "2027-12-07",
+      "end": "2027-12-19",
+      "price": 11100,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11100,
+          "originalPrice": null,
+          "status": "3个女性拼房床位 / 3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14300,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 15800,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 17450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds23-27-basecamp",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11100
+            },
+            {
+              "id": "c1",
+              "price": 12500
+            },
+            {
+              "id": "c2",
+              "price": 13650
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15800
+            },
+            {
+              "id": "c5",
+              "price": 16400
+            },
+            {
+              "id": "c6",
+              "price": 17450
+            },
+            {
+              "id": "c7",
+              "price": 19600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS24-27",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "hondius",
+      "start": "2027-12-19",
+      "end": "2027-12-29",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 16600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds24-27-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            },
+            {
+              "id": "c6",
+              "price": 16600
+            },
+            {
+              "id": "c7",
+              "price": 19100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS27-28",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛",
+      "originalTitle": "Falkland Islands - South Georgia - Antarctica",
+      "ship": "hondius",
+      "start": "2028-01-18",
+      "end": "2028-02-05",
+      "price": 18200,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 18200,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 20650,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 22500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 23400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 25900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 27100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 28800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 33050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18200
+            },
+            {
+              "id": "c1",
+              "price": 20650
+            },
+            {
+              "id": "c2",
+              "price": 22500
+            },
+            {
+              "id": "c3",
+              "price": 23400
+            },
+            {
+              "id": "c4",
+              "price": 25900
+            },
+            {
+              "id": "c5",
+              "price": 27100
+            },
+            {
+              "id": "c6",
+              "price": 28800
+            },
+            {
+              "id": "c7",
+              "price": 33050
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS28-28",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "hondius",
+      "start": "2028-02-05",
+      "end": "2028-02-15",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 16600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds28-28-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            },
+            {
+              "id": "c6",
+              "price": 16600
+            },
+            {
+              "id": "c7",
+              "price": 19100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS29-28",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛 · 南极圈",
+      "originalTitle": "Falkland Islands, South Georgia, Elephant Island, Antarctica - Polar Circle",
+      "ship": "hondius",
+      "start": "2028-02-15",
+      "end": "2028-03-08",
+      "price": 20100,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛",
+        "南极圈"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：南极圈"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 20100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 22500,
+          "originalPrice": null,
+          "status": "2个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 24600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 25700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 28650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 29850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 31750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 36350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-28-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 20100
+            },
+            {
+              "id": "c1",
+              "price": 22500
+            },
+            {
+              "id": "c2",
+              "price": 24600
+            },
+            {
+              "id": "c3",
+              "price": 25700
+            },
+            {
+              "id": "c4",
+              "price": 28650
+            },
+            {
+              "id": "c5",
+              "price": 29850
+            },
+            {
+              "id": "c6",
+              "price": 31750
+            },
+            {
+              "id": "c7",
+              "price": 36350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS30-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale Watching",
+      "ship": "hondius",
+      "start": "2028-03-08",
+      "end": "2028-03-18",
+      "price": 9150,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 16500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-28-antarctica-whale-watching",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            },
+            {
+              "id": "c6",
+              "price": 14400
+            },
+            {
+              "id": "c7",
+              "price": 16500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS31-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale Watching",
+      "ship": "hondius",
+      "start": "2028-03-18",
+      "end": "2028-03-28",
+      "price": 9150,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "3个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 16500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-28-antarctica-whale-watching",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            },
+            {
+              "id": "c6",
+              "price": 14400
+            },
+            {
+              "id": "c7",
+              "price": 16500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS01-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: Polar Bears & Pack Ice",
+      "ship": "hondius",
+      "start": "2028-05-18",
+      "end": "2028-05-25",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9550,
+          "originalPrice": 10600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10300,
+          "originalPrice": 11450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds01-28-north-spitsbergen-explorer-polar-bears-pack-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS02-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: Polar Bears & Pack Ice",
+      "ship": "hondius",
+      "start": "2028-05-25",
+      "end": "2028-06-01",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9550,
+          "originalPrice": 10600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10300,
+          "originalPrice": 11450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-28-north-spitsbergen-explorer-polar-bears-pack-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS03-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: The Best of the High Arctic",
+      "ship": "hondius",
+      "start": "2028-06-01",
+      "end": "2028-06-08",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9550,
+          "originalPrice": 10600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10300,
+          "originalPrice": 11450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-28-north-spitsbergen-explorer-the-best-of-the-high-arctic",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS04-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: The Best of the High Arctic",
+      "ship": "hondius",
+      "start": "2028-06-08",
+      "end": "2028-06-15",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9550,
+          "originalPrice": 10600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10300,
+          "originalPrice": 11450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-28-north-spitsbergen-explorer-the-best-of-the-high-arctic-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS05-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: The Best of the High Arctic - Summer Solstice",
+      "ship": "hondius",
+      "start": "2028-06-15",
+      "end": "2028-06-22",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9550,
+          "originalPrice": 10600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10300,
+          "originalPrice": 11450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-28-north-spitsbergen-explorer-the-best-of-the-high-arctic-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS06-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: The Best of the High Arctic",
+      "ship": "hondius",
+      "start": "2028-06-22",
+      "end": "2028-06-29",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 9550,
+          "originalPrice": 10600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 10300,
+          "originalPrice": 11450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds06-28-north-spitsbergen-explorer-the-best-of-the-high-arctic",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS07-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "hondius",
+      "start": "2028-06-29",
+      "end": "2028-07-08",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 15650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS08-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "hondius",
+      "start": "2028-07-08",
+      "end": "2028-07-17",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 15650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS09-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "hondius",
+      "start": "2028-07-17",
+      "end": "2028-07-26",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 15650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS10-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "hondius",
+      "start": "2028-07-26",
+      "end": "2028-08-04",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 15650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds10-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS11-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland & Scoresby Sund Explorer: Svalbard to Iceland",
+      "ship": "hondius",
+      "start": "2028-08-04",
+      "end": "2028-08-17",
+      "price": 8900,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 18550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-28-spitsbergen-northeast-greenland-with-scoresby-sund",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS12-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland & Scoresby Sund Explorer: Iceland to Svalbard",
+      "ship": "hondius",
+      "start": "2028-08-17",
+      "end": "2028-08-30",
+      "price": 8900,
+      "ports": "阿克雷里 → 朗伊尔城",
+      "route": [
+        "阿克雷里",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 18550,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds12-28-iceland-northeast-greenland-with-scoresby-sund",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS13-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland & Scoresby Sund Explorer: Svalbard to Iceland",
+      "ship": "hondius",
+      "start": "2028-08-30",
+      "end": "2028-09-12",
+      "price": 8900,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 18550,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds13-28-spitsbergen-northeast-greenland-with-scoresby-sund",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS14-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland Extreme: Iceland to Svalbard",
+      "ship": "hondius",
+      "start": "2028-09-12",
+      "end": "2028-09-25",
+      "price": 8900,
+      "ports": "阿克雷里 → 朗伊尔城",
+      "route": [
+        "阿克雷里",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 18550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 19950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds14-28-northeast-greenland-extreme-iceland-to-svalbard",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HDS15-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Extreme: Quest for the Farthest North",
+      "ship": "hondius",
+      "start": "2028-09-25",
+      "end": "2028-10-04",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c6",
+          "name": "初级套房",
+          "en": "Junior Suite",
+          "occupancy": 2,
+          "price": 14500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c7",
+          "name": "私人阳台大套房",
+          "en": "Grand Suite with private balcony",
+          "occupancy": 2,
+          "price": 15650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds15-28-north-svalbard-extreme-quest-for-the-farthest-north",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL25-27",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica - Basecamp - free camping, kayaking, snowshoe/hiking, mountaineering, photo workshop",
+      "ship": "ortelius",
+      "start": "2026-12-15",
+      "end": "2026-12-27",
+      "price": 10150,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "露营",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "雪鞋",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "登山",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10150,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13150,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15050,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl25-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10150
+            },
+            {
+              "id": "c1",
+              "price": 12500
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13150
+            },
+            {
+              "id": "c4",
+              "price": 14350
+            },
+            {
+              "id": "c5",
+              "price": 15050
+            }
+          ]
+        }
+      ],
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "OTL26-27",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛",
+      "originalTitle": "Falkland Islands - South Georgia - Antarctica",
+      "ship": "ortelius",
+      "start": "2026-12-27",
+      "end": "2027-01-14",
+      "price": 15100,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 15100,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 18450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 18450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 19300,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 21300,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 22300,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl26-27-falkland-islands-south-georgia-antarctica",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 15100
+            },
+            {
+              "id": "c1",
+              "price": 18450
+            },
+            {
+              "id": "c2",
+              "price": 18450
+            },
+            {
+              "id": "c3",
+              "price": 19300
+            },
+            {
+              "id": "c4",
+              "price": 21300
+            },
+            {
+              "id": "c5",
+              "price": 22300
+            }
+          ]
+        }
+      ],
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "OTL27-27",
+      "region": "antarctica",
+      "title": "南极半岛 · 南极圈",
+      "originalTitle": "Bellingshausen Sea / Peter I Island + Ellsworth Land - incl. helicopters",
+      "ship": "ortelius",
+      "start": "2027-01-14",
+      "end": "2027-02-07",
+      "price": 18450,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "南极圈"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：南极圈"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 18450,
+          "originalPrice": 24600,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 27625,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 23000,
+          "originalPrice": 30650,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 24100,
+          "originalPrice": 32150,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 35000,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 27200,
+          "originalPrice": 36250,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl27-27-bellingshausen-sea-peter-i-island-ellsworth-land-incl-helicopters",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18450
+            },
+            {
+              "id": "c1",
+              "price": 27625
+            },
+            {
+              "id": "c2",
+              "price": 23000
+            },
+            {
+              "id": "c3",
+              "price": 24100
+            },
+            {
+              "id": "c4",
+              "price": 35000
+            },
+            {
+              "id": "c5",
+              "price": 27200
+            }
+          ]
+        }
+      ],
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "OTL28-27",
+      "region": "antarctica",
+      "title": "威德尔海",
+      "originalTitle": "Remote Weddell Sea Explorer - incl. helicopters",
+      "ship": "ortelius",
+      "start": "2027-02-07",
+      "end": "2027-03-06",
+      "price": 20750,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 20750,
+          "originalPrice": 27700,
+          "status": "1个女性拼房床位 / 5个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 34450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 25850,
+          "originalPrice": 34450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 27150,
+          "originalPrice": 36200,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 29550,
+          "originalPrice": 39400,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 30550,
+          "originalPrice": 40750,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl28-27-remote-weddell-sea-explorer-incl-helicopters",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 20750
+            },
+            {
+              "id": "c1",
+              "price": 34450
+            },
+            {
+              "id": "c2",
+              "price": 25850
+            },
+            {
+              "id": "c3",
+              "price": 27150
+            },
+            {
+              "id": "c4",
+              "price": 29550
+            },
+            {
+              "id": "c5",
+              "price": 30550
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL29-27",
+      "region": "antarctica",
+      "title": "深入南极圈 · 南极半岛",
+      "originalTitle": "Antarctica - Polar Circle - Deep South Discovery voyage - Aurora Australis / Southern Lights",
+      "ship": "ortelius",
+      "start": "2027-03-06",
+      "end": "2027-03-18",
+      "price": 11000,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "德雷克海峡",
+        "南极半岛",
+        "南极圈",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "南极圈"
+      ],
+      "highlights": [
+        "计划深入南极圈",
+        "季末深南极探索",
+        "有机会观察南极光，不保证出现"
+      ],
+      "activities": [],
+      "wildlife": [
+        "企鹅",
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11000,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 13550,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14100,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 15550,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11000
+            },
+            {
+              "id": "c1",
+              "price": 13550
+            },
+            {
+              "id": "c2",
+              "price": 13550
+            },
+            {
+              "id": "c3",
+              "price": 14100
+            },
+            {
+              "id": "c4",
+              "price": 15550
+            },
+            {
+              "id": "c5",
+              "price": 16400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL30-27",
+      "region": "antarctica",
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale watching discovery and learning voyage",
+      "ship": "ortelius",
+      "start": "2027-03-18",
+      "end": "2027-03-28",
+      "price": 7800,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "3个女性拼房床位 / 1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8725,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9650,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10100,
+          "originalPrice": null,
+          "status": "1个女性拼房床位 / 1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11150,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl30-27-antarctica-whale-watching-discovery-and-learning-voyage",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7800
+            },
+            {
+              "id": "c1",
+              "price": 8725
+            },
+            {
+              "id": "c2",
+              "price": 9650
+            },
+            {
+              "id": "c3",
+              "price": 10100
+            },
+            {
+              "id": "c4",
+              "price": 11150
+            },
+            {
+              "id": "c5",
+              "price": 11700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL01C27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延 · 观鸟主题",
+      "originalTitle": "Arctic Ocean - Aberdeen, Fair Isle, Jan Mayen, Ice edge, Spitsbergen, Birding",
+      "ship": "ortelius",
+      "start": "2027-05-29",
+      "end": "2027-06-09",
+      "price": 2920,
+      "ports": "Vlissingen → 朗伊尔城",
+      "route": [
+        "Vlissingen",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 2920,
+          "originalPrice": 3650,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3400,
+          "originalPrice": 4250,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4040,
+          "originalPrice": 5050,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4280,
+          "originalPrice": 5350,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 4640,
+          "originalPrice": 5800,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5120,
+          "originalPrice": 6400,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c27-arctic-ocean-aberdeen-foula-jan-mayen-ice-edge-spitsbergen-birding",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 2920
+            },
+            {
+              "id": "c1",
+              "price": 3400
+            },
+            {
+              "id": "c2",
+              "price": 4040
+            },
+            {
+              "id": "c3",
+              "price": 4280
+            },
+            {
+              "id": "c4",
+              "price": 4640
+            },
+            {
+              "id": "c5",
+              "price": 5120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL01D27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "19 Days Extensive Arctic Ocean - North Spitsbergen Explorer",
+      "ship": "ortelius",
+      "start": "2027-05-29",
+      "end": "2027-06-16",
+      "price": 6760,
+      "ports": "Vlissingen → 朗伊尔城",
+      "route": [
+        "Vlissingen",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6760,
+          "originalPrice": 8450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8160,
+          "originalPrice": 10200,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9360,
+          "originalPrice": 11700,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10040,
+          "originalPrice": 12550,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10800,
+          "originalPrice": 13500,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12080,
+          "originalPrice": 15100,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d27-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6760
+            },
+            {
+              "id": "c1",
+              "price": 8160
+            },
+            {
+              "id": "c2",
+              "price": 9360
+            },
+            {
+              "id": "c3",
+              "price": 10040
+            },
+            {
+              "id": "c4",
+              "price": 10800
+            },
+            {
+              "id": "c5",
+              "price": 12080
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL01-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "North Sea - Vlissingen to Aberdeen",
+      "ship": "ortelius",
+      "start": "2027-05-29",
+      "end": "2027-05-31",
+      "price": 350,
+      "ports": "Vlissingen → 阿伯丁",
+      "route": [
+        "Vlissingen",
+        "阿伯丁"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 350,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 350,
+          "originalPrice": null,
+          "status": "2个女性拼房床位 / 2个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01-27-north-sea-vlissingen-to-aberdeen",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 350
+            },
+            {
+              "id": "c1",
+              "price": 350
+            },
+            {
+              "id": "c2",
+              "price": 350
+            },
+            {
+              "id": "c3",
+              "price": 400
+            },
+            {
+              "id": "c4",
+              "price": 450
+            },
+            {
+              "id": "c5",
+              "price": 450
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL02C27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "17 Days Extensive Arctic Ocean - North Spitsbergen Explorer",
+      "ship": "ortelius",
+      "start": "2027-05-31",
+      "end": "2027-06-16",
+      "price": 6480,
+      "ports": "阿伯丁 → 朗伊尔城",
+      "route": [
+        "阿伯丁",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6480,
+          "originalPrice": 8100,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7880,
+          "originalPrice": 9850,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9080,
+          "originalPrice": 11350,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9720,
+          "originalPrice": 12150,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10440,
+          "originalPrice": 13050,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11720,
+          "originalPrice": 14650,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6480
+            },
+            {
+              "id": "c1",
+              "price": 7880
+            },
+            {
+              "id": "c2",
+              "price": 9080
+            },
+            {
+              "id": "c3",
+              "price": 9720
+            },
+            {
+              "id": "c4",
+              "price": 10440
+            },
+            {
+              "id": "c5",
+              "price": 11720
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL02-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延 · 观鸟主题",
+      "originalTitle": "Arctic Ocean - Fair Isle, Jan Mayen, Ice Edge, Spitsbergen, Birding Special",
+      "ship": "ortelius",
+      "start": "2027-05-31",
+      "end": "2027-06-09",
+      "price": 3300,
+      "ports": "阿伯丁 → 朗伊尔城",
+      "route": [
+        "阿伯丁",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3300,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3900,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 5350,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3300
+            },
+            {
+              "id": "c1",
+              "price": 3900
+            },
+            {
+              "id": "c2",
+              "price": 4700
+            },
+            {
+              "id": "c3",
+              "price": 4950
+            },
+            {
+              "id": "c4",
+              "price": 5350
+            },
+            {
+              "id": "c5",
+              "price": 5950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL03-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen Explorer - Into the Pack Ice - Polar Bear Special",
+      "ship": "ortelius",
+      "start": "2027-06-09",
+      "end": "2027-06-16",
+      "price": 4800,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl03-27-north-spitsbergen-explorer-into-the-pack-ice-polar-bear-special",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL04-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen Explorer - Into the Pack Ice - Polar Bear Special - Summer Solstice",
+      "ship": "ortelius",
+      "start": "2027-06-16",
+      "end": "2027-06-23",
+      "price": 4800,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl04-27-north-spitsbergen-explorer-into-the-pack-ice-polar-bear-special-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL05-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · Basecamp 活动航次",
+      "originalTitle": "North Spitsbergen Basecamp - Free kayaking, Hiking, Photo Workshop",
+      "ship": "ortelius",
+      "start": "2027-06-23",
+      "end": "2027-06-30",
+      "price": 4800,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl05-27-north-spitsbergen-basecamp-free-kayaking-hiking-photo-workshop",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL06-27",
+      "region": "arctic",
+      "title": "北斯匹次卑尔根 · 短线探险",
+      "originalTitle": "A Taste of North Spitsbergen - Compact Arctic Adventure",
+      "ship": "ortelius",
+      "start": "2027-06-30",
+      "end": "2027-07-05",
+      "price": 3250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "北斯匹次卑尔根",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "6天紧凑北极短线",
+        "北斯匹次卑尔根海冰与野生动物",
+        "朗伊尔城往返"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊",
+        "海象"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3250,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3850,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 5250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl06-27-a-taste-of-north-spitsbergen-short-cruise",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3250
+            },
+            {
+              "id": "c1",
+              "price": 3850
+            },
+            {
+              "id": "c2",
+              "price": 4500
+            },
+            {
+              "id": "c3",
+              "price": 4900
+            },
+            {
+              "id": "c4",
+              "price": 5250
+            },
+            {
+              "id": "c5",
+              "price": 5800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL07-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "A Taste of North Spitsbergen - Compact Arctic Adventure",
+      "ship": "ortelius",
+      "start": "2027-07-05",
+      "end": "2027-07-10",
+      "price": 3250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3250,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3850,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4900,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 5250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl07-27-a-taste-of-north-spitsbergen-short-cruise",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3250
+            },
+            {
+              "id": "c1",
+              "price": 3850
+            },
+            {
+              "id": "c2",
+              "price": 4500
+            },
+            {
+              "id": "c3",
+              "price": 4900
+            },
+            {
+              "id": "c4",
+              "price": 5250
+            },
+            {
+              "id": "c5",
+              "price": 5800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL08-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "South Spitsbergen Explorer - Bear Island - Diving (supplemented)",
+      "ship": "ortelius",
+      "start": "2027-07-10",
+      "end": "2027-07-19",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "潜水",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "3个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl08-27-south-spitsbergen-explorer-bear-island-diving-supplemented",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL09-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2027-07-19",
+      "end": "2027-07-28",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl09-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL10-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2027-07-28",
+      "end": "2027-08-06",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl10-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL12-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen and Nordaustlandet, In the Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2027-08-15",
+      "end": "2027-08-24",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "3个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl12-27-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL13-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "Spitsbergen, Northeast Greenland & Scoresby Sund, Including Long Hikes",
+      "ship": "ortelius",
+      "start": "2027-08-24",
+      "end": "2027-09-06",
+      "price": 8300,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8300,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10050,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl13-27-spitsbergen-northeast-greenland-with-scoresby-sund-including-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8300
+            },
+            {
+              "id": "c1",
+              "price": 10050
+            },
+            {
+              "id": "c2",
+              "price": 11650
+            },
+            {
+              "id": "c3",
+              "price": 12800
+            },
+            {
+              "id": "c4",
+              "price": 13700
+            },
+            {
+              "id": "c5",
+              "price": 15150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL14-27",
+      "region": "arctic",
+      "title": "格陵兰 · 极光主题",
+      "originalTitle": "Northeast Greenland Extreme - Aurora Borealis & Long Hikes",
+      "ship": "ortelius",
+      "start": "2027-09-06",
+      "end": "2027-09-19",
+      "price": 8300,
+      "ports": "阿克雷里 → 朗伊尔城",
+      "route": [
+        "阿克雷里",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8300,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10050,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl14-27-northeast-greenland-extreme-without-scoresby-sund-aurora-borealis-including-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8300
+            },
+            {
+              "id": "c1",
+              "price": 10050
+            },
+            {
+              "id": "c2",
+              "price": 11650
+            },
+            {
+              "id": "c3",
+              "price": 12800
+            },
+            {
+              "id": "c4",
+              "price": 13700
+            },
+            {
+              "id": "c5",
+              "price": 15150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL21-27",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "ortelius",
+      "start": "2027-10-30",
+      "end": "2027-11-09",
+      "price": 9500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9500,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl21-27-falkland-islands-south-georgia-antarctic-peninsula",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9500
+            },
+            {
+              "id": "c1",
+              "price": 10700
+            },
+            {
+              "id": "c2",
+              "price": 11700
+            },
+            {
+              "id": "c3",
+              "price": 12150
+            },
+            {
+              "id": "c4",
+              "price": 13500
+            },
+            {
+              "id": "c5",
+              "price": 14100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL22-27",
+      "region": "antarctica",
+      "title": "威德尔海",
+      "originalTitle": "Antarctica - Emperors & Snow Hill Island - Helicopters",
+      "ship": "ortelius",
+      "start": "2027-11-09",
+      "end": "2027-11-19",
+      "price": 14700,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 14700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 15400,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 16850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 17400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 19200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 19600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl22-27-antarctica-emperors-snow-hill-island-helicopters",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 14700
+            },
+            {
+              "id": "c1",
+              "price": 15400
+            },
+            {
+              "id": "c2",
+              "price": 16850
+            },
+            {
+              "id": "c3",
+              "price": 17400
+            },
+            {
+              "id": "c4",
+              "price": 19200
+            },
+            {
+              "id": "c5",
+              "price": 19600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL24-27",
+      "region": "antarctica",
+      "title": "威德尔海",
+      "originalTitle": "Antarctica - Emperors & Snow Hill Island - Helicopters",
+      "ship": "ortelius",
+      "start": "2027-11-29",
+      "end": "2027-12-09",
+      "price": 14700,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 14700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 15400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 16850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 17400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 19200,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 19600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl24-27-antarctica-emperors-snow-hill-island-helicopters",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 14700
+            },
+            {
+              "id": "c1",
+              "price": 15400
+            },
+            {
+              "id": "c2",
+              "price": 16850
+            },
+            {
+              "id": "c3",
+              "price": 17400
+            },
+            {
+              "id": "c4",
+              "price": 19200
+            },
+            {
+              "id": "c5",
+              "price": 19600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL25-28",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "ortelius",
+      "start": "2027-12-09",
+      "end": "2027-12-19",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl25-28-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL26-28",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛",
+      "originalTitle": "Falkland Islands - South Georgia - Antarctica",
+      "ship": "ortelius",
+      "start": "2027-12-19",
+      "end": "2028-01-06",
+      "price": 18200,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 18200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 20650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 22500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 23400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 25900,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 27100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl26-28-falkland-islands-south-georgia-antarctica",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18200
+            },
+            {
+              "id": "c1",
+              "price": 20650
+            },
+            {
+              "id": "c2",
+              "price": 22500
+            },
+            {
+              "id": "c3",
+              "price": 23400
+            },
+            {
+              "id": "c4",
+              "price": 25900
+            },
+            {
+              "id": "c5",
+              "price": 27100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL27-28",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛",
+      "originalTitle": "Falkland Islands - South Georgia - Antarctica",
+      "ship": "ortelius",
+      "start": "2028-01-06",
+      "end": "2028-01-24",
+      "price": 18200,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 18200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 20650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 22500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 23400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 25900,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 27100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl27-28-falkland-islands-south-georgia-antarctica",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18200
+            },
+            {
+              "id": "c1",
+              "price": 20650
+            },
+            {
+              "id": "c2",
+              "price": 22500
+            },
+            {
+              "id": "c3",
+              "price": 23400
+            },
+            {
+              "id": "c4",
+              "price": 25900
+            },
+            {
+              "id": "c5",
+              "price": 27100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL28-28",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica Basecamp: Ultimate Activity-Focused Adventure",
+      "ship": "ortelius",
+      "start": "2028-01-24",
+      "end": "2028-02-05",
+      "price": 12650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 12650,
+          "originalPrice": null,
+          "status": "2个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "2个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 15500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 16250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 18100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 18800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl28-28-basecamp",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 18100
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL29-28",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "ortelius",
+      "start": "2028-02-05",
+      "end": "2028-02-15",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-28-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL30-28",
+      "region": "antarctica",
+      "title": "威德尔海 · Basecamp 活动航次",
+      "originalTitle": "Weddell Sea Basecamp: Activity-Focused Antarctic Expedition",
+      "ship": "ortelius",
+      "start": "2028-02-15",
+      "end": "2028-02-27",
+      "price": 12650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 12650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 15500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 16250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 17950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 18800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl30-28-basecamp-weddell-sea",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 17950
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL32-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 南极圈 · 观鲸主题",
+      "originalTitle": "Antarctica - Beyond the Polar Circle - Whale Watching",
+      "ship": "ortelius",
+      "start": "2028-03-11",
+      "end": "2028-03-23",
+      "price": 12000,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "南极圈"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：南极圈"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 12000,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 13550,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 14800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 15350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 17100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 17950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl32-28-antarctica-beyond-the-polar-circle-whale-watching",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12000
+            },
+            {
+              "id": "c1",
+              "price": 13550
+            },
+            {
+              "id": "c2",
+              "price": 14800
+            },
+            {
+              "id": "c3",
+              "price": 15350
+            },
+            {
+              "id": "c4",
+              "price": 17100
+            },
+            {
+              "id": "c5",
+              "price": 17950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL33-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale Watching",
+      "ship": "ortelius",
+      "start": "2028-03-23",
+      "end": "2028-04-02",
+      "price": 9150,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10250,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl33-28-antarctica-whale-watching",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL01-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "Vlissingen to Aberdeen: Wildlife of the North Sea",
+      "ship": "ortelius",
+      "start": "2028-05-25",
+      "end": "2028-05-27",
+      "price": 350,
+      "ports": "Vlissingen → 阿伯丁",
+      "route": [
+        "Vlissingen",
+        "阿伯丁"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 350,
+          "originalPrice": 400,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 400,
+          "originalPrice": 450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 400,
+          "originalPrice": 450,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 450,
+          "originalPrice": 500,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01-28-vlissingen-to-aberdeen-wildlife-of-the-north-sea",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 350
+            },
+            {
+              "id": "c1",
+              "price": 400
+            },
+            {
+              "id": "c2",
+              "price": 400
+            },
+            {
+              "id": "c3",
+              "price": 400
+            },
+            {
+              "id": "c4",
+              "price": 500
+            },
+            {
+              "id": "c5",
+              "price": 450
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL01C28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "12 Days",
+      "ship": "ortelius",
+      "start": "2028-05-25",
+      "end": "2028-06-05",
+      "price": 3550,
+      "ports": "Vlissingen → 朗伊尔城",
+      "route": [
+        "Vlissingen",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3550,
+          "originalPrice": null,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 4150,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4850,
+          "originalPrice": null,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 5150,
+          "originalPrice": null,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 6350,
+          "originalPrice": null,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 6150,
+          "originalPrice": null,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c28-12-days-across-the-arctic-ocean-fair-isle-jan-mayen-ice-edge-svalbard-birding-special",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3550
+            },
+            {
+              "id": "c1",
+              "price": 4150
+            },
+            {
+              "id": "c2",
+              "price": 4850
+            },
+            {
+              "id": "c3",
+              "price": 5150
+            },
+            {
+              "id": "c4",
+              "price": 6350
+            },
+            {
+              "id": "c5",
+              "price": 6150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL01D28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "19 Days",
+      "ship": "ortelius",
+      "start": "2028-05-25",
+      "end": "2028-06-12",
+      "price": 6520,
+      "ports": "Vlissingen → 朗伊尔城",
+      "route": [
+        "Vlissingen",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6520,
+          "originalPrice": 9050,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7880,
+          "originalPrice": 10950,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9000,
+          "originalPrice": 12500,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9680,
+          "originalPrice": 13500,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11920,
+          "originalPrice": 14900,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11600,
+          "originalPrice": 16150,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d28-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6520
+            },
+            {
+              "id": "c1",
+              "price": 7880
+            },
+            {
+              "id": "c2",
+              "price": 9000
+            },
+            {
+              "id": "c3",
+              "price": 9680
+            },
+            {
+              "id": "c4",
+              "price": 11920
+            },
+            {
+              "id": "c5",
+              "price": 11600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL02-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延 · 观鸟主题",
+      "originalTitle": "Across the Arctic Ocean: Fair Isle, Jan Mayen, Ice Edge, Svalbard, Birding Special",
+      "ship": "ortelius",
+      "start": "2028-05-27",
+      "end": "2028-06-05",
+      "price": 3200,
+      "ports": "阿伯丁 → 朗伊尔城",
+      "route": [
+        "阿伯丁",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3200,
+          "originalPrice": 3550,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 4200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4450,
+          "originalPrice": 4950,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4750,
+          "originalPrice": 5300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 5850,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02-28-across-the-arctic-ocean-fair-isle-jan-mayen-ice-edge-svalbard-birding-special",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3200
+            },
+            {
+              "id": "c1",
+              "price": 4200
+            },
+            {
+              "id": "c2",
+              "price": 4450
+            },
+            {
+              "id": "c3",
+              "price": 4750
+            },
+            {
+              "id": "c4",
+              "price": 5850
+            },
+            {
+              "id": "c5",
+              "price": 5700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL02C28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延",
+      "originalTitle": "17 Days",
+      "ship": "ortelius",
+      "start": "2028-05-27",
+      "end": "2028-06-12",
+      "price": 6240,
+      "ports": "阿伯丁 → 朗伊尔城",
+      "route": [
+        "阿伯丁",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6240,
+          "originalPrice": 8650,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7600,
+          "originalPrice": 10550,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 8680,
+          "originalPrice": 12050,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9360,
+          "originalPrice": 13050,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11520,
+          "originalPrice": 14400,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11240,
+          "originalPrice": 15650,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c28-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6240
+            },
+            {
+              "id": "c1",
+              "price": 7600
+            },
+            {
+              "id": "c2",
+              "price": 8680
+            },
+            {
+              "id": "c3",
+              "price": 9360
+            },
+            {
+              "id": "c4",
+              "price": 11520
+            },
+            {
+              "id": "c5",
+              "price": 11240
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL03-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: Polar Bears & Pack Ice",
+      "ship": "ortelius",
+      "start": "2028-06-05",
+      "end": "2028-06-12",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 6350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl03-28-north-spitsbergen-explorer-polar-bears-pack-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL04-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: Polar Bears & Pack Ice",
+      "ship": "ortelius",
+      "start": "2028-06-12",
+      "end": "2028-06-19",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 6350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl04-28-north-spitsbergen-explorer-polar-bears-pack-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL05-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: Polar Bears & Pack Ice - Summer Solstice",
+      "ship": "ortelius",
+      "start": "2028-06-19",
+      "end": "2028-06-26",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 6350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl05-28-north-spitsbergen-explorer-polar-bears-pack-ice-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL06-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · Basecamp 活动航次",
+      "originalTitle": "Arctic Basecamp - Free Kayaking , Hiking , Photography Workshop",
+      "ship": "ortelius",
+      "start": "2028-06-26",
+      "end": "2028-07-03",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4600,
+          "originalPrice": 5100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 6350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6400,
+          "originalPrice": 7100,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 6950,
+          "originalPrice": 7750,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8350,
+          "originalPrice": 9300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl06-28-north-spitsbergen-basecamp-free-kayaking-hiking-photo-workshop",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL07-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "A Taste of North Spitsbergen: Compact Svalbard Expedition",
+      "ship": "ortelius",
+      "start": "2028-07-03",
+      "end": "2028-07-08",
+      "price": 3700,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 4650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 5400,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 5900,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 6500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 7100,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl07-28-a-taste-of-north-spitsbergen-short-cruise",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3700
+            },
+            {
+              "id": "c1",
+              "price": 4650
+            },
+            {
+              "id": "c2",
+              "price": 5400
+            },
+            {
+              "id": "c3",
+              "price": 5900
+            },
+            {
+              "id": "c4",
+              "price": 6500
+            },
+            {
+              "id": "c5",
+              "price": 7100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL08-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "South Svalbard Explorer: Bear Island, Spitsbergen, and Edgeøya",
+      "ship": "ortelius",
+      "start": "2028-07-08",
+      "end": "2028-07-17",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl08-28-south-spitsbergen-explorer-bear-island-diving-supplemented",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL09-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2028-07-17",
+      "end": "2028-07-26",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL10-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2028-07-26",
+      "end": "2028-08-04",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl10-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL11-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen & Nordaustlandet: The Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2028-08-04",
+      "end": "2028-08-13",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl11-28-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL12-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen & Nordaustlandet: The Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2028-08-13",
+      "end": "2028-08-22",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl12-28-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL13-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen & Nordaustlandet: The Icy Realm of the Polar Bear",
+      "ship": "ortelius",
+      "start": "2028-08-22",
+      "end": "2028-08-31",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl13-28-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL14-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland & Scoresby Sund Explorer: Svalbard to Iceland",
+      "ship": "ortelius",
+      "start": "2028-08-31",
+      "end": "2028-09-13",
+      "price": 8900,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl14-28-spitsbergen-northeast-greenland-with-scoresby-sund-including-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OTL15-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland Extreme: Iceland to Svalbard",
+      "ship": "ortelius",
+      "start": "2028-09-13",
+      "end": "2028-09-26",
+      "price": 8900,
+      "ports": "阿克雷里 → 朗伊尔城",
+      "route": [
+        "阿克雷里",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl15-28-iceland-northeast-greenland-extreme-including-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA25-27",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and learning + Long hikes",
+      "ship": "plancius",
+      "start": "2026-12-29",
+      "end": "2027-01-08",
+      "price": 9650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla25-27-antarctica-discovery-and-learning-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        }
+      ],
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "PLA26-27",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica - Basecamp - free camping, kayaking, snowshoe/hiking, mountaineering, photo workshop",
+      "ship": "plancius",
+      "start": "2027-01-08",
+      "end": "2027-01-20",
+      "price": 11600,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "露营",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "雪鞋",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "登山",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11600,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 16400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 17250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla26-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11600
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 14250
+            },
+            {
+              "id": "c3",
+              "price": 14900
+            },
+            {
+              "id": "c4",
+              "price": 16400
+            },
+            {
+              "id": "c5",
+              "price": 17250
+            }
+          ]
+        }
+      ],
+      "itineraryAttemptedAt": "2026-12-13T07:51:23.785Z"
+    },
+    {
+      "id": "PLA28-27",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and learning + Long hikes",
+      "ship": "plancius",
+      "start": "2027-02-08",
+      "end": "2027-02-18",
+      "price": 9650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla28-27-antarctica-discovery-and-learning-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA29-27",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica - Basecamp - free camping, kayaking, snowshoe/hiking, mountaineering, photo workshop",
+      "ship": "plancius",
+      "start": "2027-02-18",
+      "end": "2027-03-02",
+      "price": 11600,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "德雷克海峡",
+        "南极半岛",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "Basecamp 多活动主题",
+        "皮划艇、露营、登山、雪鞋徒步与摄影工作坊",
+        "以南极半岛为主要探索区域"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "露营",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "雪鞋",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "登山",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [
+        "企鹅",
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "约12.5㎡"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "约12.5㎡"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14900,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "约12.5㎡"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 16400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "约12.5㎡"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 17250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z",
+          "area": "约21㎡"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla29-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11600
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 14250
+            },
+            {
+              "id": "c3",
+              "price": 14900
+            },
+            {
+              "id": "c4",
+              "price": 16400
+            },
+            {
+              "id": "c5",
+              "price": 17250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA30-27",
+      "region": "antarctica",
+      "title": "南极半岛 · 威德尔海",
+      "originalTitle": "Antarctica - Weddell Sea Explorer",
+      "ship": "plancius",
+      "start": "2027-03-02",
+      "end": "2027-03-12",
+      "price": 9650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9650,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla30-27-antarctica-weddell-sea-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA31-27",
+      "region": "antarctica",
+      "title": "南极半岛 · 南极圈 · 威德尔海",
+      "originalTitle": "Antarctica - Elephant Island - Weddell Sea - Polar Circle",
+      "ship": "plancius",
+      "start": "2027-03-12",
+      "end": "2027-03-26",
+      "price": 11700,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "南极圈",
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：南极圈",
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 15000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 16550,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 17400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla31-27-antarctica-elephant-island-weddell-sea-polar-circle",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11700
+            },
+            {
+              "id": "c1",
+              "price": 14350
+            },
+            {
+              "id": "c2",
+              "price": 14350
+            },
+            {
+              "id": "c3",
+              "price": 15000
+            },
+            {
+              "id": "c4",
+              "price": 16550
+            },
+            {
+              "id": "c5",
+              "price": 17400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA32-27",
+      "region": "antarctica",
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale watching",
+      "ship": "plancius",
+      "start": "2027-03-26",
+      "end": "2027-04-04",
+      "price": 7050,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 7050,
+          "originalPrice": null,
+          "status": "3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9100,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10000,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32-27-antarctica-whale-watching",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7050
+            },
+            {
+              "id": "c1",
+              "price": 8700
+            },
+            {
+              "id": "c2",
+              "price": 8700
+            },
+            {
+              "id": "c3",
+              "price": 9100
+            },
+            {
+              "id": "c4",
+              "price": 10000
+            },
+            {
+              "id": "c5",
+              "price": 10500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA32C27",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey incl. Antarctic Peninsula to St. Helena",
+      "ship": "plancius",
+      "start": "2027-03-26",
+      "end": "2027-04-27",
+      "price": 14850,
+      "ports": "乌斯怀亚 → 圣赫勒拿岛",
+      "route": [
+        "乌斯怀亚",
+        "圣赫勒拿岛"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 14850,
+          "originalPrice": 16500,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 18495,
+          "originalPrice": 20550,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 18495,
+          "originalPrice": 20550,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 19305,
+          "originalPrice": 21450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 21285,
+          "originalPrice": 23650,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 22365,
+          "originalPrice": 24850,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c27-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 14850
+            },
+            {
+              "id": "c1",
+              "price": 18495
+            },
+            {
+              "id": "c2",
+              "price": 18495
+            },
+            {
+              "id": "c3",
+              "price": 19305
+            },
+            {
+              "id": "c4",
+              "price": 21285
+            },
+            {
+              "id": "c5",
+              "price": 22365
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA32D27",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey incl. Antarctic Peninsula to Cape Verde",
+      "ship": "plancius",
+      "start": "2027-03-26",
+      "end": "2027-05-07",
+      "price": 17145,
+      "ports": "乌斯怀亚 → 普拉亚",
+      "route": [
+        "乌斯怀亚",
+        "普拉亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛",
+        "佛得角"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛",
+        "计划探索：佛得角"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 17145,
+          "originalPrice": 19050,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 21555,
+          "originalPrice": 23950,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 21555,
+          "originalPrice": 23950,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 22455,
+          "originalPrice": 24950,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 24750,
+          "originalPrice": 27500,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 26055,
+          "originalPrice": 28950,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d27-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17145
+            },
+            {
+              "id": "c1",
+              "price": 21555
+            },
+            {
+              "id": "c2",
+              "price": 21555
+            },
+            {
+              "id": "c3",
+              "price": 22455
+            },
+            {
+              "id": "c4",
+              "price": 24750
+            },
+            {
+              "id": "c5",
+              "price": 26055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA33-27",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey, excl. Antarctic Peninsula",
+      "ship": "plancius",
+      "start": "2027-04-04",
+      "end": "2027-04-27",
+      "price": 9450,
+      "ports": "乌斯怀亚 → 圣赫勒拿岛",
+      "route": [
+        "乌斯怀亚",
+        "圣赫勒拿岛"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9450,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11850,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11850,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13650,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33-27-atlantic-odyssey-excl-antarctic-peninsula",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9450
+            },
+            {
+              "id": "c1",
+              "price": 11850
+            },
+            {
+              "id": "c2",
+              "price": 11850
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13650
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA33C27",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey excl. Antarctic Peninsula to Cape Verde",
+      "ship": "plancius",
+      "start": "2027-04-04",
+      "end": "2027-05-07",
+      "price": 10800,
+      "ports": "乌斯怀亚 → 普拉亚",
+      "route": [
+        "乌斯怀亚",
+        "普拉亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛",
+        "佛得角"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛",
+        "计划探索：佛得角"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10800,
+          "originalPrice": 12000,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 13725,
+          "originalPrice": 15250,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13725,
+          "originalPrice": 15250,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14265,
+          "originalPrice": 15850,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 15750,
+          "originalPrice": 17500,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16605,
+          "originalPrice": 18450,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c27-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10800
+            },
+            {
+              "id": "c1",
+              "price": 13725
+            },
+            {
+              "id": "c2",
+              "price": 13725
+            },
+            {
+              "id": "c3",
+              "price": 14265
+            },
+            {
+              "id": "c4",
+              "price": 15750
+            },
+            {
+              "id": "c5",
+              "price": 16605
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA34-27",
+      "region": "atlantic",
+      "title": "圣赫勒拿岛 · 佛得角",
+      "originalTitle": "St. Helena to Cape Verde",
+      "ship": "plancius",
+      "start": "2027-04-27",
+      "end": "2027-05-07",
+      "price": 2550,
+      "ports": "圣赫勒拿岛 → 普拉亚",
+      "route": [
+        "圣赫勒拿岛",
+        "普拉亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "圣赫勒拿岛",
+        "佛得角"
+      ],
+      "highlights": [
+        "计划探索：圣赫勒拿岛",
+        "计划探索：佛得角"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 2550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 3400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 3500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 3850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 4100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-27-st-helena-to-cape-verde",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 2550
+            },
+            {
+              "id": "c1",
+              "price": 3400
+            },
+            {
+              "id": "c2",
+              "price": 3400
+            },
+            {
+              "id": "c3",
+              "price": 3500
+            },
+            {
+              "id": "c4",
+              "price": 3850
+            },
+            {
+              "id": "c5",
+              "price": 4100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA02C27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延 · 冰岛",
+      "originalTitle": "Arctic Ocean – Northwest Iceland - Pack Ice – Grimsey – Jan Mayen – Ice Edge – Spitsbergen",
+      "ship": "plancius",
+      "start": "2027-06-14",
+      "end": "2027-06-29",
+      "price": 6240,
+      "ports": "Keflavik → 朗伊尔城",
+      "route": [
+        "Keflavik",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6240,
+          "originalPrice": 7800,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7560,
+          "originalPrice": 9450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 8640,
+          "originalPrice": 10800,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9320,
+          "originalPrice": 11650,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 9960,
+          "originalPrice": 12450,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11240,
+          "originalPrice": 14050,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02c27-arctic-ocean-northwest-iceland-pack-ice-grimsey-jan-mayen-ice-edge-spitsbergen",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6240
+            },
+            {
+              "id": "c1",
+              "price": 7560
+            },
+            {
+              "id": "c2",
+              "price": 8640
+            },
+            {
+              "id": "c3",
+              "price": 9320
+            },
+            {
+              "id": "c4",
+              "price": 9960
+            },
+            {
+              "id": "c5",
+              "price": 11240
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA02D27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延 · 冰岛",
+      "originalTitle": "22 Days Extensive Arctic Ocean – Northwest Iceland - Spitsbergen Explorer",
+      "ship": "plancius",
+      "start": "2027-06-14",
+      "end": "2027-07-06",
+      "price": 10080,
+      "ports": "Keflavik → 朗伊尔城",
+      "route": [
+        "Keflavik",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10080,
+          "originalPrice": 12600,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 12320,
+          "originalPrice": 15400,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13960,
+          "originalPrice": 17450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 15080,
+          "originalPrice": 18850,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 16120,
+          "originalPrice": 20150,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 18200,
+          "originalPrice": 22750,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02d27-22-days-extensive-arctic-ocean-northwest-iceland-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10080
+            },
+            {
+              "id": "c1",
+              "price": 12320
+            },
+            {
+              "id": "c2",
+              "price": 13960
+            },
+            {
+              "id": "c3",
+              "price": 15080
+            },
+            {
+              "id": "c4",
+              "price": 16120
+            },
+            {
+              "id": "c5",
+              "price": 18200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA02-27",
+      "region": "arctic",
+      "title": "格陵兰 · 冰岛",
+      "originalTitle": "Northwest Iceland Explorer - Into the Greenland Sea Ice - Summer Solstice",
+      "ship": "plancius",
+      "start": "2027-06-14",
+      "end": "2027-06-21",
+      "price": 4800,
+      "ports": "Keflavik → 阿克雷里",
+      "route": [
+        "Keflavik",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02-27-northwest-iceland-explorer-into-the-pack-ice-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA03-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 扬马延 · 冰岛 · 观鸟主题",
+      "originalTitle": "Arctic Ocean - Spitsbergen: Jan Mayen, Ice Edge & Birding - Summer Solstice",
+      "ship": "plancius",
+      "start": "2027-06-21",
+      "end": "2027-06-29",
+      "price": 3000,
+      "ports": "阿克雷里 → 朗伊尔城",
+      "route": [
+        "阿克雷里",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "扬马延",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：扬马延",
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3000,
+          "originalPrice": null,
+          "status": "2个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 4750,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla03-27-arctic-ocean-jan-mayen-ice-edge-spitsbergen-birding",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3000
+            },
+            {
+              "id": "c1",
+              "price": 3500
+            },
+            {
+              "id": "c2",
+              "price": 4150
+            },
+            {
+              "id": "c3",
+              "price": 4450
+            },
+            {
+              "id": "c4",
+              "price": 4750
+            },
+            {
+              "id": "c5",
+              "price": 5350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA04-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen Explorer - Versatile Landscapes, Sea Ice & Wildlife",
+      "ship": "plancius",
+      "start": "2027-06-29",
+      "end": "2027-07-06",
+      "price": 4800,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 4800,
+          "originalPrice": null,
+          "status": "2个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 5950,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 7700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 8700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA05-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2027-07-06",
+      "end": "2027-07-15",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "2个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla05-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA06-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2027-07-15",
+      "end": "2027-07-24",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla06-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA08-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2027-08-02",
+      "end": "2027-08-11",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA09-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen, in the Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2027-08-11",
+      "end": "2027-08-20",
+      "price": 6250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "3个女性拼房床位 / 2个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla09-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA10-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "Spitsbergen, Northeast Greenland & Scoresby Sund, Including Long Hikes",
+      "ship": "plancius",
+      "start": "2027-08-20",
+      "end": "2027-09-02",
+      "price": 8300,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8300,
+          "originalPrice": null,
+          "status": "1个女性拼房床位 / 3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10050,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "1个女性拼房床位 / 1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 12800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla10-27-spitsbergen-northeast-greenland-with-scoresby-sund-including-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8300
+            },
+            {
+              "id": "c1",
+              "price": 10050
+            },
+            {
+              "id": "c2",
+              "price": 11650
+            },
+            {
+              "id": "c3",
+              "price": 12800
+            },
+            {
+              "id": "c4",
+              "price": 13700
+            },
+            {
+              "id": "c5",
+              "price": 15150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA11-27",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "East Greenland & Scoresby Sund, Including Long Hikes",
+      "ship": "plancius",
+      "start": "2027-09-02",
+      "end": "2027-09-11",
+      "price": 6250,
+      "ports": "阿克雷里 → 阿克雷里",
+      "route": [
+        "阿克雷里",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 7800,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 9900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 11950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla11-27-east-greenland-scoresby-sund-including-long-hikes",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA21-27",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛",
+      "originalTitle": "Falkland Islands, South Georgia & Antarctic Peninsula - Photography Special",
+      "ship": "plancius",
+      "start": "2027-11-02",
+      "end": "2027-11-22",
+      "price": 16150,
+      "ports": "马德林港 → 乌斯怀亚",
+      "route": [
+        "马德林港",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 16150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 18200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 19850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 20750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 22950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 23950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla21-27-falkland-islands-south-georgia-antarctic-peninsula-photography-special",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 16150
+            },
+            {
+              "id": "c1",
+              "price": 18200
+            },
+            {
+              "id": "c2",
+              "price": 19850
+            },
+            {
+              "id": "c3",
+              "price": 20750
+            },
+            {
+              "id": "c4",
+              "price": 22950
+            },
+            {
+              "id": "c5",
+              "price": 23950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA22-27",
+      "region": "antarctica",
+      "title": "福克兰群岛 · 南乔治亚岛 · 南极半岛 · 观鸟主题",
+      "originalTitle": "Falkland Islands, South Georgia & Antarctica - Birding Special",
+      "ship": "plancius",
+      "start": "2027-11-22",
+      "end": "2027-12-10",
+      "price": 16450,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "福克兰群岛",
+        "南乔治亚岛",
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：福克兰群岛",
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛"
+      ],
+      "activities": [
+        {
+          "name": "观鸟",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 16450,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 18450,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 20100,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 21400,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 23450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 24300,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla22-27-falkland-islands-south-georgia-antarctica-birding-special",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 16450
+            },
+            {
+              "id": "c1",
+              "price": 18450
+            },
+            {
+              "id": "c2",
+              "price": 20100
+            },
+            {
+              "id": "c3",
+              "price": 21400
+            },
+            {
+              "id": "c4",
+              "price": 23450
+            },
+            {
+              "id": "c5",
+              "price": 24300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA23-27",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "plancius",
+      "start": "2027-12-10",
+      "end": "2027-12-20",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla23-27-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA24-27",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "plancius",
+      "start": "2027-12-20",
+      "end": "2027-12-30",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla24-27-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA25-28",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica Basecamp: Ultimate Activity-Focused Adventure",
+      "ship": "plancius",
+      "start": "2027-12-30",
+      "end": "2028-01-11",
+      "price": 12650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 12650,
+          "originalPrice": null,
+          "status": "3个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 15500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 16250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 18100,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 18800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla25-28-basecamp",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 18100
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA26-28",
+      "region": "antarctica",
+      "title": "南极半岛 · Basecamp 活动航次",
+      "originalTitle": "Antarctica Basecamp: Ultimate Activity-Focused Adventure",
+      "ship": "plancius",
+      "start": "2028-01-11",
+      "end": "2028-01-23",
+      "price": 12650,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 12650,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 15500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 16250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 18100,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 18800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla26-28-basecamp",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 18100
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA28-28",
+      "region": "antarctica",
+      "title": "南极半岛",
+      "originalTitle": "Antarctica - Discovery and Learning",
+      "ship": "plancius",
+      "start": "2028-02-02",
+      "end": "2028-02-12",
+      "price": 10500,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11900,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13000,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla28-28-antarctica-discovery-and-learning",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA29-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 威德尔海",
+      "originalTitle": "Antarctica - Weddell Sea Explorer",
+      "ship": "plancius",
+      "start": "2028-02-12",
+      "end": "2028-02-23",
+      "price": 11550,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11550,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 13100,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 14300,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 16500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 17200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla29-28-antarctica-weddell-sea-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11550
+            },
+            {
+              "id": "c1",
+              "price": 13100
+            },
+            {
+              "id": "c2",
+              "price": 14300
+            },
+            {
+              "id": "c3",
+              "price": 14800
+            },
+            {
+              "id": "c4",
+              "price": 16500
+            },
+            {
+              "id": "c5",
+              "price": 17200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA30-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 南极圈 · 威德尔海",
+      "originalTitle": "Antarctica - Elephant Island, Weddell Sea, Polar Circle",
+      "ship": "plancius",
+      "start": "2028-02-23",
+      "end": "2028-03-08",
+      "price": 12750,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "南极圈",
+        "威德尔海"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：南极圈",
+        "计划探索：威德尔海"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 14350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 16350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 18250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 19000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla30-28-antarctica-elephant-island-weddell-sea-polar-circle",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12750
+            },
+            {
+              "id": "c1",
+              "price": 14350
+            },
+            {
+              "id": "c2",
+              "price": 15700
+            },
+            {
+              "id": "c3",
+              "price": 16350
+            },
+            {
+              "id": "c4",
+              "price": 18250
+            },
+            {
+              "id": "c5",
+              "price": 19000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA31-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 南极圈",
+      "originalTitle": "Antarctica & the Polar Circle - Deep South Discovery Voyage",
+      "ship": "plancius",
+      "start": "2028-03-08",
+      "end": "2028-03-20",
+      "price": 10950,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛",
+        "南极圈"
+      ],
+      "highlights": [
+        "计划探索：南极半岛",
+        "计划探索：南极圈"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 12250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13400,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 15600,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16300,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla31-28-antarctica-the-polar-circle-deep-south-discovery-voyage",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10950
+            },
+            {
+              "id": "c1",
+              "price": 12250
+            },
+            {
+              "id": "c2",
+              "price": 13400
+            },
+            {
+              "id": "c3",
+              "price": 14050
+            },
+            {
+              "id": "c4",
+              "price": 15600
+            },
+            {
+              "id": "c5",
+              "price": 16300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA32-28",
+      "region": "antarctica",
+      "title": "南极半岛 · 观鲸主题",
+      "originalTitle": "Antarctica - Whale Watching",
+      "ship": "plancius",
+      "start": "2028-03-20",
+      "end": "2028-03-30",
+      "price": 9150,
+      "ports": "乌斯怀亚 → 乌斯怀亚",
+      "route": [
+        "乌斯怀亚",
+        "乌斯怀亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南极半岛"
+      ],
+      "highlights": [
+        "计划探索：南极半岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "鲸类"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 11150,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 13050,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 13600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32-28-antarctica-whale-watching",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA32C28",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey, incl. Antarctic Peninsula to St. Helena",
+      "ship": "plancius",
+      "start": "2028-03-20",
+      "end": "2028-04-22",
+      "price": 17505,
+      "ports": "乌斯怀亚 → 圣赫勒拿岛",
+      "route": [
+        "乌斯怀亚",
+        "圣赫勒拿岛"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 17505,
+          "originalPrice": 19450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 19890,
+          "originalPrice": 22100,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 21690,
+          "originalPrice": 24100,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 22635,
+          "originalPrice": 25150,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 25245,
+          "originalPrice": 28050,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 26370,
+          "originalPrice": 29300,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c28-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17505
+            },
+            {
+              "id": "c1",
+              "price": 19890
+            },
+            {
+              "id": "c2",
+              "price": 21690
+            },
+            {
+              "id": "c3",
+              "price": 22635
+            },
+            {
+              "id": "c4",
+              "price": 25245
+            },
+            {
+              "id": "c5",
+              "price": 26370
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA32D28",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey, incl. Antarctic Peninsula to Cape Verde",
+      "ship": "plancius",
+      "start": "2028-03-20",
+      "end": "2028-05-02",
+      "price": 19980,
+      "ports": "乌斯怀亚 → 普拉亚",
+      "route": [
+        "乌斯怀亚",
+        "普拉亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛",
+        "佛得角"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛",
+        "计划探索：佛得角"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 19980,
+          "originalPrice": 22200,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 22950,
+          "originalPrice": 25500,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 25020,
+          "originalPrice": 27800,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 26055,
+          "originalPrice": 28950,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 29070,
+          "originalPrice": 32300,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 30375,
+          "originalPrice": 33750,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d28-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 19980
+            },
+            {
+              "id": "c1",
+              "price": 22950
+            },
+            {
+              "id": "c2",
+              "price": 25020
+            },
+            {
+              "id": "c3",
+              "price": 26055
+            },
+            {
+              "id": "c4",
+              "price": 29070
+            },
+            {
+              "id": "c5",
+              "price": 30375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA33-28",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey, excl. Antarctic Peninsula",
+      "ship": "plancius",
+      "start": "2028-03-30",
+      "end": "2028-04-22",
+      "price": 10300,
+      "ports": "乌斯怀亚 → 圣赫勒拿岛",
+      "route": [
+        "乌斯怀亚",
+        "圣赫勒拿岛"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 10300,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11850,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 15000,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 15700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33-28-atlantic-odyssey-excl-antarctic-peninsula",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10300
+            },
+            {
+              "id": "c1",
+              "price": 11850
+            },
+            {
+              "id": "c2",
+              "price": 12950
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 15000
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA33C28",
+      "region": "antarctica",
+      "title": "南乔治亚岛 · 南极半岛 · 圣赫勒拿岛 · 特里斯坦-达库尼亚群岛",
+      "originalTitle": "Atlantic Odyssey, excl. Antarctic Peninsula to Cape Verde",
+      "ship": "plancius",
+      "start": "2028-03-30",
+      "end": "2028-05-02",
+      "price": 11745,
+      "ports": "乌斯怀亚 → 普拉亚",
+      "route": [
+        "乌斯怀亚",
+        "普拉亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "南乔治亚岛",
+        "南极半岛",
+        "圣赫勒拿岛",
+        "特里斯坦-达库尼亚群岛",
+        "佛得角"
+      ],
+      "highlights": [
+        "计划探索：南乔治亚岛",
+        "计划探索：南极半岛",
+        "计划探索：圣赫勒拿岛",
+        "计划探索：特里斯坦-达库尼亚群岛",
+        "计划探索：佛得角"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 11745,
+          "originalPrice": 13050,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 13725,
+          "originalPrice": 15250,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 14985,
+          "originalPrice": 16650,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 15570,
+          "originalPrice": 17300,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 17325,
+          "originalPrice": 19250,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 18135,
+          "originalPrice": 20150,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c28-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11745
+            },
+            {
+              "id": "c1",
+              "price": 13725
+            },
+            {
+              "id": "c2",
+              "price": 14985
+            },
+            {
+              "id": "c3",
+              "price": 15570
+            },
+            {
+              "id": "c4",
+              "price": 17325
+            },
+            {
+              "id": "c5",
+              "price": 18135
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA34-28",
+      "region": "atlantic",
+      "title": "圣赫勒拿岛 · 佛得角",
+      "originalTitle": "St. Helena to Cape Verde",
+      "ship": "plancius",
+      "start": "2028-04-22",
+      "end": "2028-05-02",
+      "price": 2750,
+      "ports": "圣赫勒拿岛 → 普拉亚",
+      "route": [
+        "圣赫勒拿岛",
+        "普拉亚"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "圣赫勒拿岛",
+        "佛得角"
+      ],
+      "highlights": [
+        "计划探索：圣赫勒拿岛",
+        "计划探索：佛得角"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 2750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 3400,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 3700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 3800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 4250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 4450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-28-st-helena-to-cape-verde",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 2750
+            },
+            {
+              "id": "c1",
+              "price": 3400
+            },
+            {
+              "id": "c2",
+              "price": 3700
+            },
+            {
+              "id": "c3",
+              "price": 3800
+            },
+            {
+              "id": "c4",
+              "price": 4250
+            },
+            {
+              "id": "c5",
+              "price": 4450
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA01-28",
+      "region": "atlantic",
+      "title": "冰岛",
+      "originalTitle": "Remote Islands of the North Atlantic: The Netherlands to Iceland",
+      "ship": "plancius",
+      "start": "2028-05-30",
+      "end": "2028-06-08",
+      "price": 3200,
+      "ports": "Vlissingen → Keflavik",
+      "route": [
+        "Vlissingen",
+        "Keflavik"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 3200,
+          "originalPrice": 3550,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 4200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 4450,
+          "originalPrice": 4950,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 4750,
+          "originalPrice": 5300,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 5850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 5700,
+          "originalPrice": 6350,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01-28-remote-islands-of-the-north-atlantic-the-netherlands-to-iceland",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3200
+            },
+            {
+              "id": "c1",
+              "price": 4200
+            },
+            {
+              "id": "c2",
+              "price": 4450
+            },
+            {
+              "id": "c3",
+              "price": 4750
+            },
+            {
+              "id": "c4",
+              "price": 5850
+            },
+            {
+              "id": "c5",
+              "price": 5700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA01C28",
+      "region": "arctic",
+      "title": "格陵兰 · 冰岛",
+      "originalTitle": "21 Days",
+      "ship": "plancius",
+      "start": "2028-05-30",
+      "end": "2028-06-19",
+      "price": 8967,
+      "ports": "Vlissingen → Ilulissat",
+      "route": [
+        "Vlissingen",
+        "Ilulissat"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8967,
+          "originalPrice": 11700,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11050,
+          "originalPrice": 14400,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12920,
+          "originalPrice": 16900,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13940,
+          "originalPrice": 18250,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 17127,
+          "originalPrice": 20150,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16830,
+          "originalPrice": 22000,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01c28-21-days-remote-islands-of-the-north-atlantic-the-netherlands-to-greenland",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8967
+            },
+            {
+              "id": "c1",
+              "price": 11050
+            },
+            {
+              "id": "c2",
+              "price": 12920
+            },
+            {
+              "id": "c3",
+              "price": 13940
+            },
+            {
+              "id": "c4",
+              "price": 17127
+            },
+            {
+              "id": "c5",
+              "price": 16830
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA02-28",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "South & West Greenland Explorer: Keflavik to Ilulissat - Summer Solstice",
+      "ship": "plancius",
+      "start": "2028-06-08",
+      "end": "2028-06-19",
+      "price": 7350,
+      "ports": "Keflavik → Ilulissat",
+      "route": [
+        "Keflavik",
+        "Ilulissat"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 7350,
+          "originalPrice": 8150,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10200,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 10750,
+          "originalPrice": 11950,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 11650,
+          "originalPrice": 12950,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14300,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 14100,
+          "originalPrice": 15650,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02-28-south-west-greenland-summer-soltice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7350
+            },
+            {
+              "id": "c1",
+              "price": 10200
+            },
+            {
+              "id": "c2",
+              "price": 10750
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 14300
+            },
+            {
+              "id": "c5",
+              "price": 14100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA04-28",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "Nuuk to Qaqortoq: Fjords, Glaciers, and Ice",
+      "ship": "plancius",
+      "start": "2028-06-28",
+      "end": "2028-06-30",
+      "price": 1250,
+      "ports": "Nuuk → Qaqortoq",
+      "route": [
+        "Nuuk",
+        "Qaqortoq"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 1250,
+          "originalPrice": 1400,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 1650,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 1700,
+          "originalPrice": 1900,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 1950,
+          "originalPrice": 2150,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 2350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 2250,
+          "originalPrice": 2500,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04-28-south-greenland",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 1250
+            },
+            {
+              "id": "c1",
+              "price": 1650
+            },
+            {
+              "id": "c2",
+              "price": 1700
+            },
+            {
+              "id": "c3",
+              "price": 1950
+            },
+            {
+              "id": "c4",
+              "price": 2350
+            },
+            {
+              "id": "c5",
+              "price": 2250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA04C28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "18 Days",
+      "ship": "plancius",
+      "start": "2028-06-28",
+      "end": "2028-07-15",
+      "price": 9405,
+      "ports": "Nuuk → 朗伊尔城",
+      "route": [
+        "Nuuk",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9405,
+          "originalPrice": 11650,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 11430,
+          "originalPrice": 14100,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 13185,
+          "originalPrice": 16300,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14580,
+          "originalPrice": 18000,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 17640,
+          "originalPrice": 19600,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 17145,
+          "originalPrice": 21150,
+          "status": "仅组合预订",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04c28-18-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9405
+            },
+            {
+              "id": "c1",
+              "price": 11430
+            },
+            {
+              "id": "c2",
+              "price": 13185
+            },
+            {
+              "id": "c3",
+              "price": 14580
+            },
+            {
+              "id": "c4",
+              "price": 17640
+            },
+            {
+              "id": "c5",
+              "price": 17145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA04D28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "25 Days",
+      "ship": "plancius",
+      "start": "2028-06-28",
+      "end": "2028-07-22",
+      "price": 13995,
+      "ports": "Nuuk → 朗伊尔城",
+      "route": [
+        "Nuuk",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 13995,
+          "originalPrice": 16750,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 17145,
+          "originalPrice": 20450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 19575,
+          "originalPrice": 23400,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 21555,
+          "originalPrice": 25750,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 25290,
+          "originalPrice": 28100,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 25515,
+          "originalPrice": 30450,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04d28-25-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13995
+            },
+            {
+              "id": "c1",
+              "price": 17145
+            },
+            {
+              "id": "c2",
+              "price": 19575
+            },
+            {
+              "id": "c3",
+              "price": 21555
+            },
+            {
+              "id": "c4",
+              "price": 25290
+            },
+            {
+              "id": "c5",
+              "price": 25515
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA05-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "Ultimate South Greenland to Svalbard: Norse Sagas and the Arctic Ice Edge",
+      "ship": "plancius",
+      "start": "2028-06-30",
+      "end": "2028-07-15",
+      "price": 9200,
+      "ports": "Qaqortoq → 朗伊尔城",
+      "route": [
+        "Qaqortoq",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 9200,
+          "originalPrice": 10250,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 12450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12950,
+          "originalPrice": 14400,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 14250,
+          "originalPrice": 15850,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 17250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16800,
+          "originalPrice": 18650,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla05-28-south-east-greenland-to-spitsbergen-ultimate-remote-arctic-voyage",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9200
+            },
+            {
+              "id": "c1",
+              "price": 12450
+            },
+            {
+              "id": "c2",
+              "price": 12950
+            },
+            {
+              "id": "c3",
+              "price": 14250
+            },
+            {
+              "id": "c4",
+              "price": 17250
+            },
+            {
+              "id": "c5",
+              "price": 16800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA06-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Svalbard Explorer: Polar Bears & Pack Ice",
+      "ship": "plancius",
+      "start": "2028-07-15",
+      "end": "2028-07-22",
+      "price": 5100,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 5100,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 6350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 7100,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 7750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 8500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 9300,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla06-28-north-spitsbergen-explorer-polar-bears-pack-ice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 5100
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 7100
+            },
+            {
+              "id": "c3",
+              "price": 7750
+            },
+            {
+              "id": "c4",
+              "price": 8500
+            },
+            {
+              "id": "c5",
+              "price": 9300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA07-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2028-07-22",
+      "end": "2028-07-31",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla07-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA08-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2028-07-31",
+      "end": "2028-08-09",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla08-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA09-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2028-08-09",
+      "end": "2028-08-18",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "3个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA10-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "plancius",
+      "start": "2028-08-18",
+      "end": "2028-08-27",
+      "price": 6650,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 10600,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 11700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 12750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla10-28-northeast-greenland-scoresby-sund-explorer-svalbard-to-iceland",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLA11-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Northeast Greenland & Scoresby Sund Explorer: Svalbard to Iceland",
+      "ship": "plancius",
+      "start": "2028-08-27",
+      "end": "2028-09-09",
+      "price": 8900,
+      "ports": "朗伊尔城 → 阿克雷里",
+      "route": [
+        "朗伊尔城",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "四人舷窗舱",
+          "en": "Quadruple Porthole",
+          "occupancy": 4,
+          "price": 8900,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "三人舷窗舱",
+          "en": "Triple Porthole",
+          "occupancy": 3,
+          "price": 10750,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人舷窗舱",
+          "en": "Twin Porthole",
+          "occupancy": 2,
+          "price": 12500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c3",
+          "name": "双人观景窗舱",
+          "en": "Twin Window",
+          "occupancy": 2,
+          "price": 13700,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c4",
+          "name": "豪华双人舱",
+          "en": "Twin Deluxe",
+          "occupancy": 2,
+          "price": 14950,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c5",
+          "name": "高级舱",
+          "en": "Superior",
+          "occupancy": 2,
+          "price": 16200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla11-28-east-greenland-scoresby-sund-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR06-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 滑雪主题",
+      "originalTitle": "Alpine Peaks of Spitsbergen - Ski & Sail",
+      "ship": "rembrandt",
+      "start": "2027-05-07",
+      "end": "2027-05-14",
+      "price": 4250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 4250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 4500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 5250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr06-27-north-spitsbergen-ski-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4250
+            },
+            {
+              "id": "c1",
+              "price": 4500
+            },
+            {
+              "id": "c2",
+              "price": 5250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR07-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 滑雪主题",
+      "originalTitle": "Alpine Peaks of Spitsbergen - Ski & Sail",
+      "ship": "rembrandt",
+      "start": "2027-05-14",
+      "end": "2027-05-21",
+      "price": 4250,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 4250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 4500,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 5250,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr07-27-north-spitsbergen-ski-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4250
+            },
+            {
+              "id": "c1",
+              "price": 4500
+            },
+            {
+              "id": "c2",
+              "price": 5250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR10-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen, Arctic Summer - Summer Solstice",
+      "ship": "rembrandt",
+      "start": "2027-06-14",
+      "end": "2027-06-24",
+      "price": 6000,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6000,
+          "originalPrice": null,
+          "status": "1个女性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 6450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 7500,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr10-27-north-spitsbergen-arctic-summer-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6000
+            },
+            {
+              "id": "c1",
+              "price": 6450
+            },
+            {
+              "id": "c2",
+              "price": 7500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR11-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen, Arctic Summer",
+      "ship": "rembrandt",
+      "start": "2027-06-24",
+      "end": "2027-07-04",
+      "price": 6000,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6000,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 6450,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 7500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr11-27-north-spitsbergen-arctic-summer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6000
+            },
+            {
+              "id": "c1",
+              "price": 6450
+            },
+            {
+              "id": "c2",
+              "price": 7500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR12-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "North Spitsbergen, Arctic Summer",
+      "ship": "rembrandt",
+      "start": "2027-07-04",
+      "end": "2027-07-14",
+      "price": 6000,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6000,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 6450,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 7500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr12-27-north-spitsbergen-arctic-summer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6000
+            },
+            {
+              "id": "c1",
+              "price": 6450
+            },
+            {
+              "id": "c2",
+              "price": 7500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR14-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Around Spitsbergen - Arctic Summer",
+      "ship": "rembrandt",
+      "start": "2027-07-28",
+      "end": "2027-08-11",
+      "price": 8350,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 8350,
+          "originalPrice": null,
+          "status": "2个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 8950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 10450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr14-27-around-spitsbergen-arctic-summer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8350
+            },
+            {
+              "id": "c1",
+              "price": 8950
+            },
+            {
+              "id": "c2",
+              "price": 10450
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR15-27",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "Spitsbergen - Northeast Greenland, Fly & Sail",
+      "ship": "rembrandt",
+      "start": "2027-08-11",
+      "end": "2027-08-30",
+      "price": 10000,
+      "ports": "朗伊尔城 → 康斯特布尔角",
+      "route": [
+        "朗伊尔城",
+        "康斯特布尔角"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "飞船组合（具体安排待确认）",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 10000,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 10800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 12550,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr15-27-spitsbergen-northeast-greenland-fly-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10000
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 12550
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR19-27",
+      "region": "arctic",
+      "title": "格陵兰 · 冰岛 · 极光主题",
+      "originalTitle": "East Greenland, Scoresby Sund - Iceland, Aurora Borealis, Fly & Sail",
+      "ship": "rembrandt",
+      "start": "2027-10-01",
+      "end": "2027-10-12",
+      "price": 6650,
+      "ports": "康斯特布尔角 → 阿克雷里",
+      "route": [
+        "康斯特布尔角",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "飞船组合（具体安排待确认）",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 7050,
+          "originalPrice": null,
+          "status": "1个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 8050,
+          "originalPrice": null,
+          "status": "候补",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr19-27-east-greenland-scoresby-sund-iceland-aurora-borealis-fly-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 7050
+            },
+            {
+              "id": "c2",
+              "price": 8050
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR20-27",
+      "region": "atlantic",
+      "title": "冰岛 · 极光主题",
+      "originalTitle": "Northeast Iceland Explorer, Aurora Borealis, Hike & Sail - Incl. Bus back up",
+      "ship": "rembrandt",
+      "start": "2027-10-12",
+      "end": "2027-10-18",
+      "price": 4250,
+      "ports": "阿克雷里 → 塞济斯菲厄泽",
+      "route": [
+        "阿克雷里",
+        "塞济斯菲厄泽"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "徒步",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 4250,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 4500,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 5250,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-27-northeast-iceland-explorer-aurora-borealis-hike-sail-incl-bus-back-up",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4250
+            },
+            {
+              "id": "c1",
+              "price": 4500
+            },
+            {
+              "id": "c2",
+              "price": 5250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR06-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 滑雪主题",
+      "originalTitle": "Alpine Peaks of Svalbard - Arctic Ski & Sail",
+      "ship": "rembrandt",
+      "start": "2028-05-08",
+      "end": "2028-05-15",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 4600,
+          "originalPrice": null,
+          "status": "2个男性拼房床位",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 4950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 5700,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr06-28-alpine-peaks-of-svalbard-arctic-ski-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 4950
+            },
+            {
+              "id": "c2",
+              "price": 5700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR07-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 滑雪主题",
+      "originalTitle": "Alpine Peaks of Svalbard - Arctic Ski & Sail",
+      "ship": "rembrandt",
+      "start": "2028-05-15",
+      "end": "2028-05-22",
+      "price": 4600,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 4600,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 4950,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 5700,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr07-28-alpine-peaks-of-svalbard-arctic-ski-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 4950
+            },
+            {
+              "id": "c2",
+              "price": 5700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR11-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Summer in Svalbard: North Spitsbergen Explorer - Summer Solstice",
+      "ship": "rembrandt",
+      "start": "2028-06-15",
+      "end": "2028-06-25",
+      "price": 6550,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6550,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 7000,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 8200,
+          "originalPrice": null,
+          "status": "需询价确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr11-28-north-spitsbergen-arctic-summer-summer-solstice",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6550
+            },
+            {
+              "id": "c1",
+              "price": 7000
+            },
+            {
+              "id": "c2",
+              "price": 8200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR12-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Summer in Svalbard: North Spitsbergen Explorer",
+      "ship": "rembrandt",
+      "start": "2028-06-25",
+      "end": "2028-07-05",
+      "price": 6550,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6550,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 7000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 8200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr12-28-summer-in-svalbard-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6550
+            },
+            {
+              "id": "c1",
+              "price": 7000
+            },
+            {
+              "id": "c2",
+              "price": 8200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR13-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Summer in Svalbard: North Spitsbergen Explorer",
+      "ship": "rembrandt",
+      "start": "2028-07-05",
+      "end": "2028-07-15",
+      "price": 6550,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 6550,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 7000,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 8200,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr13-28-summer-in-svalbard-north-spitsbergen-explorer",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6550
+            },
+            {
+              "id": "c1",
+              "price": 7000
+            },
+            {
+              "id": "c2",
+              "price": 8200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR14-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "rembrandt",
+      "start": "2028-07-15",
+      "end": "2028-07-29",
+      "price": 9150,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 11350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr14-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 9750
+            },
+            {
+              "id": "c2",
+              "price": 11350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR15-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "Circumnavigating Spitsbergen: The Icy Realm of the Polar Bear",
+      "ship": "rembrandt",
+      "start": "2028-07-29",
+      "end": "2028-08-12",
+      "price": 9150,
+      "ports": "朗伊尔城 → 朗伊尔城",
+      "route": [
+        "朗伊尔城",
+        "朗伊尔城"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 9150,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 9750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 11350,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr15-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 9750
+            },
+            {
+              "id": "c2",
+              "price": 11350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR16-28",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰",
+      "originalTitle": "Northern Lights and Scoresby Sund: Svalbard to Northeast Greenland",
+      "ship": "rembrandt",
+      "start": "2028-08-12",
+      "end": "2028-08-31",
+      "price": 10950,
+      "ports": "朗伊尔城 → 康斯特布尔角",
+      "route": [
+        "朗伊尔城",
+        "康斯特布尔角"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 10950,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 11750,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 13650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr16-28-northern-lights-and-scoresby-sund-svalbard-to-northeast-greenland",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10950
+            },
+            {
+              "id": "c1",
+              "price": 11750
+            },
+            {
+              "id": "c2",
+              "price": 13650
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR17-28",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "East Greenland, Scoresby Sund - Northern Lights, Fly & Sail",
+      "ship": "rembrandt",
+      "start": "2028-08-31",
+      "end": "2028-09-11",
+      "price": 7850,
+      "ports": "康斯特布尔角 → 康斯特布尔角",
+      "route": [
+        "康斯特布尔角",
+        "康斯特布尔角"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "飞船组合（具体安排待确认）",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 7850,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 8450,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 9850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr17-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7850
+            },
+            {
+              "id": "c1",
+              "price": 8450
+            },
+            {
+              "id": "c2",
+              "price": 9850
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR19-28",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "East Greenland, Scoresby Sund - Northern Lights, Fly & Sail",
+      "ship": "rembrandt",
+      "start": "2028-09-21",
+      "end": "2028-10-02",
+      "price": 7850,
+      "ports": "康斯特布尔角 → 康斯特布尔角",
+      "route": [
+        "康斯特布尔角",
+        "康斯特布尔角"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "飞船组合（具体安排待确认）",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 7850,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 8450,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 9850,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr19-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7850
+            },
+            {
+              "id": "c1",
+              "price": 8450
+            },
+            {
+              "id": "c2",
+              "price": 9850
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RVR20-28",
+      "region": "arctic",
+      "title": "格陵兰 · 冰岛",
+      "originalTitle": "East Greenland, Scoresby Sund - Northern Lights, Fly & Sail",
+      "ship": "rembrandt",
+      "start": "2028-10-02",
+      "end": "2028-10-13",
+      "price": 7300,
+      "ports": "康斯特布尔角 → 阿克雷里",
+      "route": [
+        "康斯特布尔角",
+        "阿克雷里"
+      ],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [],
+      "wildlife": [],
+      "language": "英语",
+      "transport": "飞船组合（具体安排待确认）",
+      "currency": "USD",
+      "cabins": [
+        {
+          "id": "c0",
+          "name": "三人独立卫浴舷窗舱",
+          "en": "Triple Private Porthole",
+          "occupancy": 3,
+          "price": 7300,
+          "originalPrice": null,
+          "status": "1间舱（船司页面显示）",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c1",
+          "name": "双人独立卫浴内舱",
+          "en": "Twin Private Inside",
+          "occupancy": 2,
+          "price": 7650,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        },
+        {
+          "id": "c2",
+          "name": "双人独立卫浴舷窗舱",
+          "en": "Twin Private Porthole",
+          "occupancy": 2,
+          "price": 8800,
+          "originalPrice": null,
+          "status": "待确认",
+          "source": "https://oceanwide-expeditions.com/trips/dates-rates",
+          "checked": "2026-12-13",
+          "fetchedAt": "2026-12-13T07:51:23.785Z"
+        }
+      ],
+      "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
+      "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
+      "priceChecked": "2026-12-13",
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "oceanwide",
+      "listed": true,
+      "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
+      "priceNote": "公开美元价表，舱型状态为页面快照，非预订确认。",
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7300
+            },
+            {
+              "id": "c1",
+              "price": 7650
+            },
+            {
+              "id": "c2",
+              "price": 8800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "POS-352",
+      "region": "atlantic",
+      "title": "不列颠群岛",
+      "originalTitle": "Best of British Isles · Best of British Isles · ",
+      "ship": "sea-spirit",
+      "start": "2027-05-09",
+      "end": "2027-05-21",
+      "price": 8795,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "不列颠群岛"
+      ],
+      "highlights": [
+        "计划探索：不列颠群岛"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/best-of-british-isles/352/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
     },
     {
       "id": "POS-270520",
       "region": "atlantic",
       "title": "不列颠群岛 · 法罗 · 冰岛",
+      "originalTitle": "British Isles, Faroes & Iceland · North Atlantic Wonders · ",
       "ship": "sea-spirit",
       "start": "2027-05-20",
       "end": "2027-06-02",
-      "price": null,
-      "ports": "具体上下船港口以船方确认为准",
-      "tags": [
-        "法罗群岛",
-        "冰岛",
-        "海岛探索"
-      ],
+      "price": 8396,
+      "ports": "上下船港口待核实",
       "route": [
         "不列颠群岛",
         "法罗群岛",
         "冰岛"
       ],
-      "source": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/353/",
-      "note": "公开页面报价存在更新差异，暂不展示价格。",
+      "routeVerified": false,
+      "tags": [
+        "冰岛",
+        "法罗群岛",
+        "不列颠群岛"
+      ],
       "highlights": [
         "不列颠群岛、法罗与冰岛海岛探索",
         "跨越北大西洋"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
       ],
       "wildlife": [
         "海鸟"
       ],
       "language": "待核实",
-      "currency": "USD",
-      "activities": [],
       "transport": "海上航行",
-      "priceSource": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/353/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "priceHistory": [],
-      "priceNote": "暂无可核实报价",
-      "cabins": []
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "25% OFF Reduced Deposit",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-354",
+      "region": "atlantic",
+      "title": "冰岛 · 环航探索",
+      "originalTitle": "Iceland Circumnavigation · Land of Fjords & Epic Waterfalls · ",
+      "ship": "sea-spirit",
+      "start": "2027-06-01",
+      "end": "2027-06-10",
+      "price": 9695,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/354/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Pre-Cruise Land Program",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-355",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · In the Realm of the Polar Bear · ",
+      "ship": "sea-spirit",
+      "start": "2027-06-13",
+      "end": "2027-06-22",
+      "price": 9071,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/355/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "25% OFF & Complimentary Flights No Single Supplement*",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-356",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · West Svalbard · ",
+      "ship": "sea-spirit",
+      "start": "2027-06-21",
+      "end": "2027-06-30",
+      "price": null,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/356/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "船司页面显示售罄",
+      "offers": "",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-357",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · West Svalbard · ",
+      "ship": "sea-spirit",
+      "start": "2027-06-29",
+      "end": "2027-07-08",
+      "price": 9071,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/357/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "25% OFF & Complimentary Flights No Single Supplement* Spanish language support",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-358",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Svalbard Circumnavigation and Kvitøya · In-Depth Exploration in the Land of the Polar Bear · ",
+      "ship": "sea-spirit",
+      "start": "2027-07-07",
+      "end": "2027-07-20",
+      "price": 14795,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/358/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-377",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · The best of Svalbard in one week · ",
+      "ship": "sea-spirit",
+      "start": "2027-07-25",
+      "end": "2027-08-01",
+      "price": 7496,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/377/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "25% OFF & Complimentary Flights No Single Supplement*",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-360",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Svalbard, Greenland & Iceland · Arctic Odyssey · ",
+      "ship": "sea-spirit",
+      "start": "2027-07-31",
+      "end": "2027-08-13",
+      "price": 13356,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/360/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "20% OFF Reduced Deposit",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-361",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Svalbard, Greenland & Iceland · Arctic Odyssey · ",
+      "ship": "sea-spirit",
+      "start": "2027-08-12",
+      "end": "2027-08-25",
+      "price": 14295,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/361/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-362",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Svalbard, Greenland & Iceland · Arctic Odyssey · ",
+      "ship": "sea-spirit",
+      "start": "2027-08-24",
+      "end": "2027-09-06",
+      "price": 14295,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/362/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-363",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "East Greenland · Arctic Sights and Northern Lights · ",
+      "ship": "sea-spirit",
+      "start": "2027-09-05",
+      "end": "2027-09-15",
+      "price": 10395,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/363/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-364",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "East Greenland · Arctic Sights and Northern Lights · ",
+      "ship": "sea-spirit",
+      "start": "2027-09-14",
+      "end": "2027-09-24",
+      "price": 10796,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/364/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "German-language departure 10% Discount*",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-380",
+      "region": "atlantic",
+      "title": "不列颠群岛",
+      "originalTitle": "Best of British Isles · Wild Isles, Cliffs & Castles · ",
+      "ship": "sea-spirit",
+      "start": "2028-05-06",
+      "end": "2028-05-15",
+      "price": 5276,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "不列颠群岛"
+      ],
+      "highlights": [
+        "计划探索：不列颠群岛"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/best-of-british-isles/380/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-381",
+      "region": "atlantic",
+      "title": "法罗群岛 · 不列颠群岛",
+      "originalTitle": "British Isles & Faroes · Atlantic Edge: Scotland and Faroes · ",
+      "ship": "sea-spirit",
+      "start": "2028-05-14",
+      "end": "2028-05-25",
+      "price": 6556,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "法罗群岛",
+        "不列颠群岛"
+      ],
+      "highlights": [
+        "计划探索：法罗群岛",
+        "计划探索：不列颠群岛"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/faroe-islands-cruise/381/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-383",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · Beyond the Arctic Circle: Chasing the Midnight Sun · ",
+      "ship": "sea-spirit",
+      "start": "2028-06-02",
+      "end": "2028-06-13",
+      "price": 9116,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/383/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-384",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · The best of Svalbard in one week · ",
+      "ship": "sea-spirit",
+      "start": "2028-06-12",
+      "end": "2028-06-19",
+      "price": 6236,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/384/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-385",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛",
+      "originalTitle": "West Svalbard & Polar Ice Edge · In the Realm of the Polar Bear · ",
+      "ship": "sea-spirit",
+      "start": "2028-06-18",
+      "end": "2028-06-27",
+      "price": 8236,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/385/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount WOMEN'S ONLY DEPARTURE Women-Only Expedition",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-386",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Svalbard Circumnavigation and Kvitøya · In-Depth Exploration in the Land of the Polar Bear · ",
+      "ship": "sea-spirit",
+      "start": "2028-06-26",
+      "end": "2028-07-09",
+      "price": 12636,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/386/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-387",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 环航探索",
+      "originalTitle": "Svalbard Circumnavigation and Kvitøya · In-Depth Exploration in the Land of the Polar Bear · ",
+      "ship": "sea-spirit",
+      "start": "2028-07-08",
+      "end": "2028-07-21",
+      "price": 12636,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [
+        "北极熊"
+      ],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/387/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-388",
+      "region": "arctic",
+      "title": "斯瓦尔巴群岛 · 格陵兰 · 冰岛",
+      "originalTitle": "Svalbard, Greenland & Iceland · Arctic Odyssey · ",
+      "ship": "sea-spirit",
+      "start": "2028-07-20",
+      "end": "2028-08-02",
+      "price": 13341,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "斯瓦尔巴群岛",
+        "格陵兰",
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：斯瓦尔巴群岛",
+        "计划探索：格陵兰",
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/388/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 22% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-389",
+      "region": "atlantic",
+      "title": "冰岛 · 环航探索",
+      "originalTitle": "Iceland Circumnavigation · Land of Fjords & Epic Waterfalls · ",
+      "ship": "sea-spirit",
+      "start": "2028-08-01",
+      "end": "2028-08-11",
+      "price": 9196,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "冰岛"
+      ],
+      "highlights": [
+        "计划探索：冰岛"
+      ],
+      "activities": [
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/389/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-391",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "West Greenland and Disko Bay · Welcome to the Land of Vikings · ",
+      "ship": "sea-spirit",
+      "start": "2028-08-19",
+      "end": "2028-08-31",
+      "price": 12896,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/disko-bay-birthplace-of-icebergs/391/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF German-speaking departure",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-392",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "West Greenland and Disko Bay · Welcome to the Land of Vikings · ",
+      "ship": "sea-spirit",
+      "start": "2028-08-30",
+      "end": "2028-09-11",
+      "price": 11276,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/disko-bay-birthplace-of-icebergs/392/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
+    },
+    {
+      "id": "POS-393",
+      "region": "arctic",
+      "title": "格陵兰",
+      "originalTitle": "East Greenland · Arctic Sights and Northern Lights · ",
+      "ship": "sea-spirit",
+      "start": "2028-09-10",
+      "end": "2028-09-21",
+      "price": 10076,
+      "ports": "上下船港口待核实",
+      "route": [],
+      "routeVerified": false,
+      "tags": [
+        "格陵兰"
+      ],
+      "highlights": [
+        "计划探索：格陵兰"
+      ],
+      "activities": [
+        {
+          "name": "皮划艇",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        },
+        {
+          "name": "摄影",
+          "fee": "费用及名额待确认",
+          "note": "以船司最终活动安排为准。"
+        }
+      ],
+      "wildlife": [],
+      "language": "待核实",
+      "transport": "海上航行",
+      "currency": "USD",
+      "cabins": [],
+      "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/393/",
+      "priceSource": "https://poseidonexpeditions.com/arctic/",
+      "priceChecked": null,
+      "fetchedAt": "2026-12-13T07:51:23.785Z",
+      "provider": "poseidon-north",
+      "listed": true,
+      "availability": "待确认",
+      "offers": "Super Early Booking Discount Up to 27% OFF",
+      "note": "船司公开航次摘要；港口、客舱和每日行程未核实。",
+      "priceNote": "船司公开起价，原始报价日期未公布，非实时库存。",
+      "priceHistory": []
     }
   ],
   "version": "2.4",
@@ -1293,6 +24758,85 @@ window.OFFBEAT_DATA = {
     "冰岛": [
       64.9,
       -19
+    ],
+    "雷克雅未克": [
+      64.15,
+      -21.94
+    ],
+    "阿克雷里": [
+      65.68,
+      -18.09
+    ],
+    "马德林港": [
+      -42.77,
+      -65.04
+    ],
+    "蓬塔阿雷纳斯": [
+      -53.16,
+      -70.91
+    ],
+    "康斯特布尔角": [
+      70.74,
+      -22.65
+    ],
+    "圣赫勒拿岛": [
+      -15.96,
+      -5.72
+    ],
+    "普拉亚": [
+      14.92,
+      -23.51
+    ],
+    "塞济斯菲厄泽": [
+      65.26,
+      -14.01
+    ],
+    "格陵兰": [
+      72,
+      -40
+    ],
+    "罗斯海": [
+      -75,
+      175
+    ],
+    "威德尔海": [
+      -73,
+      -40
+    ],
+    "特里斯坦-达库尼亚群岛": [
+      -37.1,
+      -12.3
+    ],
+    "佛得角": [
+      15,
+      -24
     ]
-  }
+  },
+  "sync": {
+    "oceanwide": {
+      "name": "Oceanwide Expeditions",
+      "attemptedAt": "2026-12-13T07:51:23.785Z",
+      "lastSuccess": "2026-12-13T07:51:23.785Z",
+      "state": "ok",
+      "count": 161,
+      "cabins": 982,
+      "sourceDate": "2026-12-13"
+    },
+    "poseidon-south": {
+      "name": "Poseidon Expeditions",
+      "attemptedAt": "2026-12-13T07:51:23.785Z",
+      "state": "failed",
+      "error": "HTTP 403"
+    },
+    "poseidon-north": {
+      "name": "Poseidon Expeditions",
+      "attemptedAt": "2026-12-13T07:51:23.785Z",
+      "lastSuccess": "2026-12-13T07:51:23.785Z",
+      "state": "ok",
+      "count": 25,
+      "cabins": 0,
+      "sourceDate": null
+    }
+  },
+  "lastSyncAttempt": "2026-12-13T07:51:23.785Z"
 };
