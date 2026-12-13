@@ -24,7 +24,7 @@ function routeName(v){
  return t||regions[v.region]||'探险航线';
 }
 function flight(v){const t=raw(v)+' '+(v.transport||'');if(/双飞|飞去飞回|fly[\s-]*fly|fly both/i.test(t))return '飞去飞回';if(/飞去船回/.test(t))return '飞去船回';if(/船去飞回/.test(t))return '船去飞回';if(/单飞|飞船|fly\s*(?:&|and)\s*sail/i.test(t))return '飞船组合';if(v.provider==='newayer'&&/威廉姆斯港至|乔治王岛至/.test(t))return '异地上下船';return '';}
-function badges(v){const t=raw(v)+' '+(v.highlights||[]).join(' ')+' '+(v.language||'')+' '+(v.tags||[]).join(' '),a=v.activities||[],b=[];if(/中文包船|全船中文包船|Chinese\s+charter/i.test(t))b.push('中文包船');else if(/\bCN\b|中文服务|中文领队/i.test(t)&&!/无中文|不提供中文/.test(t))b.push('中文服务（以确认为准）');
+function badges(v){const t=raw(v)+' '+(v.highlights||[]).join(' ')+' '+(v.language||'')+' '+(v.tags||[]).join(' '),a=v.activities||[],b=[];if(/中文包船|全船中文包船|Chinese\s+charter/i.test(t))b.push('中文包船');else if(v.ship==='seaventure'&&!/无中文|不提供中文/.test(t))b.push('中文服务','地道中餐');else if(/\bCN\b|中文服务|中文领队/i.test(t)&&!/无中文|不提供中文/.test(t))b.push('中文服务（以确认为准）');
  const f=flight(v);if(f)b.push(f);
  if(/硬核探险|Extreme\b|Farthest North|破冰|icebreaker/i.test(t))b.push('硬核探险');
  if(/南极圈|穿圈|polar circle|antarctic circle/i.test(t))b.push('深入南极圈');

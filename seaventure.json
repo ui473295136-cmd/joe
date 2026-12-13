@@ -1,0 +1,145 @@
+{
+ "serviceSource": "https://www.66expeditions.com/adventage?pageId=5",
+ "specs": [
+  [
+   "最大载客量",
+   "150人"
+  ],
+  [
+   "客舱",
+   "82间"
+  ],
+  [
+   "抗冰等级",
+   "1A Super"
+  ],
+  [
+   "冲锋艇",
+   "15艘"
+  ],
+  [
+   "升级改造",
+   "2025年"
+  ]
+ ],
+ "catalog": [
+  {
+   "photo": {
+    "file": "offbeat-media/b613bb28ac21c574973a.jpg",
+    "width": 800,
+    "height": 800,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/5%20(6)%203%E5%B1%82%E8%88%B7%E7%AA%97%E5%A5%97%E6%88%BF_REHb8JKkzr.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "cn": "舷窗套房",
+   "en": "Porthole Suite",
+   "deck": "3",
+   "area": "17.5㎡",
+   "features": [
+    "双舷窗"
+   ]
+  },
+  {
+   "photo": {
+    "file": "offbeat-media/a0b39d08e418bf131bec.jpg",
+    "width": 800,
+    "height": 800,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/5%20(4)%204%E5%B1%82%E6%A0%87%E5%87%86%E5%A5%97%E6%88%BF_x6xmfhw7D2.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "cn": "标准套房（大床）",
+   "en": "Standard Double",
+   "deck": "4 / 5",
+   "area": "18.6㎡",
+   "features": [
+    "观景窗"
+   ]
+  },
+  {
+   "photo": {
+    "file": "offbeat-media/17d1fce5afad80258af3.jpg",
+    "width": 800,
+    "height": 800,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/5%20(3)%205%E5%B1%82%E6%A0%87%E5%87%86%E5%A5%97%E6%88%BF_jTRkBpcYCE.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "cn": "标准套房（双床）",
+   "en": "Standard Twin",
+   "deck": "4 / 5",
+   "area": "18.6㎡",
+   "features": [
+    "观景窗"
+   ]
+  },
+  {
+   "photo": {
+    "file": "offbeat-media/cc76a1e0abc4da999a8d.jpg",
+    "width": 800,
+    "height": 800,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/5%20(5)%204%E5%B1%82%E4%B8%89%E4%BA%BA%E5%A5%97%E6%88%BF_tb65mtFfyC.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "cn": "三人家庭套房",
+   "en": "Family Triple",
+   "deck": "4",
+   "area": "18.6㎡",
+   "features": [
+    "观景窗"
+   ]
+  },
+  {
+   "photo": {
+    "file": "offbeat-media/3e84466db8fb5ee620da.jpg",
+    "width": 800,
+    "height": 800,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/5%20(2)%206%E5%B1%82%E9%98%B3%E5%8F%B0%E5%A5%97%E6%88%BF_i5JNYMSStT.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "cn": "阳台套房",
+   "en": "Balcony Suite",
+   "deck": "6",
+   "area": "21.1㎡",
+   "features": [
+    "落地窗、私人阳台"
+   ]
+  },
+  {
+   "photo": {
+    "file": "offbeat-media/1853a4444dc5c2f64c30.jpg",
+    "width": 800,
+    "height": 800,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/5%20(1)%207%E5%B1%82%E8%88%B9%E4%B8%9C%E5%A5%97%E6%88%BF_yd5c3EthjR.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "cn": "船东套房",
+   "en": "Owner’s Suite",
+   "deck": "7",
+   "area": "30.8㎡",
+   "features": [
+    "另有5.4㎡阳台"
+   ]
+  }
+ ],
+ "gallery": [
+  {
+   "photo": {
+    "file": "offbeat-media/1e62094bde5625be51b3.jpg",
+    "width": 900,
+    "height": 600,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/01/09/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2025-08-08_155628_665_cArGCjz4wY.jpg",
+    "page": "https://66expeditions.com/"
+   },
+   "label": "海神号 · 极地航行"
+  },
+  {
+   "photo": {
+    "file": "offbeat-media/3f4d3e1835fb056d6579.jpg",
+    "width": 800,
+    "height": 862,
+    "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/%E6%B5%B7%E9%A3%8E%E9%85%92%E5%BB%8A_01_EzzDyYzZJ3_W6t4Cm33sA.jpg",
+    "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
+   },
+   "label": "海风酒廊"
+  }
+ ]
+}

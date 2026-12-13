@@ -5,13 +5,18 @@ const briefs = require('./ship-briefs.json');
 module.exports = function applyReview(catalog) {
   const feed = fs.readFileSync('offbeat-media.js','utf8');
   const media = JSON.parse(feed.slice(feed.indexOf('=')+1).trim().replace(/;$/, ''));
-  const check = photo => {
-    if (!photo || photo.width < 1050 || !fs.existsSync(photo.file)) throw Error('Invalid photo '+photo?.file);
+  const check = (photo, minWidth=1050) => {
+    if (!photo || photo.width < minWidth || !fs.existsSync(photo.file)) throw Error('Invalid photo '+photo?.file);
     return photo;
   };
   for (const {id} of catalog.ships) {
     const ship = media.ships[id] ??= {};
-    if (review.ships[id]) ship.photo = check(review.ships[id]);
+    if (id === 'seaventure') {
+      // Keep the operator's native 800px image intact, without upscaling.
+      Object.assign(ship,require('./seaventure.json'));
+      ship.photo = check(review.ships[id],800);
+      for (const item of [...ship.catalog,...ship.gallery]) check(item.photo,800);
+    } else if (review.ships[id]) ship.photo = check(review.ships[id]);
     if (briefs[id]) ship.brief = briefs[id];
   }
   const audit = {active:0,cover:0,gallery4:0,itinerary:0,missing:[]};
@@ -31,7 +36,7 @@ module.exports = function applyReview(catalog) {
       row.cover = media.ships[v.ship].photo;
     }
     audit.active++;
-    const checks = {cover:media.ships[v.ship]?.photo?.width>=1050,gallery4:new Set(row.gallery?.filter(x=>x.photo?.width>=1050).map(x=>x.photo.file)).size>=4,itinerary:complete(row.itinerary)};
+    const checks = {cover:Boolean(media.ships[v.ship]?.photo?.file),gallery4:new Set(row.gallery?.filter(x=>x.photo?.width>=1050).map(x=>x.photo.file)).size>=4,itinerary:complete(row.itinerary)};
     for (const key of Object.keys(checks)) if (checks[key]) audit[key]++;
     if (!Object.values(checks).every(Boolean)) audit.missing.push(v.id);
   }

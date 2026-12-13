@@ -79,17 +79,11 @@
    ]
   },
   "seaventure": {
-   "file": "offbeat-media/d0b866aa9429b52f7162.jpg",
-   "width": 2200,
-   "height": 1467,
-   "source": "https://polar-latitudes.com/wp-content/uploads/2021/10/M1A9230.jpg",
-   "page": "https://www.polar-latitudes.com/ships/seaventure/",
-   "variants": [
-    {
-     "file": "offbeat-media/d0b866aa9429b52f7162-640.webp",
-     "width": 640
-    }
-   ]
+   "file": "offbeat-media/53000f03ec6e2cc406d2.png",
+   "width": 800,
+   "height": 630,
+   "source": "https://crs-pro.oss-cn-hongkong.aliyuncs.com/website/2026/04/14/20250808111506A248_sm6BjAFpCF.png",
+   "page": "https://66expeditions.com/cruiseInfo?fleetId=1&pageId=4"
   },
   "ultramarine": {
    "file": "offbeat-media/65c0c9235f08a2d11fc5.jpg",
