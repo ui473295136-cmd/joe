@@ -1,34 +1,54 @@
-name: Planet Offbeat QA and Pages
+name: Planet Offbeat sync QA and Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 */2 * * *'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
   group: offbeat-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   qa:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Catalog validation
+      - name: Install pinned dependencies
+        run: npm install --no-save --package-lock=false --ignore-scripts world-atlas@2.0.2 topojson-client@3.1.0 playwright@1.58.2 cheerio@1.1.2 robots-parser@3.0.1
+      - name: Source parser regression
+        run: node --test sync-offbeat.test.cjs
+      - name: Refresh permitted public fare tables
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[sync-now]')
+        run: node sync-offbeat.cjs
+      - name: Catalog validation and static pages
         run: |
-          npm install --no-save --package-lock=false --ignore-scripts world-atlas@2.0.2 topojson-client@3.1.0 playwright@1.58.2
           node build-offbeat.cjs
           node --test offbeat.test.cjs
       - name: Install browser QA
-        run: |
-          npx playwright install --with-deps chromium webkit
-      - name: Responsive browser regression
+        if: github.event_name != 'schedule'
+        run: npx playwright install --with-deps chromium webkit
+      - name: Responsive browser regression and no outbound links
+        if: github.event_name != 'schedule'
         run: node offbeat-browser.test.cjs
+      - name: Persist validated public price snapshots
+        run: |
+          if ! git diff --quiet -- offbeat-data.js; then
+            git config user.name "Planet Offbeat catalog"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add offbeat-data.js
+            git commit -m "Refresh public fare snapshots [skip ci]"
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
