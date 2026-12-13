@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   qa:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -23,7 +23,7 @@ jobs:
         run: node --test yinwai-qa.test.cjs
       - name: Install browser test dependencies
         run: |
-          npm install --no-save --package-lock=false --ignore-scripts playwright@1.51.1
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
           npx playwright install --with-deps chromium webkit
       - name: Responsive browser regression
         run: node yinwai-browser-qa.cjs
@@ -37,7 +37,7 @@ jobs:
           path: _site
   deploy:
     needs: qa
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
