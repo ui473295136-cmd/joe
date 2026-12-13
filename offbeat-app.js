@@ -53,6 +53,6 @@ $('showCompare').onclick=()=>{const vs=[...compare].map(id=>V.get(id));if(vs.len
 function cost(v){open('旅行总预算计算器');body.append(e('h2','船票之外，还需要多少？'),e('p','以下均为用户自行输入的预算，不是实际报价。'));const g=e('div',undefined,'costs');const fields=[['船票（USD / 人）',v?.currency==='USD'?v.price??0:0],['自填美元兑人民币汇率',7.2],['国际机票（人民币）',0],['酒店及地面交通（人民币）',0],['签证、保险及其他（人民币）',0],['单房差（人民币）',0]];const inputs=[];fields.forEach(([name,val],i)=>{const c=e('div',undefined,'field'),l=e('label',name),x=e('input');x.type='number';x.min='0';x.step=i===1?'0.01':'1';x.value=val;x.id='cost-'+i;l.htmlFor=x.id;c.append(l,x);g.append(c);inputs.push(x);});body.append(g,e('p','预计总支出（人民币 / 人）','company'));const total=e('div','', 'cost-total');body.append(total,e('p','汇率为可编辑的示例参数，不是实时汇率。各项费用是否已包含需自行核实，避免重复计算。','note'));const calc=()=>{const a=inputs.map(x=>Math.max(0,Number(x.value)||0));total.textContent='¥ '+nf.format(Math.round(a[0]*a[1]+a.slice(2).reduce((s,x)=>s+x,0)));};inputs.forEach(x=>x.oninput=calc);calc();}
 $('openBudget').onclick=()=>cost(null);
 for(const s of D.ships){const c=e('article',undefined,'ship');c.append(shipSVG(),e('h3',s.name),e('small',s.cn),e('p',s.company),e('p',s.capacity?'载客量 '+s.capacity+'人':''));c.append(button('查看航次','outline',()=>{reset();shipFilter=s.id;render();$('voyages').scrollIntoView();}));$('shipgrid').append(c);}
-render();
+if(!document.body.dataset.voyage&&!new URLSearchParams(location.search).has('voyage'))render();
 window.OffbeatApp={consult,cost,render,reset,price,days,e,button,link,gridCell,toast,opt};
 })();
