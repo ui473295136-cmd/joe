@@ -65,3 +65,63 @@ updateBudget();
 if(!document.body.dataset.voyage&&!new URLSearchParams(location.search).has('voyage'))render();
 window.OffbeatApp={consult,cost,render,reset,price,days,e,button,link,gridCell,toast,opt,currencyControl};
 })();
+(() => {
+  const byId = id => document.getElementById(id);
+  const panel = byId('homeFilters');
+  panel.append(document.querySelector('.filterbox'), document.querySelector('.morefilters'));
+  const toggle = byId('filterToggle');
+  toggle.onclick = () => {
+    panel.hidden = !panel.hidden;
+    toggle.setAttribute('aria-expanded', String(!panel.hidden));
+  };
+  function openFleet() {
+    if (location.hash === '#ships') byId('fleetFold').open = true;
+  }
+  window.addEventListener('hashchange', openFleet);
+  openFleet();
+
+  const data = window.OFFBEAT_DATA;
+  const ships = new Map(data.ships.map(ship => [ship.id, ship]));
+  const used = new Set();
+  const today = new Date().toISOString().slice(0, 10);
+  const featured = byId('featured');
+  const track = featured.querySelector('.slide-track');
+  const controls = featured.querySelector('.slide-controls');
+  const prices = [];
+  for (const voyage of [...data.voyages].sort((a,b) => a.start.localeCompare(b.start))) {
+    const picture = window.OFFBEAT_MEDIA.ships[voyage.ship]?.photo?.file;
+    if (!picture || used.has(voyage.ship) || voyage.listed === false || voyage.duplicateOf || voyage.start < today || !voyage.price) continue;
+    used.add(voyage.ship);
+    const slide = document.createElement('a');
+    slide.className = 'feature-slide';
+    slide.href = 'index.html?voyage=' + encodeURIComponent(voyage.id);
+    const img = document.createElement('img');
+    img.src = picture;
+    img.alt = ships.get(voyage.ship).name;
+    const caption = document.createElement('div');
+    caption.className = 'feature-caption';
+    const title = document.createElement('strong');
+    title.textContent = window.OffbeatGroups.routeName(voyage);
+    const details = document.createElement('small');
+    details.textContent = [voyage.start, window.OffbeatApp.days(voyage)+'天', ships.get(voyage.ship).name].join(' · ');
+    const fare = document.createElement('b');
+    const refresh = () => { fare.textContent = window.OffbeatApp.price(voyage)+' 起 / 人'; };
+    refresh();
+    prices.push(refresh);
+    caption.append(title, details, fare);
+    slide.append(img, caption);
+    track.append(slide);
+    const dot = document.createElement('button');
+    dot.setAttribute('aria-label', '查看' + title.textContent);
+    dot.setAttribute('aria-pressed', String(used.size === 1));
+    dot.onclick = () => track.scrollTo({left:slide.offsetLeft-track.firstElementChild.offsetLeft,behavior:'instant'});
+    controls.append(dot);
+    if (used.size === 4) break;
+  }
+  featured.hidden = !used.size;
+  track.addEventListener('scroll', () => {
+    const current = Math.round(track.scrollLeft / track.clientWidth);
+    [...controls.children].forEach((dot,i) => dot.setAttribute('aria-pressed', String(i === current)));
+  }, {passive:true});
+  document.addEventListener('offbeat-currency', () => prices.forEach(refresh => refresh()));
+})();
