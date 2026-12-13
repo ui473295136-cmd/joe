@@ -22,3 +22,21 @@ test('voyage UX retains daily itinerary and single consultation controls',()=>{c
 test('inline display preference scripts compile',()=>{const html=fs.readFileSync('index.html','utf8');for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);assert.match(html,/id="languageToggle"/);assert.match(html,/id="themeToggle"/);});
 
 test('premium voyage controls and responsive photos are integrated',()=>{const h=fs.readFileSync('index.html','utf8'),a=fs.readFileSync('offbeat-app.js','utf8'),v=fs.readFileSync('offbeat-v2.js','utf8');for(const id of ['calendarToggle','shipCompareToggle'])assert.ok(h.includes('id="'+id+'"'));assert.match(a,/function inventory/);assert.match(a,/function discount/);assert.match(a,/srcset/);assert.match(h,/prefers-reduced-motion/);assert.match(v,/detail-fav/);assert.match(v,/fare-original/);});
+
+
+test('reject foreign operator, other voyage, generic reference and duplicate photos',()=>{
+ const G=require('./offbeat-groups.js'),ship={id:'hondius',company:'Oceanwide Expeditions'},v={id:'one',ship:ship.id,source:'https://oceanwide-expeditions.com/antarctica/cruises/hds01'},row={source:v.source};
+ const photo={file:'good.jpg',width:1600,page:v.source,source:'https://cdn.oceanwide-expeditions.com/good.jpg'};
+ const good={photo,label:'南极风光',kind:'operator'};
+ const bad=(props,kind='operator',label='南极风光')=>({photo:{...photo,...props},kind,label});
+ const xs=[good,bad({file:'copy.jpg'}),bad({file:'other.jpg',source:'https://cdn.oceanwide-expeditions.com/other.jpg',page:'https://oceanwide-expeditions.com/antarctica/cruises/hds02'}),bad({file:'foreign.jpg',source:'https://ponant.com/foreign.jpg'}),bad({file:'reference.jpg',source:'https://cdn.oceanwide-expeditions.com/ref.jpg'},'destination-reference'),bad({file:'low.jpg',source:'https://cdn.oceanwide-expeditions.com/low.jpg',width:800}),bad({file:'label.jpg',source:'https://cdn.oceanwide-expeditions.com/label.jpg'},'operator','目的地参考')];
+ assert.deepEqual(G.exactVoyagePhotos(v,ship,row,xs),[good]);assert.deepEqual(G.exactVoyagePhotos(v,ship,{source:'other'},xs),[]);assert.deepEqual(G.exactVoyagePhotos(v,{company:'PONANT'},row,xs),[]);
+ const agency={source:'https://www.newayer.com/trips/x'};assert.deepEqual(G.exactVoyagePhotos(agency,ship,{source:agency.source},xs),[]);
+ assert.deepEqual(G.exactVoyagePhotos(agency,ship,{source:agency.source,officialPage:v.source},xs),[good]);
+ const ship2={...ship,id:'plancius'},v2={...v,id:'two',ship:ship2.id,source:'https://oceanwide-expeditions.com/antarctica/cruises/pla02'};
+ const index=G.voyagePhotoIndex({ships:[ship,ship2],voyages:[v,v2]},{voyages:{one:{...row,gallery:[good]},two:{source:v2.source,gallery:[bad({page:v2.source})]}}});assert.deepEqual(index.get('one'),[]);assert.deepEqual(index.get('two'),[]);
+});
+test('published galleries contain only exact operator images and covers never use scenery',()=>{
+ const G=require('./offbeat-groups.js'),c={window:{}};vm.runInNewContext(fs.readFileSync('_site/offbeat-media.js','utf8'),c);const m=c.window.OFFBEAT_MEDIA,index=G.voyagePhotoIndex(d,m);
+ for(const v of d.voyages){const row=m.voyages[v.id]||{};assert.deepEqual(JSON.parse(JSON.stringify(row.gallery||[])),JSON.parse(JSON.stringify(index.get(v.id)||[])));assert.equal(row.cover?.file,m.ships[v.ship]?.photo?.file);}
+});

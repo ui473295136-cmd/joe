@@ -496,10 +496,8 @@ def voyage(v):
    # Shared operator route images are usable as labelled references, never as an exact departure.
    generic=v['provider']=='newayer' and v['ship']!='seaventure'
    if generic:exact=False
-   if exact or generic:
+   if exact:
     photos=scenery(h,page)
-    if generic:
-     photos=[{**x,'kind':'operator-route-reference','label':x['label']+' · 船司目的地参考'} for x in photos]
     if photos:r['gallery']=merge_gallery(r.get('gallery',[]),photos)
     if exact:
      r['officialPage']=page;r['checked']=NOW
@@ -518,15 +516,19 @@ def voyage(v):
   try:
    h=dom(v['source'])
    if exact_dates(h,v):
-    photos=scenery(h,v['source'],True)
-    if photos:r['gallery']=merge_gallery(photos,r.get('gallery',[]))
     if not r.get('itinerary') or r.get('itineraryKind')=='operator-route-reference':
      rows=agency_days(h,v)
      if rows:r.update(itinerary=rows,itineraryKind='agency-reference',itinerarySource=v['source'])
     r['checked']=NOW
   except Exception as ex:print('AGENCY',k,str(ex)[:90],flush=True)
- # Do not erase known assets on temporary source failures.
- if r.get('gallery'):r['cover']=r['gallery'][0]['photo']
+ # Retain only images tied to the exact operator page, even after a temporary fetch failure.
+ allowed={r.get('officialPage')}
+ if v['provider']!='newayer':allowed.add(v['source'])
+ allowed.discard(None)
+ r['gallery']=[g for g in r.get('gallery',[]) if g.get('photo',{}).get('page') in allowed and g.get('kind','operator')=='operator' and not re.search(r'参考|reference',g.get('label',''),re.I)]
+ r.pop('cover',None)
+ ship_photo=M['ships'].get(v['ship'],{}).get('photo')
+ if ship_photo:r['cover']=ship_photo
  print('VOYAGE',k,'photos',len(r.get('gallery',[])),'days',len(r.get('itinerary',[])),r.get('itineraryKind',''),flush=True)
  return k,r
 def responsive_media():
