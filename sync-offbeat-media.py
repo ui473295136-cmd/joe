@@ -388,6 +388,12 @@ def operator_page(v):
  if '/trips/aurora-' in slug:
   for k,p in [('antarctica-complete','antarctica-complete'),('across-the-antarctic-circle','antarctic-circle'),('spirit-of-antarctica','spirit-of-antarctica'),('antarctic-peninsula-fly-the-drake','antarctic-peninsula-fly')]:
    if k in slug:return 'https://www.aurora-expeditions.com/expedition/'+p
+ # Official destination galleries are references, never proof of a particular sailing's itinerary.
+ if '/trips/a21-' in slug:return 'https://www.antarctica21.com/antarctic-air-cruises'
+ if '/trips/swan-' in slug:return 'https://www.swanhellenic.com/destinations/antarctic'
+ if '/trips/silversea-' in slug:return 'https://www.silversea.com/destinations/antarctica-cruise.html'
+ if '/trips/seabourn-' in slug:return 'https://www.seabourn.com/en/us/cruise-destinations/antarctica'
+ if '/trips/atlas-' in slug:return 'https://atlasoceanvoyages.com/news/atlas-ocean-voyages-announces-new-2026-2027-antarctic-expeditions'
  return None
 def merge_gallery(old,new):
  result=[];seen=set()
@@ -408,11 +414,12 @@ def voyage(v):
    if not v['provider']=='oceanwide' and not v['provider'].startswith('poseidon'):
     exact=exact and (norm(ship['name']) in norm(h.text_content()) or ship.get('cn','?') in h.text_content())
    # Shared operator route images are usable as labelled references, never as an exact departure.
-   generic=('/expeditions/' in page or '/expedition/' in page) and not exact
+   generic=v['provider']=='newayer' and v['ship']!='seaventure'
+   if generic:exact=False
    if exact or generic:
     photos=scenery(h,page)
     if generic:
-     photos=[{**x,'kind':'operator-route-reference','label':x['label']+' · 船司航线参考'} for x in photos]
+     photos=[{**x,'kind':'operator-route-reference','label':x['label']+' · 船司目的地参考'} for x in photos]
     if photos:r['gallery']=merge_gallery(r.get('gallery',[]),photos)
     if exact:
      r['officialPage']=page;r['checked']=NOW
