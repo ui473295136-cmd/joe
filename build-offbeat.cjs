@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const ctx={window:{}};vm.runInNewContext(fs.readFileSync('offbeat-data.js','utf8'),ctx);const d=ctx.window.OFFBEAT_DATA;
+const base='https://ui473295136-cmd.github.io/joe/';
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const index=fs.readFileSync('index.html','utf8');const out='_site';fs.mkdirSync(out,{recursive:true});
+for(const f of ['index.html','offbeat-data.js','offbeat-app.js','offbeat-v2.js','catalog-tools.html','catalog-tools.js'])fs.copyFileSync(f,path.join(out,f));
+const urls=[base];for(const v of d.voyages){if(!/^[A-Za-z0-9_-]+$/.test(v.id))throw Error('invalid voyage id');const ship=d.ships.find(s=>s.id===v.ship);const url=base+'voyages/'+v.id+'/';urls.push(url);const title=v.title+' · '+ship.name+' | 地球有点偏',desc=v.start+' 至 '+v.end+'，'+ship.name+'，'+v.highlights.join('；')+'。公开参考船票、舱位与微信询价。';
+let html=index.replace('<head>','<head><base href="../../"><link rel="canonical" href="'+url+'"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+url+'">').replace(/<title>[\s\S]*?<\/title>/,'<title>'+esc(title)+'</title>').replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+esc(desc)+'">').replace('<body>','<body data-voyage="'+esc(v.id)+'">').replace('id="homeContent"','id="homeContent" hidden').replace('href="#top"','href="index.html"').replace('href="#voyages"','href="index.html#voyages"').replace('href="#ships"','href="index.html#ships"').replace('href="#about"','href="index.html#about"').replace('<section id="voyageDetail" hidden></section>','<section id="voyageDetail"><noscript><h1>'+esc(v.title)+'</h1><p>'+esc(desc)+'</p><p><a href="'+esc(v.source)+'">船司公开资料</a></p></noscript></section>');
+const dest=path.join(out,'voyages',v.id);fs.mkdirSync(dest,{recursive:true});fs.writeFileSync(path.join(dest,'index.html'),html);}
+fs.writeFileSync(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>'<url><loc>'+esc(u)+'</loc></url>').join('')+'</urlset>');
+fs.writeFileSync(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');fs.writeFileSync(path.join(out,'.nojekyll'),'');
+console.log('Built '+urls.length+' public pages, sitemap and local catalog utility.');
