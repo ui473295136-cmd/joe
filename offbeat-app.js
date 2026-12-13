@@ -4,8 +4,7 @@ const S=new Map(D.ships.map(s=>[s.id,s])),V=new Map(D.voyages.map(v=>[v.id,v])),
 const days=v=>Math.round((Date.parse(v.end)-Date.parse(v.start))/86400000)+1;
 let currency='CNY';try{if(localStorage.getItem('offbeat.currency')==='USD')currency='USD';}catch{}
 const price=v=>M.format(v.price,v.currency||'USD',currency),converted=v=>M.convert(v.price,v.currency||'USD','USD')??Infinity;
-function currencyControl(){const wrap=e('div',undefined,'currency-control'),toggle=e('div',undefined,'currency-switch');for(const [code,label] of [['USD','$'],['CNY','¥']]){const b=button(label,code===currency?'active':'',()=>{if(currency===code)return;currency=code;try{localStorage.setItem('offbeat.currency',code);}catch{}updateBudget();document.dispatchEvent(new CustomEvent('offbeat-currency'));});b.setAttribute('aria-label',code==='USD'?'美元':'人民币');b.setAttribute('aria-pressed',String(currency===code));toggle.append(b);}wrap.append(toggle,e('small','1美元 ≈ '+M.convert(1,'USD','CNY').toFixed(2)+'元 · '+M.fx.date.slice(5)+'参考汇率','fx-caption'));return wrap;}
-function updateBudget(){const b=$('budget');if(!b)return;for(const o of b.options)o.textContent=o.value?M.format(Number(o.value),'USD',currency)+'以内':'不限预算';}
+function currencyControl(){const wrap=e('div',undefined,'currency-control'),toggle=e('div',undefined,'currency-switch');for(const [code,label] of [['USD','$'],['CNY','¥']]){const b=button(label,code===currency?'active':'',()=>{if(currency===code)return;currency=code;try{localStorage.setItem('offbeat.currency',code);}catch{}document.dispatchEvent(new CustomEvent('offbeat-currency'));});b.setAttribute('aria-label',code==='USD'?'美元':'人民币');b.setAttribute('aria-pressed',String(currency===code));toggle.append(b);}wrap.append(toggle,e('small','1美元 ≈ '+M.convert(1,'USD','CNY').toFixed(2)+'元 · '+M.fx.date.slice(5)+'参考汇率','fx-caption'));return wrap;}
 document.addEventListener('offbeat-currency',()=>{if(!$('homeContent').hidden)render();});
 
 const e=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(cls)n.className=cls;return n;};
@@ -41,27 +40,95 @@ for(const v of visible){const row=e('div',undefined,'departure-row');row.dataset
 if(vs.length>3)c.append(button(isExpanded?'收起出发日期':'查看全部 '+vs.length+' 个出发日期','expand-dates',()=>{if(isExpanded)expanded.delete(g.key);else expanded.add(g.key);render();}));return c;}
 function advancedMatch(v){const c=$('cabin').value,l=$('language').value,from=$('fromDate').value,to=$('toDate').value;return (!c||(v.cabins||[]).some(x=>x.name===c))&&(!l||(l==='cn'?v.language.includes('CN'):v.language.includes('英语')||v.language.includes('EN')))&&(!from||v.start>=from)&&(!to||v.start<=to);}
 for(const [id,items] of [['cabin',D.voyages.flatMap(v=>(v.cabins||[]).map(c=>c.name))]])for(const x of [...new Set(items)].sort())opt($(id),x,x);
-function getFiltered(){const q=$('q').value.trim().toLowerCase(),m=$('month').value,c=$('company').value,b=Number($('budget').value)||Infinity,d=$('duration').value;
-const list=D.voyages.filter(v=>{if(v.listed===false||v.duplicateOf||v.start<new Date().toISOString().slice(0,10))return false;const s=S.get(v.ship),n=days(v);return advancedMatch(v)&&(region==='all'||region===v.region)&&(!onlyFav||fav.has(v.id))&&(!shipFilter||shipFilter===v.ship)&&(!q||[v.title,v.id,s.name,s.cn,s.company,v.ports,...v.tags,...v.route].join(' ').toLowerCase().includes(q))&&(!m||v.start.startsWith(m))&&(!c||s.company===c)&&(b===Infinity||(converted(v)<=b))&&(!d||(d==='short'?n<=10:d==='mid'?n>=11&&n<=15:n>=16));});
-return list.sort((a,b)=>$('sort').value==='price'?converted(a)-converted(b)||a.start.localeCompare(b.start):$('sort').value==='days'?days(a)-days(b)||a.start.localeCompare(b.start):a.start.localeCompare(b.start));}
-function render(){const curr=$('currencyHome');if(curr)curr.replaceChildren(currencyControl());regions();$('favCount').textContent=fav.size;$('onlyFav').setAttribute('aria-pressed',String(onlyFav));$('onlyFav').className=onlyFav?'pill':'outline';const list=getFiltered(),groups=G.group(list),root=$('cards');root.replaceChildren();if($('sort').value==='price')groups.sort((a,b)=>Math.min(...a.departures.map(converted))-Math.min(...b.departures.map(converted)));else if($('sort').value==='days')groups.sort((a,b)=>Math.min(...a.departures.map(days))-Math.min(...b.departures.map(days)));$('resultsCount').textContent=groups.length+' 条航线 · '+list.length+' 个出发日期'+(shipFilter?' · '+S.get(shipFilter).name:'')+(onlyFav?' · 我的收藏':'');
+
+let filters={},draft={},draftQuery='',draftSort='date';
+const filterRoot=$('homeFilters'),filterToggle=$('filterToggle');
+const liveVoyages=D.voyages.filter(v=>v.listed!==false&&!v.duplicateOf&&v.start>=new Date().toISOString().slice(0,10));
+const unique=a=>[...new Set(a.filter(Boolean))];
+const known=x=>x&&!/待核实|待确认|未知/.test(x);
+const fresh=c=>c.fetchedAt&&Date.now()-Date.parse(c.fetchedAt)>=0&&Date.now()-Date.parse(c.fetchedAt)<3*3600000;
+const bookable=v=>(v.cabins||[]).some(c=>fresh(c)&&/^[1-9]\d*(?:间舱|个[男女]性拼房床位)/.test(c.status||''));
+const routeRange=v=>{
+ const t=[v.title,v.originalTitle,...(v.tags||[])].join(' '),circ=/南极圈|穿圈|antarctic circle|polar circle/i.test(t),f=/福克兰|Falkland|三岛/i.test(t),g=/南乔治亚|South Georgia|双岛|三岛/i.test(t);
+ if(v.region!=='antarctica')return G.routeName(v);
+ if(/罗斯海|Ross Sea/i.test(t))return '罗斯海';
+ if(/威德尔|Weddell/i.test(t))return '威德尔海'+(circ?'＋极圈':'');
+ if(/半环南极|semi.circumnavigation/i.test(t))return '半环南极';
+ if(f&&g)return '三岛'+(circ?'＋极圈':'');
+ if(g)return '半岛＋南乔治亚'+(circ?'＋极圈':'');
+ if(f)return '半岛＋福克兰'+(circ?'＋极圈':'');
+ if(/南极|Antarct/i.test(t))return '南极半岛'+(circ?'＋极圈':'');
+ return G.routeName(v);
+};
+const transport=v=>G.flight(v)||(/海上航行|船去船回/.test(v.transport||'')?'船去船回':'');
+const holidays=v=>{const names=[];for(let y=Number(v.start.slice(0,4));y<=Number(v.end.slice(0,4));y++){for(const [n,md] of [['元旦','01-01'],['情人节','02-14'],['圣诞节','12-25']]){const d=y+'-'+md;if(v.start<=d&&d<=v.end)names.push(n);}const spring={2026:'02-17',2027:'02-06',2028:'01-26',2029:'02-13',2030:'02-03'}[y];if(spring&&v.start<=y+'-'+spring&&y+'-'+spring<=v.end)names.push('春节');}return names;};
+const balcony=v=>{const cs=v.cabins||[],cat=window.OFFBEAT_MEDIA?.ships?.[v.ship]?.catalog||[];return [...cs,...cat].some(c=>/阳台|balcony|veranda/i.test([c.name,c.en,...(c.features||[])].join(' ')))?['有阳台房']:[];};
+const occupancy=v=>{const cs=[...(v.cabins||[]),...(window.OFFBEAT_MEDIA?.ships?.[v.ship]?.catalog||[])];const n=Math.max(0,...cs.map(c=>Number(c.occupancy||c.capacity)||0));return [...(n>=3?['3人']:[]),...(n>=4?['4人及以上']:[])];};
+const specs=[
+ ['available','余位',v=>bookable(v)?['仅看可订']:[]],
+ ['tags','航次标签',v=>unique(G.badges(v).filter(x=>!['飞去飞回','飞去船回','船去飞回','飞船组合'].includes(x)))],
+ ['month','出发月份',v=>[v.start.slice(0,7)]],
+ ['route','航线范围',v=>[routeRange(v)]],
+ ['fleet','船司 / 船',v=>['company:'+S.get(v.ship).company,'ship:'+v.ship]],
+ ['duration','天数',v=>[days(v)<=10?'10天及以内':days(v)<=15?'11–15天':days(v)<=20?'16–20天':'21天及以上']],
+ ['holiday','节假日',holidays],
+ ['size','船型',v=>{const n=Number(S.get(v.ship).capacity);return n>0?[n<120?'小型 · 120人以下':n<=200?'中型 · 120–200人':'大型 · 200人以上']:[];}],
+ ['transport','进出方式',v=>transport(v)?[transport(v)]:[]],
+ ['balcony','阳台房',balcony],
+ ['occupancy','房间可住人数',occupancy],
+ ['activity','活动',v=>(v.activities||[]).map(x=>x.name||x)],
+ ['port','出发港口',v=>known(v.ports)?[v.ports.split('→')[0].trim()]:[]]
+];
+const rows=new Map(liveVoyages.map(v=>[v.id,Object.fromEntries(specs.map(([k,t,f])=>[k,unique(f(v))]))]));
+function facetMatch(v,state,skip){const r=rows.get(v.id);if(!r)return false;return Object.entries(state).every(([k,vals])=>k===skip||!vals.length||vals.some(x=>r[k]?.includes(x)));}
+function queryMatch(v,q){const s=S.get(v.ship);return !q||[v.title,v.originalTitle,v.id,s.name,s.cn,s.company,v.ports,...v.tags,...v.route].join(' ').toLowerCase().includes(q.trim().toLowerCase());}
+function compareVoyages(a,b){const order=$('sort').value,pa=converted(a),pb=converted(b);if(order==='price'||order==='price-desc'){if(Number.isFinite(pa)!==Number.isFinite(pb))return Number.isFinite(pa)?-1:1;if(Number.isFinite(pa)&&pa!==pb)return order==='price'?pa-pb:pb-pa;}if(order==='days'&&days(a)!==days(b))return days(a)-days(b);return a.start.localeCompare(b.start)||a.id.localeCompare(b.id);}
+function scoped(q){return liveVoyages.filter(v=>(region==='all'||v.region===region)&&(!onlyFav||fav.has(v.id))&&(!shipFilter||shipFilter===v.ship)&&queryMatch(v,q));}
+function updateFilterBadge(){if(!filterToggle)return;const n=Object.values(filters).reduce((a,b)=>a+b.length,0)+($('q').value.trim()?1:0);filterToggle.textContent=n?'筛选 · '+n:'筛选';}
+function setupFilters(){
+ if(!filterRoot||!filterToggle)return;
+ const d=e('dialog',undefined,'filter-dialog');d.id='facetDialog';d.setAttribute('aria-label','筛选航次');
+ const head=e('div',undefined,'facet-head'),close=button('×','facet-close',()=>d.close());close.setAttribute('aria-label','关闭筛选');head.append(close,e('strong','筛选航次'),e('span'));
+ const scroll=e('div',undefined,'facet-scroll'),search=e('input');search.type='search';search.placeholder='搜索船名、目的地或航线';search.setAttribute('aria-label','搜索航次');const content=e('div');
+ const sort=e('select');sort.setAttribute('aria-label','价格排序');for(const [v,t] of [['date','出发日期'],['price','价格从低到高'],['price-desc','价格从高到低'],['days','天数从短到长']])opt(sort,v,t);
+ const sr=e('div',undefined,'facet-sort');sr.append(e('strong','排序方式'),sort);scroll.append(search,sr,content);
+ const foot=e('div',undefined,'facet-foot'),clear=button('全部清除','facet-clear',()=>{draft={};draftQuery='';draftSort='date';search.value='';sort.value='date';draw();}),apply=button('显示航次','facet-apply',()=>{filters=JSON.parse(JSON.stringify(draft));$('q').value=draftQuery;$('sort').value=draftSort;for(const id of ['month','company','duration','cabin','language','fromDate','toDate'])$(id).value='';page=0;expanded.clear();render();d.close();$('voyages').scrollIntoView({block:'start'});});foot.append(clear,apply);d.append(head,scroll,foot);document.body.append(d);
+ let expandedCompanies=new Set(),showAllCompanies=false;
+ function draw(){const base=scoped(draftQuery),universe=scoped(''),counted=base.filter(v=>facetMatch(v,draft));apply.textContent='显示 '+counted.length+' 个航次';content.replaceChildren();
+ for(const [key,title] of specs){let values=unique(universe.flatMap(v=>rows.get(v.id)[key]||[]));if(key==='available'&&!values.length)values=['仅看可订'];if(!values.length)continue;
+ const block=e('section',undefined,'facet-section');block.append(e('h3',title));const eligible=base.filter(v=>facetMatch(v,draft,key));const counts=new Map();for(const v of eligible)for(const x of rows.get(v.id)[key])counts.set(x,(counts.get(x)||0)+1);
+ function chip(x,label=x){const active=(draft[key]||[]).includes(x),n=counts.get(x)||0;const b=button('', 'facet-chip'+(active?' active':''),()=>{let arr=draft[key]||[];if(arr.includes(x))arr=arr.filter(y=>y!==x);else arr=[...arr,x];if(key==='fleet'){if(x.startsWith('company:')){const co=x.slice(8);arr=arr.filter(y=>!y.startsWith('ship:')||S.get(y.slice(5))?.company!==co);}else{const co=S.get(x.slice(5))?.company;arr=arr.filter(y=>y!=='company:'+co);}}draft[key]=arr;draw();});b.append(e('span',label),e('small',String(n)));b.disabled=!active&&!n;b.setAttribute('aria-pressed',String(active));return b;}
+ function chipRow(xs){const row=e('div',undefined,'facet-chips');for(const x of xs)row.append(chip(x));return row;}
+ if(key==='month'){for(const y of unique(values.sort().map(x=>x.slice(0,4)))){block.append(e('p',y,'facet-year'));const row=e('div',undefined,'facet-chips');for(const x of values.filter(x=>x.startsWith(y)))row.append(chip(x,Number(x.slice(5))+'月'));block.append(row);}}
+ else if(key==='fleet'){const companies=values.filter(x=>x.startsWith('company:')).sort((a,b)=>a.localeCompare(b));for(const co of (showAllCompanies?companies:companies.slice(0,6))){const row=e('div',undefined,'facet-company');const b=chip(co,co.slice(8));const more=button(expandedCompanies.has(co)?'−':'+','facet-expand',()=>{if(expandedCompanies.has(co))expandedCompanies.delete(co);else expandedCompanies.add(co);draw();});more.setAttribute('aria-label','展开或收起 '+co.slice(8)+' 船只');row.append(b,more);block.append(row);if(expandedCompanies.has(co)){const children=e('div',undefined,'facet-chips facet-ships');for(const x of values.filter(x=>x.startsWith('ship:')&&S.get(x.slice(5))?.company===co.slice(8))){const s=S.get(x.slice(5));children.append(chip(x,s.cn||s.name));}block.append(children);}}if(companies.length>6)block.append(button(showAllCompanies?'收起船司':'展开全部 '+companies.length+' 家船司','facet-clear',()=>{showAllCompanies=!showAllCompanies;draw();}));}
+ else{if(key==='duration')values=['10天及以内','11–15天','16–20天','21天及以上'].filter(x=>values.includes(x));else if(key==='transport')values=['飞去船回','船去飞回','飞去飞回','船去船回','飞船组合','异地上下船'].filter(x=>values.includes(x));else values.sort((a,b)=>(counts.get(b)||0)-(counts.get(a)||0));block.append(chipRow(values));}
+ if(key==='available')block.append(e('p','仅统计近期船司明确显示有余位的航次，未确认余位不计入。','facet-note'));if(key==='occupancy')block.append(e('p','按已知房型最大入住人数筛选，实际可住人数以船方确认为准。','facet-note'));if(key==='balcony')block.append(e('p','仅统计已有明确阳台房资料的船只。','facet-note'));content.append(block);
+ }}
+ filterToggle.onclick=()=>{draft=JSON.parse(JSON.stringify(filters));draftQuery=$('q').value;draftSort=$('sort').value;search.value=draftQuery;sort.value=draftSort;draw();d.showModal();scroll.scrollTop=0;};
+ search.oninput=()=>{draftQuery=search.value;draw();};sort.onchange=()=>{draftSort=sort.value;};d.addEventListener('close',()=>{document.body.classList.remove('facet-open');filterToggle.setAttribute('aria-expanded','false');});filterToggle.addEventListener('click',()=>{if(d.open){document.body.classList.add('facet-open');filterToggle.setAttribute('aria-expanded','true');}});
+}
+setupFilters();
+
+function getFiltered(){const q=$('q').value.trim().toLowerCase(),m=$('month').value,c=$('company').value,d=$('duration').value;
+const list=D.voyages.filter(v=>{if(v.listed===false||v.duplicateOf||v.start<new Date().toISOString().slice(0,10))return false;const s=S.get(v.ship),n=days(v);return facetMatch(v,filters)&&advancedMatch(v)&&(region==='all'||region===v.region)&&(!onlyFav||fav.has(v.id))&&(!shipFilter||shipFilter===v.ship)&&(!q||[v.title,v.id,s.name,s.cn,s.company,v.ports,...v.tags,...v.route].join(' ').toLowerCase().includes(q))&&(!m||v.start.startsWith(m))&&(!c||s.company===c)&&(!d||(d==='short'?n<=10:d==='mid'?n>=11&&n<=15:n>=16));});
+return list.sort(compareVoyages);}
+function render(){updateFilterBadge();const curr=$('currencyHome');if(curr)curr.replaceChildren(currencyControl());regions();$('favCount').textContent=fav.size;$('onlyFav').setAttribute('aria-pressed',String(onlyFav));$('onlyFav').className=onlyFav?'pill':'outline';const list=getFiltered(),groups=G.group(list),root=$('cards');root.replaceChildren();for(const g of groups)g.departures.sort(compareVoyages);groups.sort((a,b)=>compareVoyages(a.departures[0],b.departures[0]));$('resultsCount').textContent=groups.length+' 条航线 · '+list.length+' 个出发日期'+(shipFilter?' · '+S.get(shipFilter).name:'')+(onlyFav?' · 我的收藏':'');
 page=Math.min(page,Math.max(0,Math.ceil(groups.length/PAGE_SIZE)-1));for(const g of groups.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE))root.append(card(g));const pager=$('pagination');pager.replaceChildren();if(groups.length>PAGE_SIZE){const n=Math.ceil(groups.length/PAGE_SIZE),prev=button('上一页','outline',()=>{page--;render();$('voyages').scrollIntoView();}),next=button('下一页','outline',()=>{page++;render();$('voyages').scrollIntoView();});prev.disabled=page===0;next.disabled=page>=n-1;pager.append(prev,e('span',(page+1)+' / '+n,'company'),next);}if(!list.length){const empty=e('div',undefined,'empty');empty.append(e('h3','暂未找到匹配航次'),e('p',region!=='all'&&!D.voyages.some(v=>v.region===region)?'暂时没有符合条件的航次。':'试试调整条件，或查看全部航次。'),button('查看全部航次','outline',reset));root.append(empty);}
 $('comparebar').hidden=!compare.size;$('comparetext').textContent='已选 '+compare.size+' / 3 个航次';$('showCompare').disabled=compare.size<2;}
-function reset(){region='all';onlyFav=false;shipFilter='';expanded.clear();page=0;for(const id of ['q','month','company','budget','duration','cabin','language','fromDate','toDate'])$(id).value='';$('sort').value='date';render();}
-for(const id of ['q','month','company','budget','duration','sort','cabin','language','fromDate','toDate'])$(id).addEventListener(id==='q'?'input':'change',()=>{page=0;render();});
+function reset(){filters={};region='all';onlyFav=false;shipFilter='';expanded.clear();page=0;for(const id of ['q','month','company','duration','cabin','language','fromDate','toDate'])$(id).value='';$('sort').value='date';render();}
+for(const id of ['q','month','company','duration','sort','cabin','language','fromDate','toDate'])$(id).addEventListener(id==='q'?'input':'change',()=>{page=0;render();});
 $('reset').onclick=reset;$('onlyFav').onclick=()=>{onlyFav=!onlyFav;page=0;render();};$('clearCompare').onclick=()=>{compare.clear();render();};
 function gridCell(g,l,t){const c=e('div');c.append(e('small',l),e('strong',t));g.append(c);}
 function detail(v){const s=S.get(v.ship);open('航次 '+v.id);body.append(e('div',s.company+' / '+s.name,'company'),e('h2',v.title));const g=e('div',undefined,'detailgrid');gridCell(g,'出发日期',v.start);gridCell(g,'结束日期',v.end);gridCell(g,'船上行程',days(v)+'天（按首尾日计算）');gridCell(g,'上下船港口',v.ports);gridCell(g,'参考船票 / 人',price(v));gridCell(g,'载客量',s.capacity? s.capacity+'人':'待核实');body.append(g,e('h3','计划航线'));const r=e('div',undefined,'route-list');v.route.forEach((x,i)=>{if(i)r.append(e('small','→'));r.append(e('span',x));});body.append(r,e('p','路线为概览，不代表每日行程或保证登陆。'+v.note,'note'),link('船司公开航次资料 ↗',v.source),e('p','参考价为公开报价快照，可能涉及指定舱型、拼房、候补或额外费用；价格、余舱及可预订性均须重新确认。','note'));body.append(button('微信咨询余舱及报价','primary',()=>consult(v)),button('测算完整旅行预算','outline',()=>cost(v)));}
 function contactText(v){const s=S.get(v.ship);return '您好，我在「地球有点偏」看到这个航次，想咨询单船票。\\n航次：'+v.title+'\\n船只：'+s.name+'\\n日期：'+v.start+' 至 '+v.end+'\\n想了解：实际船票价格、可选舱型、余舱和费用包含。';}
 async function copy(value,area){try{await navigator.clipboard.writeText(value);toast('已复制咨询信息');}catch{area.focus();area.select();try{if(document.execCommand('copy'))toast('已复制咨询信息');else toast('请手动复制选中的文字');}catch{toast('请手动复制选中的文字');}}}
-function contactBlock(){const block=e('div',undefined,'wechat-contact');block.append(e('strong',D.contact.name?'旅行咨询 · '+D.contact.name:'旅行咨询'),e('p','微信扫一扫，或在手机上长按识别二维码。','wechat-help'));if(D.contact.qr){const img=e('img');img.src=D.contact.qr;img.alt='清风微信好友二维码';img.className='contactqr';img.width=210;img.height=210;block.append(img);const a=e('a','保存二维码','outline qr-save');a.href=D.contact.qr;a.download='地球有点偏-微信咨询.png';block.append(a);}if(D.contact.wechat)block.append(e('p','微信号：'+D.contact.wechat));block.append(e('p',D.contact.operator?'预订服务：'+D.contact.operator:'价格及余舱以确认时为准。','note'));return block;}
-function consult(v,interest=''){window.OffbeatV2?.track('consult',v?.id||'general',interest);open('微信船票咨询');body.append(e('h2','这趟旅行，值得聊一聊。'));if(v){body.append(e('p','复制航次咨询信息，添加微信后发送给顾问。'));const t=e('textarea');t.value=contactText(v).replace(/\\n/g,'\n')+(interest?'\n意向：'+interest:'');t.setAttribute('aria-label','航次咨询信息');t.readOnly=true;body.append(t,button('复制航次咨询信息','primary',()=>copy(t.value,t)));}if(D.contact.qr||D.contact.wechat)body.append(contactBlock());else body.append(e('p','微信客服尚未配置。','note'));}
+function contactBlock(){const block=e('div',undefined,'wechat-contact');block.append(e('strong','行程咨询'),e('p','微信扫一扫，或在手机上长按识别二维码。','wechat-help'));if(D.contact.qr){const img=e('img');img.src=D.contact.qr;img.alt='行程咨询微信二维码';img.className='contactqr';img.width=210;img.height=210;block.append(img);const a=e('a','保存二维码','outline qr-save');a.href=D.contact.qr;a.download='地球有点偏-微信咨询.png';block.append(a);}if(D.contact.wechat)block.append(e('p','微信号：'+D.contact.wechat));block.append(e('p',D.contact.operator?'预订服务：'+D.contact.operator:'价格及余舱以确认时为准。','note'));return block;}
+function consult(v,interest=''){window.OffbeatV2?.track('consult',v?.id||'general',interest);open('行程咨询');body.append(e('h2','这趟旅行，值得聊一聊。'));if(v){body.append(e('p','复制航次咨询信息，添加微信后发送给顾问。'));const t=e('textarea');t.value=contactText(v).replace(/\\n/g,'\n')+(interest?'\n意向：'+interest:'');t.setAttribute('aria-label','航次咨询信息');t.readOnly=true;body.append(t,button('复制航次咨询信息','primary',()=>copy(t.value,t)));}if(D.contact.qr||D.contact.wechat)body.append(contactBlock());else body.append(e('p','微信客服尚未配置。','note'));}
 $('openContact').onclick=()=>consult(null);
 $('showCompare').onclick=()=>{const vs=[...compare].map(id=>V.get(id));if(vs.length<2)return;open('航次横向对比');const wrap=e('div',undefined,'table-scroll'),table=e('table',undefined,'compare-table');const rows=[['航线',v=>G.routeName(v)],['船只',v=>S.get(v.ship).name],['船司',v=>S.get(v.ship).company],['出发',v=>v.start],['结束',v=>v.end],['天数',v=>days(v)+'天'],['参考价',price],['港口',v=>v.ports],['亮点',v=>G.badges(v).join(' / ')]];for(const [title,fn] of rows){const tr=e('tr');tr.append(e('th',title));vs.forEach(v=>tr.append(e('td',fn(v))));table.append(tr);}wrap.append(table);body.append(wrap,e('p','每人参考价格；换算金额仅供比较，实际结算以船方报价为准。','note'));for(const v of vs)body.append(button('咨询 '+S.get(v.ship).name+' '+v.start,'primary',()=>consult(v)));};
 function cost(v){open('旅行总预算计算器');body.append(e('h2','船票之外，还需要多少？'),e('p','以下均为用户自行输入的预算，不是实际报价。'));const g=e('div',undefined,'costs');const fields=[['船票（USD / 人）',v?M.convert(v.price,v.currency,'USD')??0:0],['自填美元兑人民币汇率',Number(M.convert(1,'USD','CNY').toFixed(4))],['国际机票（人民币）',0],['酒店及地面交通（人民币）',0],['签证、保险及其他（人民币）',0],['单房差（人民币）',0]];const inputs=[];fields.forEach(([name,val],i)=>{const c=e('div',undefined,'field'),l=e('label',name),x=e('input');x.type='number';x.min='0';x.step=i===1?'0.01':'1';x.value=val;x.id='cost-'+i;l.htmlFor=x.id;c.append(l,x);g.append(c);inputs.push(x);});body.append(g,e('p','预计总支出（人民币 / 人）','company'));const total=e('div','', 'cost-total');body.append(total,e('p','汇率为可编辑的示例参数，不是实时汇率。各项费用是否已包含需自行核实，避免重复计算。','note'));const calc=()=>{const a=inputs.map(x=>Math.max(0,Number(x.value)||0));total.textContent='¥ '+nf.format(Math.round(a[0]*a[1]+a.slice(2).reduce((s,x)=>s+x,0)));};inputs.forEach(x=>x.oninput=calc);calc();}
 $('openBudget').onclick=()=>cost(null);
 for(const s of D.ships){const c=e('article',undefined,'ship');c.append(shipPhoto(s),e('h3',s.name),e('small',s.cn),e('p',s.company),e('p',s.capacity?'载客量 '+s.capacity+'人':''));c.append(button('查看航次','outline',()=>{reset();shipFilter=s.id;render();$('voyages').scrollIntoView();}));$('shipgrid').append(c);}
-updateBudget();
 if(!document.body.dataset.voyage&&!new URLSearchParams(location.search).has('voyage'))render();
 window.OffbeatApp={consult,cost,render,reset,price,days,e,button,link,gridCell,toast,opt,currencyControl};
 })();
@@ -69,11 +136,7 @@ window.OffbeatApp={consult,cost,render,reset,price,days,e,button,link,gridCell,t
   const byId = id => document.getElementById(id);
   const panel = byId('homeFilters');
   panel.append(document.querySelector('.filterbox'), document.querySelector('.morefilters'));
-  const toggle = byId('filterToggle');
-  toggle.onclick = () => {
-    panel.hidden = !panel.hidden;
-    toggle.setAttribute('aria-expanded', String(!panel.hidden));
-  };
+  panel.hidden = true;
   function openFleet() {
     if (location.hash === '#ships') byId('fleetFold').open = true;
   }
