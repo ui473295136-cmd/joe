@@ -184,7 +184,7 @@
           ]
         }
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "specs": [
         [
           "客舱",
@@ -329,7 +329,7 @@
           ]
         }
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "specs": [
         [
           "船员",
@@ -462,7 +462,7 @@
           ]
         }
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "specs": [
         [
           "船员",
@@ -565,7 +565,7 @@
           ]
         }
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "specs": [
         [
           "客舱",
@@ -600,7 +600,7 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "catalog": [
         {
           "en": "Lower deck balcony stateroom",
@@ -819,7 +819,7 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "deckPlan": {
         "file": "offbeat-media/62df3959562fa2cbcf36.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/0668ac23-3e43-49d3-9878-4a040cdecd1e/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/0809_SE_DeckPlan_website.png?language=en",
@@ -1107,7 +1107,7 @@
     },
     "ultramarine": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "photo": {
         "file": "offbeat-media/dbd986e5067a1a0365c6.jpg",
         "source": "https://res.cloudinary.com/enchanting/q_90,f_auto,c_fill,w_544,h_256,g_face/quark-web/2024/09/06-1-Quark-Expeditions_Ultramarine_Library_-4.jpg",
@@ -1286,7 +1286,7 @@
     },
     "world-voyager": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "photo": {
         "file": "offbeat-media/0943b6182c9f73b4c3e5.jpg",
         "source": "https://res.cloudinary.com/enchanting/q_90,f_auto,c_fill,w_544,h_256,g_face/quark-web/2025/02/QE_aov_WVO-Antarctica-IMG_4919-RT_TREATED.jpg",
@@ -1303,7 +1303,7 @@
     },
     "silver-wind": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "photo": {
         "file": "offbeat-media/3ee4a16b73b0578cd61c.jpg",
         "source": "https://cdn.sanity.io/images/rd0y3pad/production/46a858fc104bf38ac03e9b5936bab87c09430a1c-4524x2735.jpg?rect=0,181,4524,2375&w=1200&h=630&q=75&auto=format&v=2",
@@ -1341,7 +1341,7 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "deckPlan": {
         "file": "offbeat-media/a1dd1cfd4d4873918121.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/417db41f-45ee-413e-b46d-b4b0a56b46d5/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/2026_DM_DeckPlan_website.png?language=en",
@@ -1632,7 +1632,7 @@
     },
     "silver-cloud": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "photo": {
         "file": "offbeat-media/9d073dfc492f6b773c2e.jpg",
         "source": "https://cdn.sanity.io/images/rd0y3pad/production/b587766190d5df7c8acdb45f0efb134b09b8db7e-5464x3640.jpg?rect=0,386,5464,2869&w=1200&h=630&q=75&auto=format&v=2",
@@ -1653,11 +1653,11 @@
     },
     "world-traveller": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "ocean-explorer": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "photo": {
         "file": "offbeat-media/956582b6bca6d1b8c95f.jpg",
         "source": "https://res.cloudinary.com/enchanting/q_90,f_auto,c_fill,w_544,h_256,g_face/quark-web/2024/01/OEX-Gym-ESP07057.jpg",
@@ -1691,7 +1691,7 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "catalog": [
         {
           "en": "Window or Porthole Stateroom",
@@ -1934,7 +1934,7 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "catalog": [
         {
           "en": "Window or Porthole Stateroom",
@@ -2085,7 +2085,7 @@
     "seabourn-venture": {
       "photo": {
         "file": "offbeat-media/92096ffe50fadffb7738.jpg",
-        "source": "https://www.seabourn.com/content/sbn/us/en/cruise-ships/seabourn-venture/2/_jcr_content/root/container/hero/image.coreimg.jpeg/1793823656972/vn-hero-2880x1047-v1-221003.jpeg",
+        "source": "https://www.seabourn.com/content/sbn/us/en/cruise-ships/seabourn-venture/2/_jcr_content/root/container/hero/image.coreimg.jpeg/1797370548515/vn-hero-2880x1047-v1-221003.jpeg",
         "width": 1280,
         "height": 464,
         "page": "https://www.seabourn.com/en/us/cruise-ships/seabourn-venture/1",
@@ -2101,11 +2101,11 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "seabourn-pursuit": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "photo": {
         "file": "offbeat-media/b35469a238eff6f194fd.jpg",
         "source": "https://www.seabourn.com/content/sbn/us/en/cruise-ships/seabourn-pursuit/1/_jcr_content/root/container/container_1985849092/container_copy/teaser_1203218169/image.coreimg.jpeg/1694207085164/video-pursuit-740x555.jpeg",
@@ -2139,7 +2139,7 @@
         ]
       },
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "deckPlan": {
         "file": "offbeat-media/3ef593dfb5f40135a580.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/6dddecc6-685f-4e51-a80d-ebd04f5784b2/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/2026_GM_DeckPlan_website.jpg?language=en",
@@ -2252,7 +2252,7 @@
     },
     "world-navigator": {
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "le-boreal": {
       "photo": {
@@ -2419,7 +2419,7 @@
         }
       ],
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "le-soleal": {
       "photo": {
@@ -2586,7 +2586,7 @@
         }
       ],
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "magellan-explorer": {
       "photo": {
@@ -2795,7 +2795,7 @@
         }
       ],
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "magellan-discoverer": {
       "photo": {
@@ -2850,7 +2850,7 @@
         }
       ],
       "cabins": {},
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     }
   },
   "voyages": {
@@ -4145,7 +4145,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "includes": [
         "航程期间船上住宿及航行服务",
         "船上全餐、点心及茶咖啡",
@@ -4267,7 +4267,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/d4791b007a85b0dcfaa5.jpg",
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_570_progressive/v2-gallery_media/media65ef0d59c93a5351318008.jpg",
@@ -13172,7 +13172,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c27-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
       "gallery": [
         {
@@ -13276,7 +13276,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c27-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -13337,7 +13337,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d27-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
       "gallery": [
         {
@@ -13441,7 +13441,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d27-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -13698,10 +13698,10 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c27-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c27-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -13990,9 +13990,9 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-27-st-helena-to-cape-verde",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-27-st-helena-to-cape-verde",
       "itineraryKind": "operator",
       "gallery": [],
@@ -14367,10 +14367,10 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c27-arctic-ocean-aberdeen-foula-jan-mayen-ice-edge-spitsbergen-birding",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c27-arctic-ocean-aberdeen-foula-jan-mayen-ice-edge-spitsbergen-birding",
       "cover": {
         "file": "offbeat-media/647bf51c15e2070fc04f.jpg",
@@ -14431,7 +14431,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d27-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "gallery": [
         {
@@ -14535,7 +14535,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d27-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "cover": {
         "file": "offbeat-media/647bf51c15e2070fc04f.jpg",
@@ -14765,7 +14765,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "gallery": [
         {
@@ -14869,7 +14869,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "cover": {
         "file": "offbeat-media/647bf51c15e2070fc04f.jpg",
@@ -15294,7 +15294,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02c27-arctic-ocean-northwest-iceland-pack-ice-grimsey-jan-mayen-ice-edge-spitsbergen",
       "gallery": [
         {
@@ -15310,7 +15310,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02c27-arctic-ocean-northwest-iceland-pack-ice-grimsey-jan-mayen-ice-edge-spitsbergen",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -15329,7 +15329,7 @@
     "PLA02D27": {
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02d27-22-days-extensive-arctic-ocean-northwest-iceland-spitsbergen-explorer",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_570_progressive/v2-gallery_media/media65ef0d8e1d889118929861.jpg",
@@ -19480,7 +19480,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla11-27-east-greenland-scoresby-sund-including-long-hikes",
       "gallery": [
         {
@@ -19509,7 +19509,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla11-27-east-greenland-scoresby-sund-including-long-hikes",
       "itineraryKind": "operator",
       "cover": {
@@ -19627,7 +19627,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl14-27-northeast-greenland-extreme-without-scoresby-sund-aurora-borealis-including-long-hikes",
       "gallery": [
         {
@@ -19681,7 +19681,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl14-27-northeast-greenland-extreme-without-scoresby-sund-aurora-borealis-including-long-hikes",
       "itineraryKind": "operator",
       "cover": {
@@ -19978,9 +19978,9 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-27-northeast-iceland-explorer-aurora-borealis-hike-sail-incl-bus-back-up",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-27-northeast-iceland-explorer-aurora-borealis-hike-sail-incl-bus-back-up",
       "itineraryKind": "operator",
       "gallery": [],
@@ -20461,9 +20461,9 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl22-27-antarctica-emperors-snow-hill-island-helicopters",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [
         {
           "label": "冲锋舟探险",
@@ -20957,9 +20957,9 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl24-27-antarctica-emperors-snow-hill-island-helicopters",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [
         {
           "label": "冲锋舟探险",
@@ -24370,7 +24370,7 @@
     "PLA32C28": {
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c28-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
         "source": "https://cdn.oceanwide-expeditions.com/media-dynamic/cache/widen_570_progressive/v2-gallery_media/media65ef0d8e1d889118929861.jpg",
@@ -24433,7 +24433,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d28-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
       "gallery": [
         {
@@ -24511,7 +24511,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d28-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -24967,10 +24967,10 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c28-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c28-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -25259,9 +25259,9 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-28-st-helena-to-cape-verde",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-28-st-helena-to-cape-verde",
       "itineraryKind": "operator",
       "gallery": [],
@@ -25650,10 +25650,10 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c28-12-days-across-the-arctic-ocean-fair-isle-jan-mayen-ice-edge-svalbard-birding-special",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c28-12-days-across-the-arctic-ocean-fair-isle-jan-mayen-ice-edge-svalbard-birding-special",
       "cover": {
         "file": "offbeat-media/647bf51c15e2070fc04f.jpg",
@@ -25708,7 +25708,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d28-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "gallery": [
         {
@@ -25812,7 +25812,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d28-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "cover": {
         "file": "offbeat-media/647bf51c15e2070fc04f.jpg",
@@ -25981,7 +25981,7 @@
       }
     },
     "OTL02C28": {
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c28-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "gallery": [
         {
@@ -26085,7 +26085,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c28-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "includes": [
         "航程期间船上住宿及航行服务",
@@ -26382,7 +26382,7 @@
       "itineraryKind": "operator"
     },
     "PLA01C28": {
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01c28-21-days-remote-islands-of-the-north-atlantic-the-netherlands-to-greenland",
       "gallery": [
         {
@@ -26434,7 +26434,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01c28-21-days-remote-islands-of-the-north-atlantic-the-netherlands-to-greenland",
       "includes": [
         "航程期间船上住宿及航行服务",
@@ -26579,9 +26579,9 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01-28-remote-islands-of-the-north-atlantic-the-netherlands-to-iceland",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [
         {
           "label": "海豹观察",
@@ -26940,7 +26940,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02-28-south-west-greenland-summer-soltice",
       "gallery": [
         {
@@ -26969,7 +26969,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02-28-south-west-greenland-summer-soltice",
       "itineraryKind": "operator",
       "cover": {
@@ -27873,7 +27873,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04c28-18-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
       "gallery": [
         {
@@ -27926,7 +27926,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04c28-18-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -27981,7 +27981,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04d28-25-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
       "gallery": [
         {
@@ -28134,7 +28134,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04d28-25-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
       "cover": {
         "file": "offbeat-media/cf1e5fef4928e6ede1ac.jpg",
@@ -28206,7 +28206,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04-28-south-greenland",
       "gallery": [
         {
@@ -28260,7 +28260,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04-28-south-greenland",
       "itineraryKind": "operator",
       "cover": {
@@ -31651,10 +31651,10 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr17-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr17-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "itineraryKind": "operator",
       "cover": {
@@ -31926,10 +31926,10 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr19-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr19-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "itineraryKind": "operator",
       "cover": {
@@ -31999,7 +31999,7 @@
           }
         ]
       },
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "gallery": [
         {
@@ -32028,7 +32028,7 @@
           "kind": "operator"
         }
       ],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "officialPage": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "itineraryKind": "operator",
       "cover": {
@@ -32324,7 +32324,7 @@
       "itineraryKind": "operator",
       "itinerarySource": "https://poseidonexpeditions.com/arctic/best-of-british-isles/352/",
       "officialPage": "https://poseidonexpeditions.com/arctic/best-of-british-isles/352/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": []
     },
     "POS-270520": {
@@ -32389,7 +32389,7 @@
       "itineraryKind": "operator",
       "itinerarySource": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/353/",
       "officialPage": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/353/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": []
     },
     "POS-354": {
@@ -32449,7 +32449,7 @@
       "itineraryKind": "operator",
       "itinerarySource": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/354/",
       "officialPage": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/354/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": []
     },
     "POS-355": {
@@ -36166,67 +36166,67 @@
     "POS-356": {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/356/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-357": {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/357/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-358": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/358/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-377": {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/377/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-360": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/360/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-361": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/361/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-362": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/362/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-363": {
       "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/363/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-364": {
       "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/364/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-380": {
       "source": "https://poseidonexpeditions.com/arctic/best-of-british-isles/380/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": []
     },
     "POS-381": {
       "source": "https://poseidonexpeditions.com/arctic/faroe-islands-cruise/381/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": []
     },
     "POS-383": {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/383/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-384": {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/384/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-385": {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/385/",
@@ -36369,37 +36369,37 @@
     "POS-386": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/386/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-387": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/387/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-388": {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/388/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-389": {
       "source": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/389/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": []
     },
     "POS-391": {
       "source": "https://poseidonexpeditions.com/arctic/disko-bay-birthplace-of-icebergs/391/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-392": {
       "source": "https://poseidonexpeditions.com/arctic/disko-bay-birthplace-of-icebergs/392/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "POS-393": {
       "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/393/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-atlas-2026-12-14-world-traveller-7-night-king-george-island-roundtrip-12-14-26": {
       "source": "https://www.newayer.com/trips/atlas-2026-12-14-world-traveller-7-night-king-george-island-roundtrip-12-14-26/",
@@ -38222,7 +38222,7 @@
     },
     "NY-aurora-2026-12-18-sylvia-earle-across-the-antarctic-circle": {
       "source": "https://www.newayer.com/trips/aurora-2026-12-18-sylvia-earle-across-the-antarctic-circle/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -38293,7 +38293,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/aurora-2026-12-18-sylvia-earle-across-the-antarctic-circle/",
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/1b3ff531fb8f57ae0822.jpg",
         "source": "https://www.aurora-expeditions.com:443/getContentAsset/a6eba591-4ced-411c-9d1b-f36fec65b5ac/8e265d97-ee24-47b6-a823-0d8b4ca7c908/Sylvia-Earle-gallery-image-1.jpg?language=en",
@@ -39581,7 +39581,7 @@
     "NY-atlas-2026-12-23-world-traveller-11-night-ushuaia-roundtrip-12-23-26": {
       "source": "https://www.newayer.com/trips/atlas-2026-12-23-world-traveller-11-night-ushuaia-roundtrip-12-23-26/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -39646,7 +39646,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2026-12-23-world-traveller-11-night-ushuaia-roundtrip-12-23-26/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-66exp-2026-12-27-seaventure-voyage-210": {
       "source": "https://www.newayer.com/trips/66exp-2026-12-27-seaventure-voyage-210/",
@@ -41140,7 +41140,7 @@
     "NY-swan-2027-01-04-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-04": {
       "source": "https://www.newayer.com/trips/swan-2027-01-04-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-04/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -41195,7 +41195,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-01-04-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-04/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-silversea-wi270106009": {
       "source": "https://www.newayer.com/trips/silversea-wi270106009/",
@@ -41618,7 +41618,7 @@
     "NY-66exp-2027-01-08-seaventure-voyage-213": {
       "source": "https://www.newayer.com/trips/66exp-2027-01-08-seaventure-voyage-213/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -41693,12 +41693,12 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/66exp-2027-01-08-seaventure-voyage-213/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-swan-2027-01-08-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-08": {
       "source": "https://www.newayer.com/trips/swan-2027-01-08-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-08/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -41753,7 +41753,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-01-08-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-08/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-seabourn-2027-01-10-seabourn-pursuit-p710": {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-10-seabourn-pursuit-p710/",
@@ -41979,7 +41979,7 @@
     },
     "NY-aurora-2027-01-13-douglas-mawson-antarctic-peninsula-fly-the-drake": {
       "source": "https://www.newayer.com/trips/aurora-2027-01-13-douglas-mawson-antarctic-peninsula-fly-the-drake/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -42035,7 +42035,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/aurora-2027-01-13-douglas-mawson-antarctic-peninsula-fly-the-drake/",
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/70157c416558afd04692.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/19d8a498-2ad8-4cb9-bd48-104e49113344/8e265d97-ee24-47b6-a823-0d8b4ca7c908/1200/The-Douglas-Mawson-Completing-Night-Sea-Trials.jpg?language=en",
@@ -42057,7 +42057,7 @@
     "NY-swan-2027-01-13-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-13": {
       "source": "https://www.newayer.com/trips/swan-2027-01-13-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-13/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -42112,7 +42112,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-01-13-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-13/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-quark-2027-01-15-ocean-explorer-antarctic-express-cruise-south-fly-north": {
       "source": "https://www.newayer.com/trips/quark-2027-01-15-ocean-explorer-antarctic-express-cruise-south-fly-north/",
@@ -42694,7 +42694,7 @@
     },
     "NY-swan-2027-01-17-sh-diana-expedition-to-antarctica-weddell-sea-cruise-2027-01-17": {
       "source": "https://www.newayer.com/trips/swan-2027-01-17-sh-diana-expedition-to-antarctica-weddell-sea-cruise-2027-01-17/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -42760,7 +42760,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-01-17-sh-diana-expedition-to-antarctica-weddell-sea-cruise-2027-01-17/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-seabourn-2027-01-19-seabourn-venture-v711": {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-19-seabourn-venture-v711/",
@@ -42977,7 +42977,7 @@
     "NY-atlas-2027-01-21-world-traveller-11-night-ushuaia-roundtrip-1-21-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-01-21-world-traveller-11-night-ushuaia-roundtrip-1-21-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -43042,7 +43042,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-01-21-world-traveller-11-night-ushuaia-roundtrip-1-21-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-seabourn-2027-01-22-seabourn-pursuit-p711": {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-22-seabourn-pursuit-p711/",
@@ -43258,7 +43258,7 @@
     },
     "NY-swan-2027-01-22-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-01-22": {
       "source": "https://www.newayer.com/trips/swan-2027-01-22-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-01-22/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -43324,11 +43324,11 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-01-22-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-01-22/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-swan-2027-01-23-sh-minerva-expedition-to-antarctica-weddell-sea-cruise-2027-01-23": {
       "source": "https://www.newayer.com/trips/swan-2027-01-23-sh-minerva-expedition-to-antarctica-weddell-sea-cruise-2027-01-23/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -43394,7 +43394,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-01-23-sh-minerva-expedition-to-antarctica-weddell-sea-cruise-2027-01-23/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-silversea-wi270124009": {
       "source": "https://www.newayer.com/trips/silversea-wi270124009/",
@@ -43594,7 +43594,7 @@
     },
     "NY-ponant-2027-01-25-le-sol-al-oceania-scott-shackleton-s-antarctic-ross-sea-expedition-so250127-9": {
       "source": "https://www.newayer.com/trips/ponant-2027-01-25-le-sol-al-oceania-scott-shackleton-s-antarctic-ross-sea-expedition-so250127-9/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -43710,7 +43710,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/ponant-2027-01-25-le-sol-al-oceania-scott-shackleton-s-antarctic-ross-sea-expedition-so250127-9/",
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/8e751f50733aecd83216.jpg",
         "source": "https://mycreativehub.ponant.com/transform/b94846f0-afb8-43c1-84a4-6c56b5f86820/IMG_5293Soleal?io=transform%3Afill%2Cwidth%3A768%2Cheight%3A432&focuspoint=0.5%2C0.5&format=webp",
@@ -43954,7 +43954,7 @@
     "NY-atlas-2027-02-01-world-traveller-9-night-ushuaia-roundtrip-2-1-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-02-01-world-traveller-9-night-ushuaia-roundtrip-2-1-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -44009,7 +44009,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-02-01-world-traveller-9-night-ushuaia-roundtrip-2-1-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-seabourn-2027-02-01-seabourn-pursuit-p714": {
       "source": "https://www.newayer.com/trips/seabourn-2027-02-01-seabourn-pursuit-p714/",
@@ -44799,7 +44799,7 @@
     "NY-atlas-2027-02-05-world-navigator-9-night-ushuaia-roundtrip-2-5-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-02-05-world-navigator-9-night-ushuaia-roundtrip-2-5-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -44854,7 +44854,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-02-05-world-navigator-9-night-ushuaia-roundtrip-2-5-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-aurora-2027-02-07-greg-mortimer-antarctica-complete": {
       "source": "https://www.newayer.com/trips/aurora-2027-02-07-greg-mortimer-antarctica-complete/",
@@ -45162,7 +45162,7 @@
     "NY-atlas-2027-02-10-world-traveller-9-night-ushuaia-roundtrip-2-10-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-02-10-world-traveller-9-night-ushuaia-roundtrip-2-10-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -45217,7 +45217,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-02-10-world-traveller-9-night-ushuaia-roundtrip-2-10-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-quark-2027-02-11-world-voyager-antarctic-express-fly-the-drake": {
       "source": "https://www.newayer.com/trips/quark-2027-02-11-world-voyager-antarctic-express-fly-the-drake/",
@@ -45784,7 +45784,7 @@
     },
     "NY-swan-2027-02-11-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-02-11": {
       "source": "https://www.newayer.com/trips/swan-2027-02-11-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-02-11/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -45850,7 +45850,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-02-11-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-02-11/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-silversea-e4270212015": {
       "source": "https://www.newayer.com/trips/silversea-e4270212015/",
@@ -46088,7 +46088,7 @@
     },
     "NY-aurora-2027-02-13-sylvia-earle-across-the-antarctic-circle": {
       "source": "https://www.newayer.com/trips/aurora-2027-02-13-sylvia-earle-across-the-antarctic-circle/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -46159,7 +46159,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/aurora-2027-02-13-sylvia-earle-across-the-antarctic-circle/",
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/1b3ff531fb8f57ae0822.jpg",
         "source": "https://www.aurora-expeditions.com:443/getContentAsset/a6eba591-4ced-411c-9d1b-f36fec65b5ac/8e265d97-ee24-47b6-a823-0d8b4ca7c908/Sylvia-Earle-gallery-image-1.jpg?language=en",
@@ -46185,7 +46185,7 @@
     "NY-atlas-2027-02-14-world-navigator-11-night-ushuaia-roundtrip-2-14-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-02-14-world-navigator-11-night-ushuaia-roundtrip-2-14-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -46250,7 +46250,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-02-14-world-navigator-11-night-ushuaia-roundtrip-2-14-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-ponant-2027-02-14-le-bor-al-antarctica-the-great-austral-loop-bo150227-9": {
       "source": "https://www.newayer.com/trips/ponant-2027-02-14-le-bor-al-antarctica-the-great-austral-loop-bo150227-9/",
@@ -46507,7 +46507,7 @@
     "NY-swan-2027-02-15-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-02-15": {
       "source": "https://www.newayer.com/trips/swan-2027-02-15-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-02-15/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -46562,7 +46562,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/swan-2027-02-15-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-02-15/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-quark-2027-02-16-world-voyager-antarctic-express-fly-the-drake": {
       "source": "https://www.newayer.com/trips/quark-2027-02-16-world-voyager-antarctic-express-fly-the-drake/",
@@ -47195,7 +47195,7 @@
     "NY-atlas-2027-02-19-world-traveller-11-night-ushuaia-roundtrip-2-19-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-02-19-world-traveller-11-night-ushuaia-roundtrip-2-19-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -47260,7 +47260,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-02-19-world-traveller-11-night-ushuaia-roundtrip-2-19-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-seabourn-2027-02-20-seabourn-venture-v719": {
       "source": "https://www.newayer.com/trips/seabourn-2027-02-20-seabourn-venture-v719/",
@@ -48040,7 +48040,7 @@
     "NY-66exp-2027-02-22-seaventure-voyage-214": {
       "source": "https://www.newayer.com/trips/66exp-2027-02-22-seaventure-voyage-214/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -48115,12 +48115,12 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/66exp-2027-02-22-seaventure-voyage-214/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-atlas-2027-02-25-world-navigator-11-night-ushuaia-roundtrip-2-25-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-02-25-world-navigator-11-night-ushuaia-roundtrip-2-25-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -48185,7 +48185,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-02-25-world-navigator-11-night-ushuaia-roundtrip-2-25-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-aurora-2027-02-27-douglas-mawson-spirit-of-antarctica": {
       "source": "https://www.newayer.com/trips/aurora-2027-02-27-douglas-mawson-spirit-of-antarctica/",
@@ -48662,7 +48662,7 @@
     },
     "NY-aurora-2027-02-28-greg-mortimer-across-the-antarctic-circle": {
       "source": "https://www.newayer.com/trips/aurora-2027-02-28-greg-mortimer-across-the-antarctic-circle/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -48733,7 +48733,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/aurora-2027-02-28-greg-mortimer-across-the-antarctic-circle/",
-      "checked": "2026-12-15T12:48:03.402205+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00",
       "cover": {
         "file": "offbeat-media/a8cefc168f1e83236336.jpg",
         "source": "https://www.aurora-expeditions.com/getContentAsset/65dba5fe-11a4-4911-ac3e-816d2e877db6/8e265d97-ee24-47b6-a823-0d8b4ca7c908/500/ANC-Hero-2019.jpg?language=en",
@@ -48947,13 +48947,13 @@
     "NY-66exp-2027-03-06-seaventure-voyage-227": {
       "source": "https://www.newayer.com/trips/66exp-2027-03-06-seaventure-voyage-227/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-atlas-2027-03-08-world-navigator-11-night-ushuaia-roundtrip-3-8-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-03-08-world-navigator-11-night-ushuaia-roundtrip-3-8-27/",
       "gallery": [],
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "itinerary": [
         {
           "startDay": 1,
@@ -49018,7 +49018,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-03-08-world-navigator-11-night-ushuaia-roundtrip-3-8-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-silversea-wi270310009": {
       "source": "https://www.newayer.com/trips/silversea-wi270310009/",
@@ -49218,7 +49218,7 @@
     },
     "NY-atlas-2027-03-13-world-traveller-16-night-ushuaia-to-buenos-aires-3-13-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-03-13-world-traveller-16-night-ushuaia-to-buenos-aires-3-13-27/",
-      "attempted": "2026-12-15T12:48:03.402205+00:00",
+      "attempted": "2026-12-16T07:01:06.029677+00:00",
       "gallery": [],
       "itinerary": [
         {
@@ -49309,7 +49309,7 @@
       ],
       "itineraryKind": "agency-reference",
       "itinerarySource": "https://www.newayer.com/trips/atlas-2027-03-13-world-traveller-16-night-ushuaia-to-buenos-aires-3-13-27/",
-      "checked": "2026-12-15T12:48:03.402205+00:00"
+      "checked": "2026-12-16T07:01:06.029677+00:00"
     },
     "NY-atlas-2027-03-19-world-navigator-9-night-ushuaia-roundtrip-3-19-27": {
       "source": "https://www.newayer.com/trips/atlas-2027-03-19-world-navigator-9-night-ushuaia-roundtrip-3-19-27/",
@@ -54637,11 +54637,11 @@
     }
   },
   "coverage": {
-    "active": 295,
-    "cover": 251,
-    "gallery4": 227,
-    "itinerary": 254,
-    "officialItinerary": 145,
+    "active": 294,
+    "cover": 250,
+    "gallery4": 226,
+    "itinerary": 253,
+    "officialItinerary": 144,
     "agencyItinerary": 107,
     "missing": [
       {
