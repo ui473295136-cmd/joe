@@ -78,10 +78,10 @@ a{color:inherit}button,input{font:inherit}.wrap{width:min(1120px,calc(100% - 44p
 <footer class="footer">TOKYO · FEBRUARY 2027<br>旅行信息为行前规划参考；交通时刻、开放时间、活动与价格以出行日官方公告为准。</footer>
 </main>
 <script>
-const KEY='tokyo-2027-apple-v2';
+const KEY='tokyo-2027-apple-v3';
 const editables=()=>[...document.querySelectorAll('.editable, .timeline span, .tips')];
-function snapshot(){return {texts:editables().map(e=>e.innerText),costs:[...document.querySelectorAll('[data-cost]')].map(e=>e.value),checks:[...document.querySelectorAll('#checks input')].map(e=>e.checked)}}
-function apply(s){if(!s)return;(s.texts||[]).forEach((v,i)=>{if(editables()[i])editables()[i].innerText=v});(s.costs||[]).forEach((v,i)=>{let e=document.querySelectorAll('[data-cost]')[i];if(e)e.value=v});(s.checks||[]).forEach((v,i)=>{let e=document.querySelectorAll('#checks input')[i];if(e)e.checked=!!v});calc()}
+function snapshot(){return {version:3,texts:editables().map(e=>e.innerText),costs:[...document.querySelectorAll('[data-cost]')].map(e=>e.value),checks:[...document.querySelectorAll('#checks input')].map(e=>e.checked)}}
+function apply(s){if(!s||s.version!==3)return;(s.texts||[]).forEach((v,i)=>{if(editables()[i])editables()[i].innerText=v});(s.costs||[]).forEach((v,i)=>{let e=document.querySelectorAll('[data-cost]')[i];if(e)e.value=v});(s.checks||[]).forEach((v,i)=>{let e=document.querySelectorAll('#checks input')[i];if(e)e.checked=!!v});calc()}
 function calc(){let vals=[...document.querySelectorAll('[data-cost]')].map(e=>Number(e.value)||0);let sum=vals.reduce((a,b)=>a+b,0);document.getElementById('total').innerText='¥'+sum.toLocaleString('zh-CN');document.getElementById('remaining').innerText='¥'+(sum-12900).toLocaleString('zh-CN')}
 document.getElementById('editBtn').onclick=()=>{let on=editables()[0]?.contentEditable!=='true';editables().forEach(e=>e.contentEditable=on?'true':'false');document.getElementById('editBtn').innerText=on?'完成编辑':'编辑行程'};
 document.getElementById('saveBtn').onclick=()=>{localStorage.setItem(KEY,JSON.stringify(snapshot()));editables().forEach(e=>e.contentEditable='false');document.getElementById('editBtn').innerText='编辑行程';alert('已保存到当前设备。若要分享给同行人，请重新生成共享链接。')};
