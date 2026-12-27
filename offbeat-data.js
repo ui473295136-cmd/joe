@@ -1,5 +1,5 @@
 window.OFFBEAT_DATA = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "contact": {
     "wechat": "",
     "name": "清风",
@@ -317,10 +317,10 @@ window.OFFBEAT_DATA = {
           "occupancy": 4,
           "price": 9650,
           "originalPrice": null,
-          "status": "候补",
+          "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -331,8 +331,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -343,8 +343,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -355,8 +355,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -367,8 +367,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -379,8 +379,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -391,8 +391,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -403,14 +403,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -899,6 +899,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            },
+            {
+              "id": "c6",
+              "price": 15250
+            },
+            {
+              "id": "c7",
+              "price": 17500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -976,8 +1013,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -989,8 +1026,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -1002,8 +1039,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -1015,8 +1052,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "12–14㎡"
         },
         {
@@ -1028,8 +1065,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–21㎡"
         },
         {
@@ -1041,8 +1078,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "20–21㎡"
         },
         {
@@ -1054,8 +1091,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–20㎡"
         },
         {
@@ -1067,15 +1104,15 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "27㎡"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds26-27-antarctica-discovery-and-learning-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -1564,6 +1601,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            },
+            {
+              "id": "c6",
+              "price": 15250
+            },
+            {
+              "id": "c7",
+              "price": 17500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -1645,8 +1719,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -1658,8 +1732,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -1671,8 +1745,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -1684,8 +1758,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "12–14㎡"
         },
         {
@@ -1697,8 +1771,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–21㎡"
         },
         {
@@ -1710,8 +1784,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "20–21㎡"
         },
         {
@@ -1723,8 +1797,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–20㎡"
         },
         {
@@ -1736,15 +1810,15 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "27㎡"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-27-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -2233,6 +2307,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17400
+            },
+            {
+              "id": "c1",
+              "price": 19500
+            },
+            {
+              "id": "c2",
+              "price": 21450
+            },
+            {
+              "id": "c3",
+              "price": 22300
+            },
+            {
+              "id": "c4",
+              "price": 24500
+            },
+            {
+              "id": "c5",
+              "price": 25900
+            },
+            {
+              "id": "c6",
+              "price": 27500
+            },
+            {
+              "id": "c7",
+              "price": 31500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -2313,8 +2424,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -2325,8 +2436,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -2337,8 +2448,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -2349,8 +2460,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -2361,8 +2472,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -2373,8 +2484,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -2385,8 +2496,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -2397,14 +2508,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-27-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -2893,6 +3004,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17050
+            },
+            {
+              "id": "c1",
+              "price": 19450
+            },
+            {
+              "id": "c2",
+              "price": 21250
+            },
+            {
+              "id": "c3",
+              "price": 22300
+            },
+            {
+              "id": "c4",
+              "price": 24450
+            },
+            {
+              "id": "c5",
+              "price": 25600
+            },
+            {
+              "id": "c6",
+              "price": 26900
+            },
+            {
+              "id": "c7",
+              "price": 31050
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -2968,8 +3116,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位 / 2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -2980,8 +3128,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -2992,8 +3140,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -3004,8 +3152,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -3016,8 +3164,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -3028,8 +3176,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -3040,8 +3188,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -3052,14 +3200,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -3548,6 +3696,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9200
+            },
+            {
+              "id": "c1",
+              "price": 10300
+            },
+            {
+              "id": "c2",
+              "price": 11300
+            },
+            {
+              "id": "c3",
+              "price": 11750
+            },
+            {
+              "id": "c4",
+              "price": 12950
+            },
+            {
+              "id": "c5",
+              "price": 13650
+            },
+            {
+              "id": "c6",
+              "price": 14450
+            },
+            {
+              "id": "c7",
+              "price": 16650
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -3625,8 +3810,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -3638,8 +3823,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -3651,8 +3836,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -3664,8 +3849,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "12–14㎡"
         },
         {
@@ -3677,8 +3862,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–21㎡"
         },
         {
@@ -3690,8 +3875,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "20–21㎡"
         },
         {
@@ -3703,8 +3888,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–20㎡"
         },
         {
@@ -3716,15 +3901,15 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "27㎡"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -4213,6 +4398,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7800
+            },
+            {
+              "id": "c1",
+              "price": 8850
+            },
+            {
+              "id": "c2",
+              "price": 9650
+            },
+            {
+              "id": "c3",
+              "price": 10100
+            },
+            {
+              "id": "c4",
+              "price": 11150
+            },
+            {
+              "id": "c5",
+              "price": 11700
+            },
+            {
+              "id": "c6",
+              "price": 12200
+            },
+            {
+              "id": "c7",
+              "price": 14150
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -4296,8 +4518,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -4309,8 +4531,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -4322,8 +4544,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -4335,8 +4557,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "12–14㎡"
         },
         {
@@ -4348,8 +4570,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–21㎡"
         },
         {
@@ -4361,8 +4583,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "20–21㎡"
         },
         {
@@ -4374,8 +4596,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–20㎡"
         },
         {
@@ -4387,15 +4609,15 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "27㎡"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -4884,6 +5106,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3300
+            },
+            {
+              "id": "c1",
+              "price": 3900
+            },
+            {
+              "id": "c2",
+              "price": 4700
+            },
+            {
+              "id": "c3",
+              "price": 4950
+            },
+            {
+              "id": "c4",
+              "price": 5350
+            },
+            {
+              "id": "c5",
+              "price": 5950
+            },
+            {
+              "id": "c6",
+              "price": 7700
+            },
+            {
+              "id": "c7",
+              "price": 8700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -4959,8 +5218,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 8100,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -4971,8 +5230,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9850,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -4983,8 +5242,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11350,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -4995,8 +5254,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12150,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -5007,8 +5266,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13050,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -5019,8 +5278,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14650,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -5031,8 +5290,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17600,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -5043,14 +5302,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -5539,6 +5798,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6480
+            },
+            {
+              "id": "c1",
+              "price": 7880
+            },
+            {
+              "id": "c2",
+              "price": 9080
+            },
+            {
+              "id": "c3",
+              "price": 9720
+            },
+            {
+              "id": "c4",
+              "price": 10440
+            },
+            {
+              "id": "c5",
+              "price": 11720
+            },
+            {
+              "id": "c6",
+              "price": 14080
+            },
+            {
+              "id": "c7",
+              "price": 15560
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -5612,8 +5908,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -5624,8 +5920,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -5636,8 +5932,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -5648,8 +5944,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -5660,8 +5956,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -5672,8 +5968,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -5684,8 +5980,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -5696,14 +5992,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -6192,6 +6488,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            },
+            {
+              "id": "c6",
+              "price": 9900
+            },
+            {
+              "id": "c7",
+              "price": 10750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -6265,8 +6598,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个女性拼房床位 / 3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -6277,8 +6610,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -6289,8 +6622,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -6301,8 +6634,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -6313,8 +6646,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -6325,8 +6658,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -6337,8 +6670,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -6349,14 +6682,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -6845,6 +7178,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            },
+            {
+              "id": "c6",
+              "price": 9900
+            },
+            {
+              "id": "c7",
+              "price": 10750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -6918,8 +7288,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -6930,8 +7300,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -6942,8 +7312,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -6954,8 +7324,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -6966,8 +7336,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -6978,8 +7348,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -6990,8 +7360,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -7002,14 +7372,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -7498,6 +7868,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            },
+            {
+              "id": "c6",
+              "price": 9900
+            },
+            {
+              "id": "c7",
+              "price": 10750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -7573,8 +7980,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -7585,8 +7992,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -7597,8 +8004,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -7609,8 +8016,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -7621,8 +8028,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -7633,8 +8040,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -7645,8 +8052,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -7657,14 +8064,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -8153,6 +8560,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            },
+            {
+              "id": "c6",
+              "price": 13600
+            },
+            {
+              "id": "c7",
+              "price": 14685
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -8229,8 +8673,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -8242,8 +8686,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -8255,8 +8699,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "13–16㎡"
         },
         {
@@ -8268,8 +8712,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "12–14㎡"
         },
         {
@@ -8281,8 +8725,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–21㎡"
         },
         {
@@ -8294,8 +8738,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "20–21㎡"
         },
         {
@@ -8307,8 +8751,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "19–20㎡"
         },
         {
@@ -8320,15 +8764,15 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "27㎡"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -8817,6 +9261,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            },
+            {
+              "id": "c6",
+              "price": 13600
+            },
+            {
+              "id": "c7",
+              "price": 14685
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -8894,8 +9375,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -8906,8 +9387,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -8918,8 +9399,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -8930,8 +9411,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -8942,8 +9423,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -8954,8 +9435,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -8966,8 +9447,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -8978,14 +9459,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -9474,6 +9955,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8950
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 12550
+            },
+            {
+              "id": "c3",
+              "price": 13800
+            },
+            {
+              "id": "c4",
+              "price": 14700
+            },
+            {
+              "id": "c5",
+              "price": 16250
+            },
+            {
+              "id": "c6",
+              "price": 18600
+            },
+            {
+              "id": "c7",
+              "price": 20050
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -9551,8 +10069,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位 / 4个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -9563,8 +10081,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -9575,8 +10093,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -9587,8 +10105,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -9599,8 +10117,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -9611,8 +10129,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -9623,8 +10141,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -9635,14 +10153,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-27-falkland-islands-south-georgia-antarctic-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -10131,6 +10649,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 16150
+            },
+            {
+              "id": "c1",
+              "price": 18200
+            },
+            {
+              "id": "c2",
+              "price": 19850
+            },
+            {
+              "id": "c3",
+              "price": 20750
+            },
+            {
+              "id": "c4",
+              "price": 22950
+            },
+            {
+              "id": "c5",
+              "price": 23950
+            },
+            {
+              "id": "c6",
+              "price": 25350
+            },
+            {
+              "id": "c7",
+              "price": 28900
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -10204,8 +10759,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -10216,8 +10771,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -10228,8 +10783,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -10240,8 +10795,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -10252,8 +10807,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -10264,8 +10819,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -10276,8 +10831,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -10288,14 +10843,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds22-27-basecamp",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -10784,6 +11339,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11100
+            },
+            {
+              "id": "c1",
+              "price": 12500
+            },
+            {
+              "id": "c2",
+              "price": 13650
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15800
+            },
+            {
+              "id": "c5",
+              "price": 16400
+            },
+            {
+              "id": "c6",
+              "price": 17450
+            },
+            {
+              "id": "c7",
+              "price": 19600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -10857,8 +11449,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位 / 2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -10869,8 +11461,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -10881,8 +11473,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -10893,8 +11485,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -10905,8 +11497,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -10917,8 +11509,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -10929,8 +11521,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -10941,14 +11533,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds23-27-basecamp",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -11437,6 +12029,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11100
+            },
+            {
+              "id": "c1",
+              "price": 12500
+            },
+            {
+              "id": "c2",
+              "price": 13650
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15800
+            },
+            {
+              "id": "c5",
+              "price": 16400
+            },
+            {
+              "id": "c6",
+              "price": 17450
+            },
+            {
+              "id": "c7",
+              "price": 19600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -11510,8 +12139,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -11522,8 +12151,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -11534,8 +12163,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -11546,8 +12175,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -11558,8 +12187,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -11570,8 +12199,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -11582,8 +12211,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -11594,14 +12223,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds24-27-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -12090,6 +12719,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            },
+            {
+              "id": "c6",
+              "price": 16600
+            },
+            {
+              "id": "c7",
+              "price": 19100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -12167,8 +12833,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -12179,8 +12845,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -12191,8 +12857,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -12203,8 +12869,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -12215,8 +12881,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -12227,8 +12893,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -12239,8 +12905,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -12251,14 +12917,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -12747,6 +13413,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18200
+            },
+            {
+              "id": "c1",
+              "price": 20650
+            },
+            {
+              "id": "c2",
+              "price": 22500
+            },
+            {
+              "id": "c3",
+              "price": 23400
+            },
+            {
+              "id": "c4",
+              "price": 25900
+            },
+            {
+              "id": "c5",
+              "price": 27100
+            },
+            {
+              "id": "c6",
+              "price": 28800
+            },
+            {
+              "id": "c7",
+              "price": 33050
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -12820,8 +13523,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -12832,8 +13535,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -12844,8 +13547,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -12856,8 +13559,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -12868,8 +13571,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -12880,8 +13583,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -12892,8 +13595,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -12904,14 +13607,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds28-28-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -13400,6 +14103,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            },
+            {
+              "id": "c6",
+              "price": 16600
+            },
+            {
+              "id": "c7",
+              "price": 19100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -13479,8 +14219,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -13491,8 +14231,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -13503,8 +14243,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -13515,8 +14255,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -13527,8 +14267,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -13539,8 +14279,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -13551,8 +14291,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -13563,14 +14303,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-28-falkland-islands-south-georgia-elephant-island-antarctica-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -14059,6 +14799,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 20100
+            },
+            {
+              "id": "c1",
+              "price": 22500
+            },
+            {
+              "id": "c2",
+              "price": 24600
+            },
+            {
+              "id": "c3",
+              "price": 25700
+            },
+            {
+              "id": "c4",
+              "price": 28650
+            },
+            {
+              "id": "c5",
+              "price": 29850
+            },
+            {
+              "id": "c6",
+              "price": 31750
+            },
+            {
+              "id": "c7",
+              "price": 36350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -14134,8 +14911,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -14146,8 +14923,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -14158,8 +14935,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -14170,8 +14947,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -14182,8 +14959,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -14194,8 +14971,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -14206,8 +14983,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -14218,14 +14995,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-28-antarctica-whale-watching",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -14714,6 +15491,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            },
+            {
+              "id": "c6",
+              "price": 14400
+            },
+            {
+              "id": "c7",
+              "price": 16500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -14789,8 +15603,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -14801,8 +15615,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -14813,8 +15627,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -14825,8 +15639,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -14837,8 +15651,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -14849,8 +15663,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -14861,8 +15675,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -14873,14 +15687,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-28-antarctica-whale-watching",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -15369,6 +16183,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            },
+            {
+              "id": "c6",
+              "price": 14400
+            },
+            {
+              "id": "c7",
+              "price": 16500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -15444,8 +16295,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -15456,8 +16307,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -15468,8 +16319,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -15480,8 +16331,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -15492,8 +16343,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -15504,8 +16355,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -15516,8 +16367,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -15528,14 +16379,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds01-28-north-spitsbergen-explorer-polar-bears-pack-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -16024,6 +16875,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -16099,8 +16987,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -16111,8 +16999,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -16123,8 +17011,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -16135,8 +17023,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -16147,8 +17035,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -16159,8 +17047,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -16171,8 +17059,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -16183,14 +17071,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds02-28-north-spitsbergen-explorer-polar-bears-pack-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -16679,6 +17567,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -16752,8 +17677,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -16764,8 +17689,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -16776,8 +17701,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -16788,8 +17713,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -16800,8 +17725,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -16812,8 +17737,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -16824,8 +17749,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -16836,14 +17761,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds03-28-north-spitsbergen-explorer-the-best-of-the-high-arctic",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -17332,6 +18257,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -17405,8 +18367,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -17417,8 +18379,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -17429,8 +18391,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -17441,8 +18403,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -17453,8 +18415,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -17465,8 +18427,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -17477,8 +18439,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -17489,14 +18451,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds04-28-north-spitsbergen-explorer-the-best-of-the-high-arctic-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -17985,6 +18947,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -18058,8 +19057,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -18070,8 +19069,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -18082,8 +19081,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -18094,8 +19093,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -18106,8 +19105,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -18118,8 +19117,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -18130,8 +19129,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -18142,14 +19141,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds05-28-north-spitsbergen-explorer-the-best-of-the-high-arctic-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -18638,6 +19637,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -18711,8 +19747,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -18723,8 +19759,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -18735,8 +19771,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -18747,8 +19783,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -18759,8 +19795,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -18771,8 +19807,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -18783,8 +19819,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -18795,14 +19831,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds06-28-north-spitsbergen-explorer-the-best-of-the-high-arctic",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -19291,6 +20327,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 5700
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            },
+            {
+              "id": "c6",
+              "price": 9550
+            },
+            {
+              "id": "c7",
+              "price": 10300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -19366,8 +20439,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -19378,8 +20451,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -19390,8 +20463,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -19402,8 +20475,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -19414,8 +20487,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -19426,8 +20499,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -19438,8 +20511,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -19450,14 +20523,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds07-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -19946,6 +21019,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -20021,8 +21131,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -20033,8 +21143,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -20045,8 +21155,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -20057,8 +21167,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -20069,8 +21179,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -20081,8 +21191,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -20093,8 +21203,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -20105,14 +21215,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds08-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -20601,6 +21711,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -20676,8 +21823,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -20688,8 +21835,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -20700,8 +21847,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -20712,8 +21859,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -20724,8 +21871,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -20736,8 +21883,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -20748,8 +21895,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -20760,14 +21907,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -21256,6 +22403,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -21331,8 +22515,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -21343,8 +22527,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -21355,8 +22539,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -21367,8 +22551,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -21379,8 +22563,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -21391,8 +22575,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -21403,8 +22587,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -21415,14 +22599,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds10-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -21911,6 +23095,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -21988,8 +23209,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -22000,8 +23221,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -22012,8 +23233,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -22024,8 +23245,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -22036,8 +23257,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -22048,8 +23269,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -22060,8 +23281,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -22072,14 +23293,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds11-28-spitsbergen-northeast-greenland-with-scoresby-sund",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -22568,6 +23789,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -22645,8 +23903,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -22657,8 +23915,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -22669,8 +23927,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -22681,8 +23939,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -22693,8 +23951,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -22705,8 +23963,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -22717,8 +23975,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -22729,14 +23987,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds12-28-iceland-northeast-greenland-with-scoresby-sund",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -23225,6 +24483,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -23302,8 +24597,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -23314,8 +24609,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -23326,8 +24621,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -23338,8 +24633,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -23350,8 +24645,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -23362,8 +24657,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -23374,8 +24669,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -23386,14 +24681,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds13-28-spitsbergen-northeast-greenland-with-scoresby-sund",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -23882,6 +25177,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -23959,8 +25291,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -23971,8 +25303,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -23983,8 +25315,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -23995,8 +25327,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -24007,8 +25339,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -24019,8 +25351,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -24031,8 +25363,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -24043,14 +25375,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds14-28-northeast-greenland-extreme-iceland-to-svalbard",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -24539,6 +25871,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            },
+            {
+              "id": "c6",
+              "price": 18550
+            },
+            {
+              "id": "c7",
+              "price": 19950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -24612,8 +25981,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -24624,8 +25993,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -24636,8 +26005,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -24648,8 +26017,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -24660,8 +26029,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -24672,8 +26041,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -24684,8 +26053,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -24696,14 +26065,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/hds15-28-north-svalbard-extreme-quest-for-the-farthest-north",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -25226,6 +26595,43 @@ window.OFFBEAT_DATA = {
               "price": 15650
             }
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            },
+            {
+              "id": "c6",
+              "price": 14500
+            },
+            {
+              "id": "c7",
+              "price": 15650
+            }
+          ]
         }
       ]
     },
@@ -25263,8 +26669,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -25275,8 +26681,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -25287,8 +26693,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -25299,8 +26705,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -25311,8 +26717,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -25323,8 +26729,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -25335,8 +26741,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20550,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -25347,14 +26753,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 23500,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds21-28-beyond-cape-horn-chilean-patagonia-diego-ramirez-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -25695,6 +27101,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13050
+            },
+            {
+              "id": "c1",
+              "price": 14700
+            },
+            {
+              "id": "c2",
+              "price": 14350
+            },
+            {
+              "id": "c3",
+              "price": 15000
+            },
+            {
+              "id": "c4",
+              "price": 18650
+            },
+            {
+              "id": "c5",
+              "price": 17450
+            },
+            {
+              "id": "c6",
+              "price": 18500
+            },
+            {
+              "id": "c7",
+              "price": 21150
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -25768,8 +27211,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -25780,8 +27223,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -25792,8 +27235,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -25804,8 +27247,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -25816,8 +27259,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -25828,8 +27271,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -25840,8 +27283,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -25852,14 +27295,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds22-28-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -26200,6 +27643,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 12600
+            },
+            {
+              "id": "c2",
+              "price": 13800
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 16600
+            },
+            {
+              "id": "c6",
+              "price": 17600
+            },
+            {
+              "id": "c7",
+              "price": 20200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -26273,8 +27753,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -26285,8 +27765,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -26297,8 +27777,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13800,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -26309,8 +27789,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -26321,8 +27801,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -26333,8 +27813,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -26345,8 +27825,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -26357,14 +27837,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20200,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds23-28-antarctica-discovery-learning-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -26705,6 +28185,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 12600
+            },
+            {
+              "id": "c2",
+              "price": 12400
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 14950
+            },
+            {
+              "id": "c6",
+              "price": 15850
+            },
+            {
+              "id": "c7",
+              "price": 18200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -26778,8 +28295,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -26790,8 +28307,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -26802,8 +28319,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13800,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -26814,8 +28331,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -26826,8 +28343,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -26838,8 +28355,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -26850,8 +28367,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -26862,14 +28379,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20200,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds24-28-antarctica-discovery-learning-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -27210,6 +28727,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 12600
+            },
+            {
+              "id": "c2",
+              "price": 12400
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 14950
+            },
+            {
+              "id": "c6",
+              "price": 15850
+            },
+            {
+              "id": "c7",
+              "price": 18200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -27285,8 +28839,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -27297,8 +28851,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -27309,8 +28863,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -27321,8 +28875,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -27333,8 +28887,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -27345,8 +28899,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -27357,8 +28911,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -27369,14 +28923,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds28-29-antarctica-beyond-the-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -27751,6 +29305,43 @@ window.OFFBEAT_DATA = {
               "price": 24300
             }
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13400
+            },
+            {
+              "id": "c1",
+              "price": 15100
+            },
+            {
+              "id": "c2",
+              "price": 16500
+            },
+            {
+              "id": "c3",
+              "price": 17150
+            },
+            {
+              "id": "c4",
+              "price": 19100
+            },
+            {
+              "id": "c5",
+              "price": 19950
+            },
+            {
+              "id": "c6",
+              "price": 21150
+            },
+            {
+              "id": "c7",
+              "price": 24300
+            }
+          ]
         }
       ]
     },
@@ -27790,8 +29381,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -27802,8 +29393,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -27814,8 +29405,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -27826,8 +29417,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -27838,8 +29429,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -27850,8 +29441,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -27862,8 +29453,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -27874,14 +29465,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds29-29-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -28000,6 +29591,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 11968
+            },
+            {
+              "id": "c2",
+              "price": 13076
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 16600
+            },
+            {
+              "id": "c6",
+              "price": 17600
+            },
+            {
+              "id": "c7",
+              "price": 20200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -28077,8 +29705,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -28089,8 +29717,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -28101,8 +29729,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 26050,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -28113,8 +29741,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 27200,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -28125,8 +29753,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -28137,8 +29765,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 31650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -28149,8 +29777,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 33650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -28161,14 +29789,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 38550,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-29-falkand-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -28509,6 +30137,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 21300
+            },
+            {
+              "id": "c1",
+              "price": 23850
+            },
+            {
+              "id": "c2",
+              "price": 23450
+            },
+            {
+              "id": "c3",
+              "price": 24500
+            },
+            {
+              "id": "c4",
+              "price": 30550
+            },
+            {
+              "id": "c5",
+              "price": 28500
+            },
+            {
+              "id": "c6",
+              "price": 30300
+            },
+            {
+              "id": "c7",
+              "price": 34700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -28586,8 +30251,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -28598,8 +30263,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -28610,8 +30275,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -28622,8 +30287,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -28634,8 +30299,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -28646,8 +30311,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20150,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c6",
@@ -28658,8 +30323,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 21450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c7",
@@ -28670,14 +30335,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 24550,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/hds31-29-antarctic-peninsula-explorer-elephant-island-weddell-sea-the-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -29018,6 +30683,43 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13550
+            },
+            {
+              "id": "c1",
+              "price": 15150
+            },
+            {
+              "id": "c2",
+              "price": 14950
+            },
+            {
+              "id": "c3",
+              "price": 15600
+            },
+            {
+              "id": "c4",
+              "price": 19450
+            },
+            {
+              "id": "c5",
+              "price": 18150
+            },
+            {
+              "id": "c6",
+              "price": 19300
+            },
+            {
+              "id": "c7",
+              "price": 22100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -29095,8 +30797,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -29107,8 +30809,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -29119,8 +30821,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -29131,8 +30833,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -29143,8 +30845,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -29155,14 +30857,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl26-27-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -29547,6 +31249,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 15100
+            },
+            {
+              "id": "c1",
+              "price": 18450
+            },
+            {
+              "id": "c2",
+              "price": 18450
+            },
+            {
+              "id": "c3",
+              "price": 19300
+            },
+            {
+              "id": "c4",
+              "price": 21300
+            },
+            {
+              "id": "c5",
+              "price": 22300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -29615,8 +31346,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 24600,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -29627,8 +31358,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -29639,8 +31370,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 30650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -29651,8 +31382,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 32150,
           "status": "1个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -29663,8 +31394,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -29675,14 +31406,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 36250,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl27-27-bellingshausen-sea-peter-i-island-ellsworth-land-incl-helicopters",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -30067,6 +31798,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18450
+            },
+            {
+              "id": "c1",
+              "price": 27625
+            },
+            {
+              "id": "c2",
+              "price": 23000
+            },
+            {
+              "id": "c3",
+              "price": 24100
+            },
+            {
+              "id": "c4",
+              "price": 35000
+            },
+            {
+              "id": "c5",
+              "price": 27200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -30133,8 +31893,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 27700,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -30145,8 +31905,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -30157,8 +31917,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 34450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -30169,8 +31929,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 36200,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -30181,8 +31941,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 39400,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -30193,14 +31953,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 40750,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl28-27-remote-weddell-sea-explorer-incl-helicopters",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -30585,6 +32345,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 20750
+            },
+            {
+              "id": "c1",
+              "price": 34450
+            },
+            {
+              "id": "c2",
+              "price": 25850
+            },
+            {
+              "id": "c3",
+              "price": 27150
+            },
+            {
+              "id": "c4",
+              "price": 29550
+            },
+            {
+              "id": "c5",
+              "price": 30550
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -30655,8 +32444,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -30667,8 +32456,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -30679,8 +32468,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -30691,8 +32480,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -30703,8 +32492,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -30715,14 +32504,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -31107,6 +32896,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11000
+            },
+            {
+              "id": "c1",
+              "price": 13550
+            },
+            {
+              "id": "c2",
+              "price": 13550
+            },
+            {
+              "id": "c3",
+              "price": 14100
+            },
+            {
+              "id": "c4",
+              "price": 15550
+            },
+            {
+              "id": "c5",
+              "price": 16400
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -31174,8 +32992,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -31186,8 +33004,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -31198,8 +33016,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -31210,8 +33028,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -31222,8 +33040,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -31234,14 +33052,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl30-27-antarctica-whale-watching-discovery-and-learning-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -31626,6 +33444,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7800
+            },
+            {
+              "id": "c1",
+              "price": 8725
+            },
+            {
+              "id": "c2",
+              "price": 9650
+            },
+            {
+              "id": "c3",
+              "price": 10100
+            },
+            {
+              "id": "c4",
+              "price": 11150
+            },
+            {
+              "id": "c5",
+              "price": 11700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -31693,8 +33540,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -31705,8 +33552,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -31717,8 +33564,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -31729,8 +33576,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -31741,8 +33588,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -31753,14 +33600,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01-27-north-sea-vlissingen-to-aberdeen",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -32145,6 +33992,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 350
+            },
+            {
+              "id": "c1",
+              "price": 350
+            },
+            {
+              "id": "c2",
+              "price": 350
+            },
+            {
+              "id": "c3",
+              "price": 400
+            },
+            {
+              "id": "c4",
+              "price": 450
+            },
+            {
+              "id": "c5",
+              "price": 450
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -32218,8 +34094,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -32230,8 +34106,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -32242,8 +34118,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -32254,8 +34130,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -32266,8 +34142,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -32278,14 +34154,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c27-arctic-ocean-aberdeen-foula-jan-mayen-ice-edge-spitsbergen-birding",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -32670,6 +34546,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3650
+            },
+            {
+              "id": "c1",
+              "price": 4250
+            },
+            {
+              "id": "c2",
+              "price": 5050
+            },
+            {
+              "id": "c3",
+              "price": 5350
+            },
+            {
+              "id": "c4",
+              "price": 5800
+            },
+            {
+              "id": "c5",
+              "price": 6400
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -32737,8 +34642,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 8450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -32749,8 +34654,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10200,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -32761,8 +34666,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11700,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -32773,8 +34678,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12550,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -32785,8 +34690,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13500,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -32797,14 +34702,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15100,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d27-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -33189,6 +35094,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6760
+            },
+            {
+              "id": "c1",
+              "price": 8160
+            },
+            {
+              "id": "c2",
+              "price": 9360
+            },
+            {
+              "id": "c3",
+              "price": 10040
+            },
+            {
+              "id": "c4",
+              "price": 10800
+            },
+            {
+              "id": "c5",
+              "price": 12080
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -33262,8 +35196,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -33274,8 +35208,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -33286,8 +35220,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -33298,8 +35232,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -33310,8 +35244,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -33322,14 +35256,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02-27-arctic-ocean-foula-jan-mayen-ice-edge-spitsbergen-birding",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -33714,6 +35648,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3300
+            },
+            {
+              "id": "c1",
+              "price": 3900
+            },
+            {
+              "id": "c2",
+              "price": 4700
+            },
+            {
+              "id": "c3",
+              "price": 4950
+            },
+            {
+              "id": "c4",
+              "price": 5350
+            },
+            {
+              "id": "c5",
+              "price": 5950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -33781,8 +35744,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 8100,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -33793,8 +35756,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9850,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -33805,8 +35768,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11350,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -33817,8 +35780,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12150,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -33829,8 +35792,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13050,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -33841,14 +35804,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14650,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c27-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -34233,6 +36196,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6480
+            },
+            {
+              "id": "c1",
+              "price": 7880
+            },
+            {
+              "id": "c2",
+              "price": 9080
+            },
+            {
+              "id": "c3",
+              "price": 9720
+            },
+            {
+              "id": "c4",
+              "price": 10440
+            },
+            {
+              "id": "c5",
+              "price": 11720
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -34300,8 +36292,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -34312,8 +36304,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -34324,8 +36316,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -34336,8 +36328,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -34348,8 +36340,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -34360,14 +36352,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl03-27-north-spitsbergen-explorer-into-the-pack-ice-polar-bear-special",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -34752,6 +36744,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -34819,8 +36840,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -34831,8 +36852,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -34843,8 +36864,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -34855,8 +36876,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -34867,8 +36888,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -34879,14 +36900,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl04-27-north-spitsbergen-explorer-into-the-pack-ice-polar-bear-special-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -35271,6 +37292,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -35352,8 +37402,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -35364,8 +37414,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -35376,8 +37426,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -35388,8 +37438,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -35400,8 +37450,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -35412,14 +37462,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl05-27-north-spitsbergen-basecamp-free-kayaking-hiking-photo-workshop",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -35804,6 +37854,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -35870,8 +37949,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -35882,8 +37961,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -35894,8 +37973,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -35906,8 +37985,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -35918,8 +37997,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -35930,14 +38009,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl06-27-a-taste-of-north-spitsbergen-short-cruise",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -36322,6 +38401,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3250
+            },
+            {
+              "id": "c1",
+              "price": 3850
+            },
+            {
+              "id": "c2",
+              "price": 4500
+            },
+            {
+              "id": "c3",
+              "price": 4900
+            },
+            {
+              "id": "c4",
+              "price": 5250
+            },
+            {
+              "id": "c5",
+              "price": 5800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -36387,8 +38495,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -36399,8 +38507,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -36411,8 +38519,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -36423,8 +38531,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -36435,8 +38543,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -36447,14 +38555,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl07-27-a-taste-of-north-spitsbergen-short-cruise",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -36839,6 +38947,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3250
+            },
+            {
+              "id": "c1",
+              "price": 3850
+            },
+            {
+              "id": "c2",
+              "price": 4500
+            },
+            {
+              "id": "c3",
+              "price": 4900
+            },
+            {
+              "id": "c4",
+              "price": 5250
+            },
+            {
+              "id": "c5",
+              "price": 5800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -36910,8 +39047,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -36922,8 +39059,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -36934,8 +39071,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -36946,8 +39083,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -36958,8 +39095,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -36970,14 +39107,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl08-27-south-spitsbergen-explorer-bear-island-diving-supplemented",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -37362,6 +39499,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -37429,8 +39595,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -37441,8 +39607,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -37453,8 +39619,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -37465,8 +39631,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -37477,8 +39643,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -37489,14 +39655,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl09-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -37881,6 +40047,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -37948,8 +40143,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -37960,8 +40155,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -37972,8 +40167,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -37984,8 +40179,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -37996,8 +40191,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -38008,14 +40203,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl10-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -38400,6 +40595,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -38467,8 +40691,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -38479,8 +40703,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -38491,8 +40715,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -38503,8 +40727,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -38515,8 +40739,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -38527,14 +40751,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl12-27-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -38919,6 +41143,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -38992,8 +41245,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -39004,8 +41257,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -39016,8 +41269,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -39028,8 +41281,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -39040,8 +41293,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -39052,14 +41305,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl13-27-spitsbergen-northeast-greenland-with-scoresby-sund-including-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -39444,6 +41697,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8300
+            },
+            {
+              "id": "c1",
+              "price": 10050
+            },
+            {
+              "id": "c2",
+              "price": 11650
+            },
+            {
+              "id": "c3",
+              "price": 12800
+            },
+            {
+              "id": "c4",
+              "price": 13700
+            },
+            {
+              "id": "c5",
+              "price": 15150
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -39515,8 +41797,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -39527,8 +41809,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -39539,8 +41821,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -39551,8 +41833,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -39563,8 +41845,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -39575,14 +41857,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl14-27-northeast-greenland-extreme-without-scoresby-sund-aurora-borealis-including-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -39967,6 +42249,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8300
+            },
+            {
+              "id": "c1",
+              "price": 10050
+            },
+            {
+              "id": "c2",
+              "price": 11650
+            },
+            {
+              "id": "c3",
+              "price": 12800
+            },
+            {
+              "id": "c4",
+              "price": 13700
+            },
+            {
+              "id": "c5",
+              "price": 15150
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -40032,8 +42343,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -40044,8 +42355,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -40056,8 +42367,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -40068,8 +42379,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -40080,8 +42391,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -40092,14 +42403,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl21-27-falkland-islands-south-georgia-antarctic-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -40484,6 +42795,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9500
+            },
+            {
+              "id": "c1",
+              "price": 10700
+            },
+            {
+              "id": "c2",
+              "price": 11700
+            },
+            {
+              "id": "c3",
+              "price": 12150
+            },
+            {
+              "id": "c4",
+              "price": 13500
+            },
+            {
+              "id": "c5",
+              "price": 14100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -40549,8 +42889,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -40561,8 +42901,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -40573,8 +42913,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -40585,8 +42925,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -40597,8 +42937,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -40609,14 +42949,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl22-27-antarctica-emperors-snow-hill-island-helicopters",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -41001,6 +43341,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 14700
+            },
+            {
+              "id": "c1",
+              "price": 15400
+            },
+            {
+              "id": "c2",
+              "price": 16850
+            },
+            {
+              "id": "c3",
+              "price": 17400
+            },
+            {
+              "id": "c4",
+              "price": 19200
+            },
+            {
+              "id": "c5",
+              "price": 19600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -41066,8 +43435,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -41078,8 +43447,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -41090,8 +43459,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -41102,8 +43471,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -41114,8 +43483,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -41126,14 +43495,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl24-27-antarctica-emperors-snow-hill-island-helicopters",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -41518,6 +43887,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 14700
+            },
+            {
+              "id": "c1",
+              "price": 15400
+            },
+            {
+              "id": "c2",
+              "price": 16850
+            },
+            {
+              "id": "c3",
+              "price": 17400
+            },
+            {
+              "id": "c4",
+              "price": 19200
+            },
+            {
+              "id": "c5",
+              "price": 19600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -41583,8 +43981,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -41595,8 +43993,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -41607,8 +44005,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -41619,8 +44017,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -41631,8 +44029,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -41643,14 +44041,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl25-28-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -42035,6 +44433,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -42104,8 +44531,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -42116,8 +44543,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -42128,8 +44555,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -42140,8 +44567,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -42152,8 +44579,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -42164,14 +44591,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl26-28-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -42556,6 +44983,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18200
+            },
+            {
+              "id": "c1",
+              "price": 20650
+            },
+            {
+              "id": "c2",
+              "price": 22500
+            },
+            {
+              "id": "c3",
+              "price": 23400
+            },
+            {
+              "id": "c4",
+              "price": 25900
+            },
+            {
+              "id": "c5",
+              "price": 27100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -42625,8 +45081,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -42637,8 +45093,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -42649,8 +45105,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -42661,8 +45117,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -42673,8 +45129,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -42685,14 +45141,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl27-28-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -43077,6 +45533,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 18200
+            },
+            {
+              "id": "c1",
+              "price": 20650
+            },
+            {
+              "id": "c2",
+              "price": 22500
+            },
+            {
+              "id": "c3",
+              "price": 23400
+            },
+            {
+              "id": "c4",
+              "price": 25900
+            },
+            {
+              "id": "c5",
+              "price": 27100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -43142,8 +45627,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -43154,8 +45639,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -43166,8 +45651,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -43178,8 +45663,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -43190,8 +45675,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -43202,14 +45687,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl28-28-basecamp",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -43594,6 +46079,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 18100
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -43659,8 +46173,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -43671,8 +46185,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -43683,8 +46197,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -43695,8 +46209,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -43707,8 +46221,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -43719,14 +46233,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-28-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -44111,6 +46625,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -44176,8 +46719,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -44188,8 +46731,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -44200,8 +46743,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -44212,8 +46755,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -44224,8 +46767,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -44236,14 +46779,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl30-28-basecamp-weddell-sea",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -44628,6 +47171,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 17950
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -44697,8 +47269,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -44709,8 +47281,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -44721,8 +47293,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -44733,8 +47305,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -44745,8 +47317,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -44757,14 +47329,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl32-28-antarctica-beyond-the-polar-circle-whale-watching",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -45149,6 +47721,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12000
+            },
+            {
+              "id": "c1",
+              "price": 13550
+            },
+            {
+              "id": "c2",
+              "price": 14800
+            },
+            {
+              "id": "c3",
+              "price": 15350
+            },
+            {
+              "id": "c4",
+              "price": 17100
+            },
+            {
+              "id": "c5",
+              "price": 17950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -45216,8 +47817,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -45228,8 +47829,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -45240,8 +47841,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -45252,8 +47853,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -45264,8 +47865,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -45276,14 +47877,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl33-28-antarctica-whale-watching",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -45668,6 +48269,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -45735,8 +48365,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -45747,8 +48377,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -45759,8 +48389,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -45771,8 +48401,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 450,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -45783,8 +48413,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -45795,14 +48425,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 500,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01-28-vlissingen-to-aberdeen-wildlife-of-the-north-sea",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -46187,6 +48817,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 350
+            },
+            {
+              "id": "c1",
+              "price": 400
+            },
+            {
+              "id": "c2",
+              "price": 400
+            },
+            {
+              "id": "c3",
+              "price": 400
+            },
+            {
+              "id": "c4",
+              "price": 500
+            },
+            {
+              "id": "c5",
+              "price": 450
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -46260,8 +48919,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -46272,8 +48931,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -46284,8 +48943,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -46296,8 +48955,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -46308,8 +48967,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -46320,14 +48979,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01c28-12-days-across-the-arctic-ocean-fair-isle-jan-mayen-ice-edge-svalbard-birding-special",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -46712,6 +49371,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3550
+            },
+            {
+              "id": "c1",
+              "price": 4150
+            },
+            {
+              "id": "c2",
+              "price": 4850
+            },
+            {
+              "id": "c3",
+              "price": 5150
+            },
+            {
+              "id": "c4",
+              "price": 6350
+            },
+            {
+              "id": "c5",
+              "price": 6150
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -46779,8 +49467,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9050,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -46791,8 +49479,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10950,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -46803,8 +49491,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12500,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -46815,8 +49503,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13500,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -46827,8 +49515,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14900,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -46839,14 +49527,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16150,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl01d28-19-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -47231,6 +49919,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6520
+            },
+            {
+              "id": "c1",
+              "price": 7880
+            },
+            {
+              "id": "c2",
+              "price": 9000
+            },
+            {
+              "id": "c3",
+              "price": 9680
+            },
+            {
+              "id": "c4",
+              "price": 11920
+            },
+            {
+              "id": "c5",
+              "price": 11600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -47304,8 +50021,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 3550,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -47316,8 +50033,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -47328,8 +50045,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 4950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -47340,8 +50057,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -47352,8 +50069,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -47364,14 +50081,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02-28-across-the-arctic-ocean-fair-isle-jan-mayen-ice-edge-svalbard-birding-special",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -47756,6 +50473,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3200
+            },
+            {
+              "id": "c1",
+              "price": 4200
+            },
+            {
+              "id": "c2",
+              "price": 4450
+            },
+            {
+              "id": "c3",
+              "price": 4750
+            },
+            {
+              "id": "c4",
+              "price": 5850
+            },
+            {
+              "id": "c5",
+              "price": 5700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -47823,8 +50569,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 8650,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -47835,8 +50581,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10550,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -47847,8 +50593,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12050,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -47859,8 +50605,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13050,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -47871,8 +50617,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14400,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -47883,14 +50629,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15650,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl02c28-17-days-extensive-arctic-ocean-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -48275,6 +51021,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6240
+            },
+            {
+              "id": "c1",
+              "price": 7600
+            },
+            {
+              "id": "c2",
+              "price": 8680
+            },
+            {
+              "id": "c3",
+              "price": 9360
+            },
+            {
+              "id": "c4",
+              "price": 11520
+            },
+            {
+              "id": "c5",
+              "price": 11240
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -48342,8 +51117,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -48354,8 +51129,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -48366,8 +51141,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -48378,8 +51153,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -48390,8 +51165,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -48402,14 +51177,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl03-28-north-spitsbergen-explorer-polar-bears-pack-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -48794,6 +51569,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -48861,8 +51665,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -48873,8 +51677,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -48885,8 +51689,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -48897,8 +51701,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -48909,8 +51713,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -48921,14 +51725,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl04-28-north-spitsbergen-explorer-polar-bears-pack-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -49313,6 +52117,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -49380,8 +52213,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -49392,8 +52225,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -49404,8 +52237,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -49416,8 +52249,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -49428,8 +52261,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -49440,14 +52273,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl05-28-north-spitsbergen-explorer-polar-bears-pack-ice-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -49832,6 +52665,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -49913,8 +52775,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -49925,8 +52787,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -49937,8 +52799,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7100,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -49949,8 +52811,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7750,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -49961,8 +52823,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -49973,14 +52835,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl06-28-north-spitsbergen-basecamp-free-kayaking-hiking-photo-workshop",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -50365,6 +53227,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 6400
+            },
+            {
+              "id": "c3",
+              "price": 6950
+            },
+            {
+              "id": "c4",
+              "price": 8550
+            },
+            {
+              "id": "c5",
+              "price": 8350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -50430,8 +53321,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -50442,8 +53333,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -50454,8 +53345,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -50466,8 +53357,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -50478,8 +53369,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -50490,14 +53381,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl07-28-a-taste-of-north-spitsbergen-short-cruise",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -50882,6 +53773,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3700
+            },
+            {
+              "id": "c1",
+              "price": 4650
+            },
+            {
+              "id": "c2",
+              "price": 5400
+            },
+            {
+              "id": "c3",
+              "price": 5900
+            },
+            {
+              "id": "c4",
+              "price": 6500
+            },
+            {
+              "id": "c5",
+              "price": 7100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -50947,8 +53867,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -50959,8 +53879,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -50971,8 +53891,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -50983,8 +53903,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -50995,8 +53915,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -51007,14 +53927,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl08-28-south-spitsbergen-explorer-bear-island-diving-supplemented",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -51399,6 +54319,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -51466,8 +54415,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -51478,8 +54427,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -51490,8 +54439,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -51502,8 +54451,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -51514,8 +54463,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -51526,14 +54475,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -51918,6 +54867,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -51985,8 +54963,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -51997,8 +54975,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -52009,8 +54987,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -52021,8 +54999,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -52033,8 +55011,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -52045,14 +55023,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl10-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -52437,6 +55415,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -52504,8 +55511,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -52516,8 +55523,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -52528,8 +55535,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -52540,8 +55547,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -52552,8 +55559,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -52564,14 +55571,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl11-28-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -52956,6 +55963,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -53023,8 +56059,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -53035,8 +56071,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -53047,8 +56083,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -53059,8 +56095,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -53071,8 +56107,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -53083,14 +56119,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl12-28-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -53475,6 +56511,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -53542,8 +56607,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -53554,8 +56619,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -53566,8 +56631,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -53578,8 +56643,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -53590,8 +56655,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -53602,14 +56667,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl13-28-around-spitsbergen-and-nordaustlandet-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -53994,6 +57059,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -54063,8 +57157,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -54075,8 +57169,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -54087,8 +57181,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -54099,8 +57193,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -54111,8 +57205,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -54123,14 +57217,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl14-28-spitsbergen-northeast-greenland-with-scoresby-sund-including-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -54515,6 +57609,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -54584,8 +57707,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -54596,8 +57719,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -54608,8 +57731,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -54620,8 +57743,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -54632,8 +57755,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -54644,14 +57767,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/otl15-28-iceland-northeast-greenland-extreme-including-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -55062,6 +58185,35 @@ window.OFFBEAT_DATA = {
               "price": 16200
             }
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            }
+          ]
         }
       ]
     },
@@ -55101,8 +58253,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10050,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -55113,8 +58265,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -55125,8 +58277,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -55137,8 +58289,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12850,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -55149,8 +58301,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -55161,14 +58313,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl21-28-antarctica-discovery-learning-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -55437,6 +58589,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9050
+            },
+            {
+              "id": "c1",
+              "price": 11350
+            },
+            {
+              "id": "c2",
+              "price": 11050
+            },
+            {
+              "id": "c3",
+              "price": 11550
+            },
+            {
+              "id": "c4",
+              "price": 14350
+            },
+            {
+              "id": "c5",
+              "price": 13450
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -55504,8 +58685,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -55516,8 +58697,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -55528,8 +58709,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -55540,8 +58721,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -55552,8 +58733,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位 / 1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -55564,14 +58745,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl22-28-in-search-of-the-emperor-penguin-snow-hill-island-the-weddell-sea",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -55840,6 +59021,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 15550
+            },
+            {
+              "id": "c1",
+              "price": 16350
+            },
+            {
+              "id": "c2",
+              "price": 17850
+            },
+            {
+              "id": "c3",
+              "price": 18450
+            },
+            {
+              "id": "c4",
+              "price": 20450
+            },
+            {
+              "id": "c5",
+              "price": 20800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -55907,8 +59117,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -55919,8 +59129,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -55931,8 +59141,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -55943,8 +59153,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -55955,8 +59165,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -55967,14 +59177,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl23-28-in-search-of-the-emperor-penguin-snow-hill-island-the-weddell-sea",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -56243,6 +59453,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 15550
+            },
+            {
+              "id": "c1",
+              "price": 16350
+            },
+            {
+              "id": "c2",
+              "price": 17850
+            },
+            {
+              "id": "c3",
+              "price": 18450
+            },
+            {
+              "id": "c4",
+              "price": 20450
+            },
+            {
+              "id": "c5",
+              "price": 20800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -56310,8 +59549,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -56322,8 +59561,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -56334,8 +59573,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -56346,8 +59585,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -56358,8 +59597,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -56370,14 +59609,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl24-28-in-search-of-the-emperor-penguin-snow-hill-island-the-weddell-sea",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -56646,6 +59885,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 15550
+            },
+            {
+              "id": "c1",
+              "price": 16350
+            },
+            {
+              "id": "c2",
+              "price": 17850
+            },
+            {
+              "id": "c3",
+              "price": 18450
+            },
+            {
+              "id": "c4",
+              "price": 20450
+            },
+            {
+              "id": "c5",
+              "price": 20800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -56711,8 +59979,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -56723,8 +59991,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -56735,8 +60003,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13800,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -56747,8 +60015,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -56759,8 +60027,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -56771,14 +60039,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16600,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl25-29-antarctica-discovery-learning-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -57047,6 +60315,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 12600
+            },
+            {
+              "id": "c2",
+              "price": 12400
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 14950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -57112,8 +60409,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 35150,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -57124,8 +60421,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -57136,8 +60433,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 44200,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -57148,8 +60445,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 45900,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -57160,8 +60457,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -57172,14 +60469,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 50850,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl27-29-into-the-ross-sea-an-antarctic-epic-ushuaia-to-bluff",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -57448,6 +60745,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 31650
+            },
+            {
+              "id": "c1",
+              "price": 39700
+            },
+            {
+              "id": "c2",
+              "price": 39800
+            },
+            {
+              "id": "c3",
+              "price": 41300
+            },
+            {
+              "id": "c4",
+              "price": 48400
+            },
+            {
+              "id": "c5",
+              "price": 45750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -57513,8 +60839,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 35150,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -57525,8 +60851,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -57537,8 +60863,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 44200,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -57549,8 +60875,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 45900,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -57561,8 +60887,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -57573,14 +60899,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 50850,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/otl28-29-into-the-ross-sea-an-antarctic-epic-bluff-to-ushuaia",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -57849,6 +61175,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 31650
+            },
+            {
+              "id": "c1",
+              "price": 39700
+            },
+            {
+              "id": "c2",
+              "price": 39800
+            },
+            {
+              "id": "c3",
+              "price": 41300
+            },
+            {
+              "id": "c4",
+              "price": 48400
+            },
+            {
+              "id": "c5",
+              "price": 45750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -57920,8 +61275,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -57932,8 +61287,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -57944,8 +61299,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -57956,8 +61311,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -57968,8 +61323,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -57980,14 +61335,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla25-27-antarctica-discovery-and-learning-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -58372,6 +61727,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -58469,8 +61853,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -58481,8 +61865,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -58493,8 +61877,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -58505,8 +61889,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -58517,8 +61901,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -58529,14 +61913,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla26-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -58921,6 +62305,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11600
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 14250
+            },
+            {
+              "id": "c3",
+              "price": 14900
+            },
+            {
+              "id": "c4",
+              "price": 16400
+            },
+            {
+              "id": "c5",
+              "price": 17250
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -58993,8 +62406,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -59005,8 +62418,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -59017,8 +62430,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -59029,8 +62442,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -59041,8 +62454,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -59053,14 +62466,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla28-27-antarctica-discovery-and-learning-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -59445,6 +62858,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -59543,8 +62985,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "约12.5㎡"
         },
         {
@@ -59556,8 +62998,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -59568,8 +63010,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "约12.5㎡"
         },
         {
@@ -59581,8 +63023,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "约12.5㎡"
         },
         {
@@ -59594,8 +63036,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "约12.5㎡"
         },
         {
@@ -59607,15 +63049,15 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z",
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z",
           "area": "约21㎡"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla29-27-antarctica-basecamp-free-camping-kayaking-snowshoe-hiking-mountaineering-photo-workshop",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -60000,6 +63442,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11600
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 14250
+            },
+            {
+              "id": "c3",
+              "price": 14900
+            },
+            {
+              "id": "c4",
+              "price": 16400
+            },
+            {
+              "id": "c5",
+              "price": 17250
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -60067,8 +63538,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -60079,8 +63550,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -60091,8 +63562,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -60103,8 +63574,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -60115,8 +63586,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -60127,14 +63598,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla30-27-antarctica-weddell-sea-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -60519,6 +63990,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 11900
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13600
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -60588,8 +64088,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -60600,8 +64100,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -60612,8 +64112,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -60624,8 +64124,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -60636,8 +64136,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -60648,14 +64148,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla31-27-antarctica-elephant-island-weddell-sea-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -61040,6 +64540,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11700
+            },
+            {
+              "id": "c1",
+              "price": 14350
+            },
+            {
+              "id": "c2",
+              "price": 14350
+            },
+            {
+              "id": "c3",
+              "price": 15000
+            },
+            {
+              "id": "c4",
+              "price": 16550
+            },
+            {
+              "id": "c5",
+              "price": 17400
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -61107,8 +64636,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -61119,8 +64648,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -61131,8 +64660,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -61143,8 +64672,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -61155,8 +64684,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -61167,14 +64696,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32-27-antarctica-whale-watching",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -61559,6 +65088,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7050
+            },
+            {
+              "id": "c1",
+              "price": 8700
+            },
+            {
+              "id": "c2",
+              "price": 8700
+            },
+            {
+              "id": "c3",
+              "price": 9100
+            },
+            {
+              "id": "c4",
+              "price": 10000
+            },
+            {
+              "id": "c5",
+              "price": 10500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -61630,8 +65188,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16500,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -61642,8 +65200,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20550,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -61654,8 +65212,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20550,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -61666,8 +65224,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 21450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -61678,8 +65236,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 23650,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -61690,14 +65248,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 24850,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c27-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -62082,6 +65640,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 14850
+            },
+            {
+              "id": "c1",
+              "price": 18495
+            },
+            {
+              "id": "c2",
+              "price": 18495
+            },
+            {
+              "id": "c3",
+              "price": 19305
+            },
+            {
+              "id": "c4",
+              "price": 21285
+            },
+            {
+              "id": "c5",
+              "price": 22365
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -62155,8 +65742,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19050,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -62167,8 +65754,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 23950,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -62179,8 +65766,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 23950,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -62191,8 +65778,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 24950,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -62203,8 +65790,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 27500,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -62215,14 +65802,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 28950,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d27-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -62607,6 +66194,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17145
+            },
+            {
+              "id": "c1",
+              "price": 21555
+            },
+            {
+              "id": "c2",
+              "price": 21555
+            },
+            {
+              "id": "c3",
+              "price": 22455
+            },
+            {
+              "id": "c4",
+              "price": 24750
+            },
+            {
+              "id": "c5",
+              "price": 26055
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -62678,8 +66294,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个女性拼房床位 / 3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -62690,8 +66306,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -62702,8 +66318,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -62714,8 +66330,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -62726,8 +66342,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -62738,14 +66354,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33-27-atlantic-odyssey-excl-antarctic-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -63130,6 +66746,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9450
+            },
+            {
+              "id": "c1",
+              "price": 11850
+            },
+            {
+              "id": "c2",
+              "price": 11850
+            },
+            {
+              "id": "c3",
+              "price": 12350
+            },
+            {
+              "id": "c4",
+              "price": 13650
+            },
+            {
+              "id": "c5",
+              "price": 14350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -63203,8 +66848,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12000,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -63215,8 +66860,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15250,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -63227,8 +66872,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15250,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -63239,8 +66884,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15850,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -63251,8 +66896,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17500,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -63263,14 +66908,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 18450,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c27-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -63655,6 +67300,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10800
+            },
+            {
+              "id": "c1",
+              "price": 13725
+            },
+            {
+              "id": "c2",
+              "price": 13725
+            },
+            {
+              "id": "c3",
+              "price": 14265
+            },
+            {
+              "id": "c4",
+              "price": 15750
+            },
+            {
+              "id": "c5",
+              "price": 16605
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -63722,8 +67396,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -63734,8 +67408,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -63746,8 +67420,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -63758,8 +67432,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -63770,8 +67444,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -63782,14 +67456,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-27-st-helena-to-cape-verde",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -64174,6 +67848,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 2550
+            },
+            {
+              "id": "c1",
+              "price": 3400
+            },
+            {
+              "id": "c2",
+              "price": 3400
+            },
+            {
+              "id": "c3",
+              "price": 3500
+            },
+            {
+              "id": "c4",
+              "price": 3850
+            },
+            {
+              "id": "c5",
+              "price": 4100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -64241,8 +67944,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -64253,8 +67956,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -64265,8 +67968,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -64277,8 +67980,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -64289,8 +67992,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -64301,14 +68004,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02-27-northwest-iceland-explorer-into-the-pack-ice-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -64693,6 +68396,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -64762,8 +68494,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 7800,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -64774,8 +68506,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 9450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -64786,8 +68518,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10800,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -64798,8 +68530,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11650,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -64810,8 +68542,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12450,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -64822,14 +68554,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14050,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02c27-arctic-ocean-northwest-iceland-pack-ice-grimsey-jan-mayen-ice-edge-spitsbergen",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -65214,6 +68946,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6240
+            },
+            {
+              "id": "c1",
+              "price": 7560
+            },
+            {
+              "id": "c2",
+              "price": 8640
+            },
+            {
+              "id": "c3",
+              "price": 9320
+            },
+            {
+              "id": "c4",
+              "price": 9960
+            },
+            {
+              "id": "c5",
+              "price": 11240
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -65283,8 +69044,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12600,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -65295,8 +69056,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15400,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -65307,8 +69068,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -65319,8 +69080,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 18850,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -65331,8 +69092,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20150,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -65343,14 +69104,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 22750,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02d27-22-days-extensive-arctic-ocean-northwest-iceland-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -65735,6 +69496,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10080
+            },
+            {
+              "id": "c1",
+              "price": 12320
+            },
+            {
+              "id": "c2",
+              "price": 13960
+            },
+            {
+              "id": "c3",
+              "price": 15080
+            },
+            {
+              "id": "c4",
+              "price": 16120
+            },
+            {
+              "id": "c5",
+              "price": 18200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -65810,8 +69600,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -65822,8 +69612,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -65834,8 +69624,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -65846,8 +69636,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -65858,8 +69648,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -65870,14 +69660,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla03-27-arctic-ocean-jan-mayen-ice-edge-spitsbergen-birding",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -66262,6 +70052,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3000
+            },
+            {
+              "id": "c1",
+              "price": 3500
+            },
+            {
+              "id": "c2",
+              "price": 4150
+            },
+            {
+              "id": "c3",
+              "price": 4450
+            },
+            {
+              "id": "c4",
+              "price": 4750
+            },
+            {
+              "id": "c5",
+              "price": 5350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -66327,8 +70146,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "5个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -66339,8 +70158,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -66351,8 +70170,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -66363,8 +70182,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -66375,8 +70194,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -66387,14 +70206,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04-27-north-spitsbergen-explorer-versatile-landscapes-sea-ice-wildlife",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -66779,6 +70598,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4800
+            },
+            {
+              "id": "c1",
+              "price": 5950
+            },
+            {
+              "id": "c2",
+              "price": 6650
+            },
+            {
+              "id": "c3",
+              "price": 7200
+            },
+            {
+              "id": "c4",
+              "price": 7700
+            },
+            {
+              "id": "c5",
+              "price": 8700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -66846,8 +70694,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -66858,8 +70706,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -66870,8 +70718,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -66882,8 +70730,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -66894,8 +70742,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -66906,14 +70754,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla05-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -67298,6 +71146,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -67365,8 +71242,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -67377,8 +71254,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -67389,8 +71266,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -67401,8 +71278,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -67413,8 +71290,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -67425,14 +71302,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla06-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -67817,6 +71694,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -67884,8 +71790,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -67896,8 +71802,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -67908,8 +71814,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -67920,8 +71826,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -67932,8 +71838,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -67944,14 +71850,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla08-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -68336,6 +72242,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -68403,8 +72338,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个女性拼房床位 / 2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -68415,8 +72350,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -68427,8 +72362,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -68439,8 +72374,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -68451,8 +72386,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -68463,14 +72398,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla09-27-around-spitsbergen-in-the-realm-of-polar-bear-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -68855,6 +72790,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -68928,8 +72892,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -68940,8 +72904,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -68952,8 +72916,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -68964,8 +72928,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -68976,8 +72940,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -68988,14 +72952,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla10-27-spitsbergen-northeast-greenland-with-scoresby-sund-including-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -69380,6 +73344,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8300
+            },
+            {
+              "id": "c1",
+              "price": 10050
+            },
+            {
+              "id": "c2",
+              "price": 11650
+            },
+            {
+              "id": "c3",
+              "price": 12800
+            },
+            {
+              "id": "c4",
+              "price": 13700
+            },
+            {
+              "id": "c5",
+              "price": 15150
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -69451,8 +73444,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -69463,8 +73456,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -69475,8 +73468,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -69487,8 +73480,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -69499,8 +73492,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -69511,14 +73504,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla11-27-east-greenland-scoresby-sund-including-long-hikes",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -69903,6 +73896,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6250
+            },
+            {
+              "id": "c1",
+              "price": 7800
+            },
+            {
+              "id": "c2",
+              "price": 9150
+            },
+            {
+              "id": "c3",
+              "price": 9900
+            },
+            {
+              "id": "c4",
+              "price": 10750
+            },
+            {
+              "id": "c5",
+              "price": 11950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -69978,8 +74000,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -69990,8 +74012,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -70002,8 +74024,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -70014,8 +74036,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -70026,8 +74048,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -70038,14 +74060,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla21-27-falkland-islands-south-georgia-antarctic-peninsula-photography-special",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -70430,6 +74452,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 16150
+            },
+            {
+              "id": "c1",
+              "price": 18200
+            },
+            {
+              "id": "c2",
+              "price": 19850
+            },
+            {
+              "id": "c3",
+              "price": 20750
+            },
+            {
+              "id": "c4",
+              "price": 22950
+            },
+            {
+              "id": "c5",
+              "price": 23950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -70505,8 +74556,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -70517,8 +74568,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -70529,8 +74580,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -70541,8 +74592,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -70553,8 +74604,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -70565,14 +74616,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla22-27-falkland-islands-south-georgia-antarctica-birding-special",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -70957,6 +75008,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 16450
+            },
+            {
+              "id": "c1",
+              "price": 18450
+            },
+            {
+              "id": "c2",
+              "price": 20100
+            },
+            {
+              "id": "c3",
+              "price": 21400
+            },
+            {
+              "id": "c4",
+              "price": 23450
+            },
+            {
+              "id": "c5",
+              "price": 24300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -71022,8 +75102,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -71034,8 +75114,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -71046,8 +75126,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -71058,8 +75138,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -71070,8 +75150,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -71082,14 +75162,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla23-27-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -71474,6 +75554,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -71539,8 +75648,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -71551,8 +75660,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -71563,8 +75672,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -71575,8 +75684,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -71587,8 +75696,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -71599,14 +75708,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla24-27-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -71991,6 +76100,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -72056,8 +76194,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -72068,8 +76206,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -72080,8 +76218,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -72092,8 +76230,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -72104,8 +76242,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -72116,14 +76254,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla25-28-basecamp",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -72508,6 +76646,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 18100
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -72573,8 +76740,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "4个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -72585,8 +76752,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -72597,8 +76764,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -72609,8 +76776,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -72621,8 +76788,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -72633,14 +76800,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla26-28-basecamp",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -73025,6 +77192,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12650
+            },
+            {
+              "id": "c1",
+              "price": 14250
+            },
+            {
+              "id": "c2",
+              "price": 15500
+            },
+            {
+              "id": "c3",
+              "price": 16250
+            },
+            {
+              "id": "c4",
+              "price": 18100
+            },
+            {
+              "id": "c5",
+              "price": 18800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -73090,8 +77286,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -73102,8 +77298,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -73114,8 +77310,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -73126,8 +77322,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -73138,8 +77334,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -73150,14 +77346,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla28-28-antarctica-discovery-and-learning",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -73542,6 +77738,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10500
+            },
+            {
+              "id": "c1",
+              "price": 11900
+            },
+            {
+              "id": "c2",
+              "price": 13000
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -73609,8 +77834,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -73621,8 +77846,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -73633,8 +77858,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -73645,8 +77870,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -73657,8 +77882,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -73669,14 +77894,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla29-28-antarctica-weddell-sea-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -74061,6 +78286,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11550
+            },
+            {
+              "id": "c1",
+              "price": 13100
+            },
+            {
+              "id": "c2",
+              "price": 14300
+            },
+            {
+              "id": "c3",
+              "price": 14800
+            },
+            {
+              "id": "c4",
+              "price": 16500
+            },
+            {
+              "id": "c5",
+              "price": 17200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -74130,8 +78384,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -74142,8 +78396,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -74154,8 +78408,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -74166,8 +78420,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -74178,8 +78432,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -74190,14 +78444,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla30-28-antarctica-elephant-island-weddell-sea-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -74582,6 +78836,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 12750
+            },
+            {
+              "id": "c1",
+              "price": 14350
+            },
+            {
+              "id": "c2",
+              "price": 15700
+            },
+            {
+              "id": "c3",
+              "price": 16350
+            },
+            {
+              "id": "c4",
+              "price": 18250
+            },
+            {
+              "id": "c5",
+              "price": 19000
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -74649,8 +78932,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -74661,8 +78944,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -74673,8 +78956,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -74685,8 +78968,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -74697,8 +78980,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -74709,14 +78992,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla31-28-antarctica-the-polar-circle-deep-south-discovery-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -75101,6 +79384,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10950
+            },
+            {
+              "id": "c1",
+              "price": 12250
+            },
+            {
+              "id": "c2",
+              "price": 13400
+            },
+            {
+              "id": "c3",
+              "price": 14050
+            },
+            {
+              "id": "c4",
+              "price": 15600
+            },
+            {
+              "id": "c5",
+              "price": 16300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -75168,8 +79480,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -75180,8 +79492,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -75192,8 +79504,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -75204,8 +79516,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -75216,8 +79528,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -75228,14 +79540,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32-28-antarctica-whale-watching",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -75620,6 +79932,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 10250
+            },
+            {
+              "id": "c2",
+              "price": 11150
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 13050
+            },
+            {
+              "id": "c5",
+              "price": 13600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -75691,8 +80032,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -75703,8 +80044,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 22100,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -75715,8 +80056,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 24100,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -75727,8 +80068,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 25150,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -75739,8 +80080,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 28050,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -75751,14 +80092,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 29300,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32c28-atlantic-odyssey-incl-antarctic-peninsula-to-st-helena",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -76143,6 +80484,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17505
+            },
+            {
+              "id": "c1",
+              "price": 19890
+            },
+            {
+              "id": "c2",
+              "price": 21690
+            },
+            {
+              "id": "c3",
+              "price": 22635
+            },
+            {
+              "id": "c4",
+              "price": 25245
+            },
+            {
+              "id": "c5",
+              "price": 26370
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -76216,8 +80586,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 22200,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -76228,8 +80598,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 25500,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -76240,8 +80610,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 27800,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -76252,8 +80622,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 28950,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -76264,8 +80634,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 32300,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -76276,14 +80646,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 33750,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla32d28-atlantic-odyssey-incl-antarctic-peninsula-to-cape-verde",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -76668,6 +81038,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 19980
+            },
+            {
+              "id": "c1",
+              "price": 22950
+            },
+            {
+              "id": "c2",
+              "price": 25020
+            },
+            {
+              "id": "c3",
+              "price": 26055
+            },
+            {
+              "id": "c4",
+              "price": 29070
+            },
+            {
+              "id": "c5",
+              "price": 30375
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -76739,8 +81138,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -76751,8 +81150,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -76763,8 +81162,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -76775,8 +81174,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -76787,8 +81186,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -76799,14 +81198,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33-28-atlantic-odyssey-excl-antarctic-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -77191,6 +81590,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10300
+            },
+            {
+              "id": "c1",
+              "price": 11850
+            },
+            {
+              "id": "c2",
+              "price": 12950
+            },
+            {
+              "id": "c3",
+              "price": 13500
+            },
+            {
+              "id": "c4",
+              "price": 15000
+            },
+            {
+              "id": "c5",
+              "price": 15700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -77264,8 +81692,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 13050,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -77276,8 +81704,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15250,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -77288,8 +81716,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16650,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -77300,8 +81728,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17300,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -77312,8 +81740,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19250,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -77324,14 +81752,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20150,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla33c28-atlantic-odyssey-excl-antarctic-peninsula-to-cape-verde",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -77716,6 +82144,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11745
+            },
+            {
+              "id": "c1",
+              "price": 13725
+            },
+            {
+              "id": "c2",
+              "price": 14985
+            },
+            {
+              "id": "c3",
+              "price": 15570
+            },
+            {
+              "id": "c4",
+              "price": 17325
+            },
+            {
+              "id": "c5",
+              "price": 18135
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -77783,8 +82240,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -77795,8 +82252,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -77807,8 +82264,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -77819,8 +82276,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -77831,8 +82288,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -77843,14 +82300,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla34-28-st-helena-to-cape-verde",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -78235,6 +82692,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 2750
+            },
+            {
+              "id": "c1",
+              "price": 3400
+            },
+            {
+              "id": "c2",
+              "price": 3700
+            },
+            {
+              "id": "c3",
+              "price": 3800
+            },
+            {
+              "id": "c4",
+              "price": 4250
+            },
+            {
+              "id": "c5",
+              "price": 4450
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -78300,8 +82786,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 3550,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -78312,8 +82798,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -78324,8 +82810,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 4950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -78336,8 +82822,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 5300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -78348,8 +82834,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -78360,14 +82846,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 6350,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01-28-remote-islands-of-the-north-atlantic-the-netherlands-to-iceland",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -78752,6 +83238,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 3200
+            },
+            {
+              "id": "c1",
+              "price": 4200
+            },
+            {
+              "id": "c2",
+              "price": 4450
+            },
+            {
+              "id": "c3",
+              "price": 4750
+            },
+            {
+              "id": "c4",
+              "price": 5850
+            },
+            {
+              "id": "c5",
+              "price": 5700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -78819,8 +83334,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11700,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -78831,8 +83346,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14400,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -78843,8 +83358,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16900,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -78855,8 +83370,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 18250,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -78867,8 +83382,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20150,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -78879,14 +83394,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 22000,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla01c28-21-days-remote-islands-of-the-north-atlantic-the-netherlands-to-greenland",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -79271,6 +83786,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8967
+            },
+            {
+              "id": "c1",
+              "price": 11050
+            },
+            {
+              "id": "c2",
+              "price": 12920
+            },
+            {
+              "id": "c3",
+              "price": 13940
+            },
+            {
+              "id": "c4",
+              "price": 17127
+            },
+            {
+              "id": "c5",
+              "price": 16830
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -79336,8 +83880,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 8150,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -79348,8 +83892,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -79360,8 +83904,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -79372,8 +83916,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -79384,8 +83928,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -79396,14 +83940,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla02-28-south-west-greenland-summer-soltice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -79788,6 +84332,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7350
+            },
+            {
+              "id": "c1",
+              "price": 10200
+            },
+            {
+              "id": "c2",
+              "price": 10750
+            },
+            {
+              "id": "c3",
+              "price": 11650
+            },
+            {
+              "id": "c4",
+              "price": 14300
+            },
+            {
+              "id": "c5",
+              "price": 14100
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -79853,8 +84426,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 1400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -79865,8 +84438,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -79877,8 +84450,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 1900,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -79889,8 +84462,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 2150,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -79901,8 +84474,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -79913,14 +84486,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 2500,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04-28-south-greenland",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -80305,6 +84878,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 1250
+            },
+            {
+              "id": "c1",
+              "price": 1650
+            },
+            {
+              "id": "c2",
+              "price": 1700
+            },
+            {
+              "id": "c3",
+              "price": 1950
+            },
+            {
+              "id": "c4",
+              "price": 2350
+            },
+            {
+              "id": "c5",
+              "price": 2250
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -80372,8 +84974,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11650,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -80384,8 +84986,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14100,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -80396,8 +84998,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16300,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -80408,8 +85010,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 18000,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -80420,8 +85022,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19600,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -80432,14 +85034,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 21150,
           "status": "仅组合预订",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04c28-18-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -80824,6 +85426,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9405
+            },
+            {
+              "id": "c1",
+              "price": 11430
+            },
+            {
+              "id": "c2",
+              "price": 13185
+            },
+            {
+              "id": "c3",
+              "price": 14580
+            },
+            {
+              "id": "c4",
+              "price": 17640
+            },
+            {
+              "id": "c5",
+              "price": 17145
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -80891,8 +85522,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 16750,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -80903,8 +85534,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 20450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -80915,8 +85546,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 23400,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -80927,8 +85558,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 25750,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -80939,8 +85570,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 28100,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -80951,14 +85582,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 30450,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla04d28-25-days-ultimate-remote-arctic-voyage-greenland-to-svalbard",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -81343,6 +85974,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13995
+            },
+            {
+              "id": "c1",
+              "price": 17145
+            },
+            {
+              "id": "c2",
+              "price": 19575
+            },
+            {
+              "id": "c3",
+              "price": 21555
+            },
+            {
+              "id": "c4",
+              "price": 25290
+            },
+            {
+              "id": "c5",
+              "price": 25515
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -81410,8 +86070,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 10250,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -81422,8 +86082,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -81434,8 +86094,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -81446,8 +86106,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 15850,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -81458,8 +86118,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -81470,14 +86130,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 18650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla05-28-south-east-greenland-to-spitsbergen-ultimate-remote-arctic-voyage",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -81862,6 +86522,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9200
+            },
+            {
+              "id": "c1",
+              "price": 12450
+            },
+            {
+              "id": "c2",
+              "price": 12950
+            },
+            {
+              "id": "c3",
+              "price": 14250
+            },
+            {
+              "id": "c4",
+              "price": 17250
+            },
+            {
+              "id": "c5",
+              "price": 16800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -81929,8 +86618,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -81941,8 +86630,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -81953,8 +86642,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -81965,8 +86654,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -81977,8 +86666,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -81989,14 +86678,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla06-28-north-spitsbergen-explorer-polar-bears-pack-ice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -82381,6 +87070,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 5100
+            },
+            {
+              "id": "c1",
+              "price": 6350
+            },
+            {
+              "id": "c2",
+              "price": 7100
+            },
+            {
+              "id": "c3",
+              "price": 7750
+            },
+            {
+              "id": "c4",
+              "price": 8500
+            },
+            {
+              "id": "c5",
+              "price": 9300
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -82448,8 +87166,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -82460,8 +87178,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -82472,8 +87190,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -82484,8 +87202,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -82496,8 +87214,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -82508,14 +87226,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla07-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -82900,6 +87618,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -82967,8 +87714,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -82979,8 +87726,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -82991,8 +87738,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -83003,8 +87750,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -83015,8 +87762,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -83027,14 +87774,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla08-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -83419,6 +88166,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -83486,8 +88262,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "3个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -83498,8 +88274,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -83510,8 +88286,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -83522,8 +88298,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -83534,8 +88310,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -83546,14 +88322,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla09-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -83938,6 +88714,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -84005,8 +88810,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -84017,8 +88822,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -84029,8 +88834,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -84041,8 +88846,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -84053,8 +88858,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -84065,14 +88870,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla10-28-northeast-greenland-scoresby-sund-explorer-svalbard-to-iceland",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -84457,6 +89262,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 8350
+            },
+            {
+              "id": "c2",
+              "price": 9750
+            },
+            {
+              "id": "c3",
+              "price": 10600
+            },
+            {
+              "id": "c4",
+              "price": 11700
+            },
+            {
+              "id": "c5",
+              "price": 12750
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -84526,8 +89360,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -84538,8 +89372,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -84550,8 +89384,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -84562,8 +89396,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -84574,8 +89408,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -84586,14 +89420,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/pla11-28-east-greenland-scoresby-sund-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -84978,6 +89812,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8900
+            },
+            {
+              "id": "c1",
+              "price": 10750
+            },
+            {
+              "id": "c2",
+              "price": 12500
+            },
+            {
+              "id": "c3",
+              "price": 13700
+            },
+            {
+              "id": "c4",
+              "price": 14950
+            },
+            {
+              "id": "c5",
+              "price": 16200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -85053,8 +89916,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -85065,8 +89928,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -85077,8 +89940,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 21300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -85089,8 +89952,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 22650,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -85101,8 +89964,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -85113,14 +89976,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 25800,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla22-28-falkland-islands-south-georgia-antarctica",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -85389,6 +90252,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 17450
+            },
+            {
+              "id": "c1",
+              "price": 19550
+            },
+            {
+              "id": "c2",
+              "price": 19150
+            },
+            {
+              "id": "c3",
+              "price": 20400
+            },
+            {
+              "id": "c4",
+              "price": 24950
+            },
+            {
+              "id": "c5",
+              "price": 23200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -85454,8 +90346,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -85466,8 +90358,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -85478,8 +90370,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -85490,8 +90382,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -85502,8 +90394,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -85514,14 +90406,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla23-28-antarctica-basecamp-ultimate-activity-focused-adventure",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -85790,6 +90682,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13450
+            },
+            {
+              "id": "c1",
+              "price": 15100
+            },
+            {
+              "id": "c2",
+              "price": 16450
+            },
+            {
+              "id": "c3",
+              "price": 17200
+            },
+            {
+              "id": "c4",
+              "price": 19300
+            },
+            {
+              "id": "c5",
+              "price": 17950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -85855,8 +90776,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -85867,8 +90788,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -85879,8 +90800,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -85891,8 +90812,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -85903,8 +90824,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -85915,14 +90836,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla24-28-antarctica-basecamp-ultimate-activity-focused-adventure",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -86191,6 +91112,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13450
+            },
+            {
+              "id": "c1",
+              "price": 15100
+            },
+            {
+              "id": "c2",
+              "price": 16450
+            },
+            {
+              "id": "c3",
+              "price": 17200
+            },
+            {
+              "id": "c4",
+              "price": 19300
+            },
+            {
+              "id": "c5",
+              "price": 17950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -86256,8 +91206,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -86268,8 +91218,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -86280,8 +91230,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -86292,8 +91242,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -86304,8 +91254,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -86316,14 +91266,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 19950,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla25-29-antarctica-basecamp-ultimate-activity-focused-adventure",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -86592,6 +91542,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 13450
+            },
+            {
+              "id": "c1",
+              "price": 15100
+            },
+            {
+              "id": "c2",
+              "price": 16450
+            },
+            {
+              "id": "c3",
+              "price": 17200
+            },
+            {
+              "id": "c4",
+              "price": 19300
+            },
+            {
+              "id": "c5",
+              "price": 17950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -86657,8 +91636,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -86669,8 +91648,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -86681,8 +91660,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -86693,8 +91672,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -86705,8 +91684,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -86717,14 +91696,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla26-29-antarctica-discovery-learning-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -86993,6 +91972,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 12600
+            },
+            {
+              "id": "c2",
+              "price": 13800
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 16600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -87058,8 +92066,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -87070,8 +92078,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -87082,8 +92090,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -87094,8 +92102,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -87106,8 +92114,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -87118,14 +92126,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla28-29-antarctica-discovery-learning-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -87394,6 +92402,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 11150
+            },
+            {
+              "id": "c1",
+              "price": 12600
+            },
+            {
+              "id": "c2",
+              "price": 13800
+            },
+            {
+              "id": "c3",
+              "price": 14300
+            },
+            {
+              "id": "c4",
+              "price": 15950
+            },
+            {
+              "id": "c5",
+              "price": 16600
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -87463,8 +92500,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11600,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -87475,8 +92512,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -87487,8 +92524,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -87499,8 +92536,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14850,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -87511,8 +92548,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -87523,14 +92560,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 17300,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla30-29-antarctica-whale-watching-beyond-the-polar-circle",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -87799,6 +92836,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10450
+            },
+            {
+              "id": "c1",
+              "price": 13000
+            },
+            {
+              "id": "c2",
+              "price": 14200
+            },
+            {
+              "id": "c3",
+              "price": 13350
+            },
+            {
+              "id": "c4",
+              "price": 16650
+            },
+            {
+              "id": "c5",
+              "price": 15550
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -87866,8 +92932,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -87878,8 +92944,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -87890,8 +92956,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 11850,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c3",
@@ -87902,8 +92968,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": 12400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c4",
@@ -87914,8 +92980,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c5",
@@ -87926,14 +92992,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": 14400,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/antarctica/cruises/pla31-29-antarctica-whale-watching-highlights-of-the-peninsula",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -88202,6 +93268,35 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9650
+            },
+            {
+              "id": "c1",
+              "price": 10850
+            },
+            {
+              "id": "c2",
+              "price": 10650
+            },
+            {
+              "id": "c3",
+              "price": 11150
+            },
+            {
+              "id": "c4",
+              "price": 13900
+            },
+            {
+              "id": "c5",
+              "price": 12950
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -88267,8 +93362,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -88279,8 +93374,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -88291,14 +93386,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr06-27-north-spitsbergen-ski-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -88527,6 +93622,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4250
+            },
+            {
+              "id": "c1",
+              "price": 4500
+            },
+            {
+              "id": "c2",
+              "price": 5250
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -88580,8 +93692,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -88592,8 +93704,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -88604,14 +93716,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr07-27-north-spitsbergen-ski-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -88840,6 +93952,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4250
+            },
+            {
+              "id": "c1",
+              "price": 4500
+            },
+            {
+              "id": "c2",
+              "price": 5250
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -88893,8 +94022,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个女性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -88905,8 +94034,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -88917,14 +94046,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr10-27-north-spitsbergen-arctic-summer-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -89153,6 +94282,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6000
+            },
+            {
+              "id": "c1",
+              "price": 6450
+            },
+            {
+              "id": "c2",
+              "price": 7500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -89206,8 +94352,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -89218,8 +94364,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -89230,14 +94376,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr11-27-north-spitsbergen-arctic-summer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -89466,6 +94612,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6000
+            },
+            {
+              "id": "c1",
+              "price": 6450
+            },
+            {
+              "id": "c2",
+              "price": 7500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -89519,8 +94682,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -89531,8 +94694,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -89543,14 +94706,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr12-27-north-spitsbergen-arctic-summer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -89779,6 +94942,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6000
+            },
+            {
+              "id": "c1",
+              "price": 6450
+            },
+            {
+              "id": "c2",
+              "price": 7500
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -89832,8 +95012,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -89844,8 +95024,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -89856,14 +95036,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr14-27-around-spitsbergen-arctic-summer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -90092,6 +95272,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 8350
+            },
+            {
+              "id": "c1",
+              "price": 8950
+            },
+            {
+              "id": "c2",
+              "price": 10450
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -90147,8 +95344,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -90159,8 +95356,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -90171,14 +95368,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr15-27-spitsbergen-northeast-greenland-fly-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -90407,6 +95604,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10000
+            },
+            {
+              "id": "c1",
+              "price": 10800
+            },
+            {
+              "id": "c2",
+              "price": 12550
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -90462,8 +95676,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -90474,8 +95688,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -90486,14 +95700,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "候补",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr19-27-east-greenland-scoresby-sund-iceland-aurora-borealis-fly-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -90722,6 +95936,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6650
+            },
+            {
+              "id": "c1",
+              "price": 7050
+            },
+            {
+              "id": "c2",
+              "price": 8050
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -90781,8 +96012,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -90793,8 +96024,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -90805,14 +96036,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-27-northeast-iceland-explorer-aurora-borealis-hike-sail-incl-bus-back-up",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -91041,6 +96272,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4250
+            },
+            {
+              "id": "c1",
+              "price": 4500
+            },
+            {
+              "id": "c2",
+              "price": 5250
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -91094,8 +96342,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "2个男性拼房床位",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -91106,8 +96354,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -91118,14 +96366,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr06-28-alpine-peaks-of-svalbard-arctic-ski-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -91354,6 +96602,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 4950
+            },
+            {
+              "id": "c2",
+              "price": 5700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -91407,8 +96672,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -91419,8 +96684,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -91431,14 +96696,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr07-28-alpine-peaks-of-svalbard-arctic-ski-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -91667,6 +96932,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 4600
+            },
+            {
+              "id": "c1",
+              "price": 4950
+            },
+            {
+              "id": "c2",
+              "price": 5700
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -91720,8 +97002,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -91732,8 +97014,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -91744,14 +97026,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "需询价确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr11-28-north-spitsbergen-arctic-summer-summer-solstice",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -91980,6 +97262,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6550
+            },
+            {
+              "id": "c1",
+              "price": 7000
+            },
+            {
+              "id": "c2",
+              "price": 8200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -92033,8 +97332,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -92045,8 +97344,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -92057,14 +97356,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr12-28-summer-in-svalbard-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -92293,6 +97592,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6550
+            },
+            {
+              "id": "c1",
+              "price": 7000
+            },
+            {
+              "id": "c2",
+              "price": 8200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -92346,8 +97662,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -92358,8 +97674,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -92370,14 +97686,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr13-28-summer-in-svalbard-north-spitsbergen-explorer",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -92606,6 +97922,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 6550
+            },
+            {
+              "id": "c1",
+              "price": 7000
+            },
+            {
+              "id": "c2",
+              "price": 8200
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -92661,8 +97994,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -92673,8 +98006,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -92685,14 +98018,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr14-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -92921,6 +98254,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 9750
+            },
+            {
+              "id": "c2",
+              "price": 11350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -92976,8 +98326,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -92988,8 +98338,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -93000,14 +98350,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr15-28-circumnavigating-spitsbergen-the-icy-realm-of-the-polar-bear",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -93236,6 +98586,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 9150
+            },
+            {
+              "id": "c1",
+              "price": 9750
+            },
+            {
+              "id": "c2",
+              "price": 11350
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -93291,8 +98658,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -93303,8 +98670,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -93315,14 +98682,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr16-28-northern-lights-and-scoresby-sund-svalbard-to-northeast-greenland",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -93551,6 +98918,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 10950
+            },
+            {
+              "id": "c1",
+              "price": 11750
+            },
+            {
+              "id": "c2",
+              "price": 13650
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -93604,8 +98988,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -93616,8 +99000,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -93628,14 +99012,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr17-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -93864,6 +99248,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7850
+            },
+            {
+              "id": "c1",
+              "price": 8450
+            },
+            {
+              "id": "c2",
+              "price": 9850
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -93917,8 +99318,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -93929,8 +99330,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -93941,14 +99342,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr19-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -94177,6 +99578,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7850
+            },
+            {
+              "id": "c1",
+              "price": 8450
+            },
+            {
+              "id": "c2",
+              "price": 9850
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -94232,8 +99650,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "1间舱（船司页面显示）",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c1",
@@ -94244,8 +99662,8 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         },
         {
           "id": "c2",
@@ -94256,14 +99674,14 @@ window.OFFBEAT_DATA = {
           "originalPrice": null,
           "status": "待确认",
           "source": "https://oceanwide-expeditions.com/trips/dates-rates",
-          "checked": "2026-12-26",
-          "fetchedAt": "2026-12-26T21:58:40.650Z"
+          "checked": "2026-12-27",
+          "fetchedAt": "2026-12-27T01:38:53.978Z"
         }
       ],
       "source": "https://oceanwide-expeditions.com/the-arctic/cruises/rvr20-28-east-greenland-scoresby-sund-northern-lights-fly-sail",
       "priceSource": "https://oceanwide-expeditions.com/trips/dates-rates",
-      "priceChecked": "2026-12-26",
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "priceChecked": "2026-12-27",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "oceanwide",
       "listed": true,
       "note": "船司公开航次资料。精确登陆顺序和每日计划待核实；不保证动物观测。",
@@ -94492,6 +99910,23 @@ window.OFFBEAT_DATA = {
         },
         {
           "date": "2026-12-26",
+          "cabins": [
+            {
+              "id": "c0",
+              "price": 7300
+            },
+            {
+              "id": "c1",
+              "price": 7650
+            },
+            {
+              "id": "c2",
+              "price": 8800
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
           "cabins": [
             {
               "id": "c0",
@@ -94772,7 +100207,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/best-of-british-isles/352/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -94822,7 +100257,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/british-isles-faroes-iceland/353/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -94864,7 +100299,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/354/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -94913,7 +100348,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/355/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -94960,7 +100395,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/356/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "船司页面显示售罄",
@@ -95007,7 +100442,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/357/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95056,7 +100491,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/358/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95103,7 +100538,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/377/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95154,7 +100589,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/360/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95205,7 +100640,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/361/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95256,7 +100691,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/362/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95303,7 +100738,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/363/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95350,7 +100785,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/364/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95392,7 +100827,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/best-of-british-isles/380/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95436,7 +100871,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/faroe-islands-cruise/381/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95483,7 +100918,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/383/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95530,7 +100965,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/384/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95579,7 +101014,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/west-spitsbergen-and-ice-cap/385/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95628,7 +101063,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/386/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95677,7 +101112,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-and-kvitoya/387/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95728,7 +101163,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/svalbard-east-greenland-iceland/388/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95770,7 +101205,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/iceland-circumnavigation/389/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95817,7 +101252,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/disko-bay-birthplace-of-icebergs/391/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95864,7 +101299,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/disko-bay-birthplace-of-icebergs/392/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95911,7 +101346,7 @@ window.OFFBEAT_DATA = {
       "source": "https://poseidonexpeditions.com/arctic/east-greenland-arctic-sights-and-northern-lights/393/",
       "priceSource": "https://poseidonexpeditions.com/arctic/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "poseidon-north",
       "listed": true,
       "availability": "待确认",
@@ -95948,7 +101383,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/66exp-2026-12-27-seaventure-voyage-210/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -95979,7 +101414,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2026-12-27-magellan-discoverer-product-23504/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96012,7 +101447,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2026-12-27-world-navigator-9-night-ushuaia-roundtrip-12-27-26/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96045,7 +101480,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2026-12-27-l-austral-antarctica-emblematic-antarctica-au281226-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96078,7 +101513,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2026-12-27-ocean-explorer-antarctic-explorer-discovering-the-7th-continent/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96111,7 +101546,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2026-12-27-ultramarine-antarctic-explorer-discovering-the-7th-continent/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96144,7 +101579,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2026-12-29-sylvia-earle-spirit-of-antarctica/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96175,7 +101610,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2026-12-30-magellan-explorer-product-23137/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96208,7 +101643,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-01-03-world-traveller-18-night-ushuaia-roundtrip-1-3-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96241,7 +101676,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-01-04-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-04/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96272,7 +101707,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-01-06-magellan-discoverer-product-23778/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96303,7 +101738,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270106009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96336,7 +101771,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-07-seabourn-venture-v710/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96371,7 +101806,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/66exp-2027-01-08-seaventure-voyage-213/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96404,7 +101839,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-01-08-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-08/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96437,7 +101872,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-10-seabourn-pursuit-p710/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96468,7 +101903,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-01-11-magellan-discoverer-product-23804/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96499,7 +101934,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2027-01-13-douglas-mawson-antarctic-peninsula-fly-the-drake/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96532,7 +101967,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-01-13-sh-vega-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-01-13/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96563,7 +101998,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-01-14-magellan-explorer-product-23267/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96596,7 +102031,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2027-01-15-ocean-explorer-antarctic-express-cruise-south-fly-north/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96627,7 +102062,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270115009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96658,7 +102093,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-01-16-magellan-discoverer-product-23857/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96691,7 +102126,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-01-16-l-austral-antarctica-antarctica-the-white-continent-with-smithsonian-journeys-au/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96724,7 +102159,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-01-17-sh-diana-expedition-to-antarctica-weddell-sea-cruise-2027-01-17/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96757,7 +102192,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-19-seabourn-venture-v711/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96790,7 +102225,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-01-21-world-traveller-11-night-ushuaia-roundtrip-1-21-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96823,7 +102258,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-22-seabourn-pursuit-p711/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96856,7 +102291,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-01-22-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-01-22/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96889,7 +102324,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-01-23-sh-minerva-expedition-to-antarctica-weddell-sea-cruise-2027-01-23/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96920,7 +102355,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270124009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96953,7 +102388,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-01-25-le-sol-al-oceania-scott-shackleton-s-antarctic-ross-sea-expedition-so250127-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -96986,7 +102421,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-01-29-seabourn-pursuit-p668/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97019,7 +102454,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-02-01-world-traveller-9-night-ushuaia-roundtrip-2-1-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97052,7 +102487,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-02-01-seabourn-pursuit-p714/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97083,7 +102518,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270202009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97116,7 +102551,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2027-02-03-ocean-explorer-antarctic-express-fly-south-cruise-north/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97149,7 +102584,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-02-04-le-bor-al-antarctica-emblematic-antarctica-bo050227-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97182,7 +102617,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-02-05-magellan-discoverer-product-23726/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97215,7 +102650,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-02-05-world-navigator-9-night-ushuaia-roundtrip-2-5-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97250,7 +102685,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2027-02-07-greg-mortimer-antarctica-complete/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97285,7 +102720,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/66exp-2027-02-10-seaventure-voyage-215/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97318,7 +102753,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-02-10-world-traveller-9-night-ushuaia-roundtrip-2-10-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97351,7 +102786,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2027-02-11-world-voyager-antarctic-express-fly-the-drake/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97384,7 +102819,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-02-11-seabourn-pursuit-p715/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97415,7 +102850,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270211009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97448,7 +102883,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-02-11-sh-vega-expedition-to-antarctica-weddell-sea-cruise-2027-02-11/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97483,7 +102918,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-e4270212015/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97516,7 +102951,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-02-13-magellan-explorer-product-22924/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97549,7 +102984,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2027-02-13-sylvia-earle-across-the-antarctic-circle/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97582,7 +103017,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-02-14-world-navigator-11-night-ushuaia-roundtrip-2-14-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97615,7 +103050,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-02-14-le-bor-al-antarctica-the-great-austral-loop-bo150227-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97648,7 +103083,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/swan-2027-02-15-sh-diana-antarctic-wonders-roundtrip-cruise-from-ushuaia-2027-02-15/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97681,7 +103116,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2027-02-16-world-voyager-antarctic-express-fly-the-drake/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97714,7 +103149,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2027-02-17-douglas-mawson-spirit-of-antarctica/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97747,7 +103182,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-02-17-le-lyrial-antarctica-emblematic-antarctica-ly180227-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97780,7 +103215,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-02-19-world-traveller-11-night-ushuaia-roundtrip-2-19-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97813,7 +103248,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-02-20-seabourn-venture-v719/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97844,7 +103279,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270220009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97877,7 +103312,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/quark-2027-02-21-world-voyager-antarctic-express-fly-the-drake/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97910,7 +103345,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/seabourn-2027-02-21-seabourn-pursuit-p718/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97945,7 +103380,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/66exp-2027-02-22-seaventure-voyage-214/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -97978,7 +103413,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-02-25-world-navigator-11-night-ushuaia-roundtrip-2-25-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98011,7 +103446,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2027-02-27-douglas-mawson-spirit-of-antarctica/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98044,7 +103479,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-02-27-le-lyrial-antarctica-emblematic-antarctica-ly280227-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98077,7 +103512,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/aurora-2027-02-28-greg-mortimer-across-the-antarctic-circle/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98108,7 +103543,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270301009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98139,7 +103574,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-03-04-magellan-discoverer-product-23831/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98172,7 +103607,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/66exp-2027-03-06-seaventure-voyage-227/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98205,7 +103640,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/a21-2027-03-07-magellan-explorer-product-23293/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98238,7 +103673,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-03-08-world-navigator-11-night-ushuaia-roundtrip-3-8-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98269,7 +103704,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/silversea-wi270310009/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98302,7 +103737,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-03-13-world-traveller-16-night-ushuaia-to-buenos-aires-3-13-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98335,7 +103770,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-03-19-world-navigator-9-night-ushuaia-roundtrip-3-19-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98368,7 +103803,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-10-26-le-commandant-charcot-antarctica-the-emperor-penguins-of-weddell-sea-cc271027-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98401,7 +103836,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-10-29-world-navigator-12-night-ushuaia-roundtrip-10-29-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98434,7 +103869,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-11-07-le-commandant-charcot-antarctica-the-emperor-penguins-of-weddell-sea-cc081127-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98467,7 +103902,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-11-10-world-traveller-11-night-ushuaia-roundtrip-11-10-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98500,7 +103935,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-11-19-world-navigator-9-night-ushuaia-to-king-george-island-11-19-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98533,7 +103968,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-11-19-le-commandant-charcot-antarctica-the-emperor-penguins-of-weddell-sea-cc201127-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98566,7 +104001,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-11-21-world-traveller-10-night-ushuaia-roundtrip-11-21-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98599,7 +104034,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-11-27-le-bor-al-antarctica-emblematic-antarctica-bo281127-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98632,7 +104067,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-11-28-world-navigator-7-night-king-george-island-roundtrip-11-28-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98665,7 +104100,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-12-01-world-traveller-12-night-ushuaia-roundtrip-12-1-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98698,7 +104133,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-12-01-le-commandant-charcot-antarctica-beyond-the-antarctic-circle-in-the-wake-of-jean-baptiste-ch/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98731,7 +104166,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-12-05-world-navigator-7-night-king-george-island-roundtrip-12-5-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98764,7 +104199,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-12-14-world-navigator-9-night-ushuaia-roundtrip-12-14-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98797,7 +104232,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-12-15-le-commandant-charcot-antarctica-the-emperor-penguins-of-weddell-sea-cc161227-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98830,7 +104265,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-12-22-world-traveller-12-night-ushuaia-roundtrip-12-22-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98863,7 +104298,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/atlas-2027-12-23-world-navigator-11-night-ushuaia-roundtrip-12-23-27/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98896,7 +104331,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-12-27-le-bor-al-antarctica-emblematic-antarctica-bo281227-9/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -98929,7 +104364,7 @@ window.OFFBEAT_DATA = {
       "source": "https://www.newayer.com/trips/ponant-2027-12-27-le-commandant-charcot-antarctica-beyond-the-antarctic-circle-in-the-wake-of-jean-baptiste-ch/",
       "priceSource": "https://www.newayer.com/tickets/",
       "priceChecked": null,
-      "fetchedAt": "2026-12-26T21:58:40.650Z",
+      "fetchedAt": "2026-12-27T01:38:53.978Z",
       "provider": "newayer",
       "listed": true,
       "note": "公开单船票目录摘要，实际行程、费用和余舱待确认。",
@@ -99653,23 +105088,23 @@ window.OFFBEAT_DATA = {
   "sync": {
     "oceanwide": {
       "name": "Oceanwide Expeditions",
-      "attemptedAt": "2026-12-26T21:58:40.650Z",
-      "lastSuccess": "2026-12-26T21:58:40.650Z",
+      "attemptedAt": "2026-12-27T01:38:53.978Z",
+      "lastSuccess": "2026-12-27T01:38:53.978Z",
       "state": "ok",
       "count": 183,
       "cabins": 1130,
-      "sourceDate": "2026-12-26"
+      "sourceDate": "2026-12-27"
     },
     "poseidon-south": {
       "name": "Poseidon Expeditions",
-      "attemptedAt": "2026-12-26T21:58:40.650Z",
+      "attemptedAt": "2026-12-27T01:38:53.978Z",
       "state": "failed",
       "error": "HTTP 403"
     },
     "poseidon-north": {
       "name": "Poseidon Expeditions",
-      "attemptedAt": "2026-12-26T21:58:40.650Z",
-      "lastSuccess": "2026-12-26T21:58:40.650Z",
+      "attemptedAt": "2026-12-27T01:38:53.978Z",
+      "lastSuccess": "2026-12-27T01:38:53.978Z",
       "state": "ok",
       "count": 25,
       "cabins": 0,
@@ -99677,13 +105112,13 @@ window.OFFBEAT_DATA = {
     },
     "newayer": {
       "name": "船客公开单船票",
-      "attemptedAt": "2026-12-26T21:58:40.650Z",
-      "lastSuccess": "2026-12-26T21:58:40.650Z",
+      "attemptedAt": "2026-12-27T01:38:53.978Z",
+      "lastSuccess": "2026-12-27T01:38:53.978Z",
       "state": "ok",
       "count": 92,
       "cabins": 0,
       "sourceDate": null
     }
   },
-  "lastSyncAttempt": "2026-12-26T21:58:40.650Z"
+  "lastSyncAttempt": "2026-12-27T01:38:53.978Z"
 };
